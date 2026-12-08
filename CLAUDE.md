@@ -88,6 +88,10 @@ Both surfaces need the Composio connector, with Instagram and YouTube connected.
 4. POST `commentThreads?part=snippet` with the question comment.
 5. Custom thumbnails work via `YOUTUBE_UPDATE_THUMBNAIL`, since the channel is verified.
 
+**YouTube API quota:** about 10,000 units a day, resetting at midnight Pacific (1:30 PM IST). One upload costs about 1,600, so 3 Shorts plus status and comment calls use most of a day. Do comment reads and replies before uploads, and leave room for a long video on its day.
+
+**Comments:** in each daily run, read new comments on all videos (Instagram and YouTube) and draft replies for AD. Never post a reply without his approval.
+
 ## Pipeline map (`pipeline/`)
 
 - `setup.sh`: installs dependencies and downloads the Kokoro models into `tts/`. `setup.sh 3d` also sets up three.js and Chromium.
