@@ -65,6 +65,20 @@ AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS
 9. **Post** (below), then log the permalinks in LOG.md and push.
 10. **Remind AD to pin the comments.** The APIs can't pin.
 
+## Long videos (YouTube, AD's real voice)
+
+Decided Dec 8, 2026: long videos use **AD's own recorded voice**. Shorts keep the stock Kokoro voice.
+
+1. **Script:** 8 to 12 minutes, evergreen and searchable. Show it to AD first and get his OK.
+2. **Recording chunks:** split the approved script into numbered chunks of 30 to 60 seconds and save them to `longform/<slug>/script.md`.
+3. **AD records:** one phone voice memo per chunk, named `01.m4a`, `02.m4a` and so on. He can redo any chunk.
+4. **Clean the audio:** denoise, loudness to -14 LUFS, and trim long pauses and retakes. Keep his energy, don't flatten it.
+5. **Timing:** get word timings with faster-whisper, then drive the `render_yt.py` segments from his audio instead of TTS.
+6. **Disclosure:**
+   - Since the voice is real, there's no AI-voice label and `containsSyntheticMedia` stays false.
+   - The description still says: "Narrated by AD. Script research and animations made with AI assistance. Sources below."
+7. **Storage:** raw recordings stay on AD's laptop or this session. Don't commit them. Commit only the final mp4 to `reels/<date>/`.
+
 ## Voice and pronunciation (Kokoro, am_michael)
 
 - Write "A.I." and "API" in `say`. Plain "AI" comes out as "I.I." or "uh".
