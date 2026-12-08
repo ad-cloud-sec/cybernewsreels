@@ -1,0 +1,112 @@
+# Cyber news reels: shared brain for Claude Code and Claude chat
+
+AD (Amardip Deshpande, cloud security, Pune, IST) runs two channels with daily cyber news videos made by Claude:
+
+- Instagram **@ad.cybernews** ("AD | Cyber News"), reels
+- YouTube **@ad.cybersec**, Shorts plus long-form explainers
+
+AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS repo. The repo is the single source of truth.
+
+## Sync rules (do these every time)
+
+1. `git pull --rebase` before doing anything.
+2. Read `LOG.md`: what's already posted (don't repeat a story) and the **Open items** section.
+3. After each milestone (reels rendered, posted, a decision made), update `LOG.md` and push straight away, even mid-task. The other surface could pick up at any moment.
+4. Commit as `ad-cloud-sec <263130755+ad-cloud-sec@users.noreply.github.com>`.
+5. Never commit secrets, tokens, AD's face recordings or the `tts/` models.
+
+## Hard rules
+
+- **Never post without AD's explicit approval** in the current conversation ("post them", "post", "yes post"). Rendering and pushing to Pages is fine without asking.
+- **No em dashes** anywhere: scripts, captions, comments, commit messages. Use periods, commas, colons or hyphens.
+- **Accuracy:**
+  - Every claim needs a source.
+  - Attacker claims are labelled as claims. Arrested people are "alleged".
+  - Never say a company was breached unless it confirmed.
+  - Say what isn't confirmed.
+  - Reject stories that don't verify. Trending claims are often wrong, e.g. a "max severity" bug that's really 8.8, or a CVE number that doesn't exist.
+- **Never include:** exploit instructions, company logos, copied article text, or real people's photos.
+- **AI disclosure, every time:**
+  - The caption line `🎙️ AI voiceover. Researched from the sources below.`
+  - YouTube `containsSyntheticMedia: true`.
+- **YouTube:** descriptions can't contain `<` or `>`. Replace them with `→`.
+
+## Daily workflow
+
+1. **Pick stories:**
+   - 3 stories from the last 24 to 48 hours, verified across 2+ sources.
+   - Mix them, e.g. one for businesses or admins, one consumer or privacy story, one crime or law-enforcement story.
+   - Check LOG.md for repeats.
+2. **Script:**
+   - Copy `pipeline/render_dec8.py` to `pipeline/render_<mmmdd>.py`.
+   - Write the scenes (PIL primitives from render4, render_pqc and render_today) and segments `{scene, say, show, impact}`.
+   - Open with a "you" hook in the first 2 seconds and end with one clear action before the outro.
+   - Aim for about 40 seconds.
+3. **Contact sheet:** render every scene at a few times (lt = 0, 0.05, 0.2, mid, end) into one image and look at it. Fix overlaps and zero-size shapes, since a size of 0 crashes PIL fonts and rectangles.
+4. **Render both platforms:**
+   ```
+   PLATFORM=ig python3 render_<mmmdd>.py <key>
+   PLATFORM=yt python3 render_<mmmdd>.py <key>
+   ```
+   This takes about 3 to 4 minutes per video. Output goes to `pipeline/out4/<slug>.mp4` and `<slug>_yt.mp4`.
+5. **Verify:**
+   - Transcribe with faster-whisper (base.en). Pass a numpy array from a 16 kHz wav, because a file path crashes the installed PyAV.
+   - Compare against the script.
+6. **Publish to Pages:**
+   - Copy the mp4s to `reels/<YYYY-MM-DD>/` and push. The URL is `https://ad-cloud-sec.github.io/cybernewsreels/reels/<date>/<slug>.mp4`, live in about 1 to 2 minutes.
+7. **Captions:**
+   - Write `captions/<YYYY-MM-DD>.md`: the Instagram caption, a pinned-comment question and a fact-check table per reel.
+   - Use the format of `captions/2026-12-08.md`.
+   - Instagram: "Follow @ad.cybernews for cyber news, explained every day 🔐".
+   - YouTube: "Subscribe for cyber news, explained every day 🔐 Instagram: @ad.cybernews".
+8. **Send AD** the links, captions and fact-check, and wait for approval.
+9. **Post** (below), then log the permalinks in LOG.md and push.
+10. **Remind AD to pin the comments.** The APIs can't pin.
+
+## Voice and pronunciation (Kokoro, am_michael)
+
+- Write "A.I." and "API" in `say`. Plain "AI" comes out as "I.I." or "uh".
+- Use "Sisa" for CISA, "O Auth" for OAuth, "U K" for UK, and "P two fifty-six" for P-256.
+- Outros use phoneme strings from `platform_cfg.py` (a `PH:` prefix).
+- `show` text is UPPERCASE and is what appears as captions.
+
+## Posting (Composio MCP)
+
+Both surfaces need the Composio connector, with Instagram and YouTube connected.
+
+**Instagram:** IG user id `29662802483354635`, graph.instagram.com v21.0, via Composio proxy.
+1. POST `/{ig-user}/media` with `media_type=REELS`, `video_url`, `caption`, `share_to_feed=true` and `thumb_offset=2500`. This returns a container id.
+2. Poll GET `/{container}?fields=status_code` until it shows `FINISHED`. This takes under a minute.
+3. POST `/{ig-user}/media_publish` with `creation_id`.
+4. POST `/{media}/comments` with the pinned-comment question.
+5. GET `/{media}?fields=permalink`.
+
+**YouTube:** channel `UC8t7kMXKKzNnje-JgbKcEdQ`, Composio account `youtube_kyle-dimera`.
+1. In the Composio workbench: download the `_yt.mp4` from Pages, then `upload_local_file` to get an s3key.
+2. Run `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with categoryId `28`, privacy `public`, the title ending in `#Shorts`, tags, and the description.
+3. PUT `youtube/v3/videos?part=status` with `selfDeclaredMadeForKids: false`, `containsSyntheticMedia: true` and `privacyStatus: public`.
+4. POST `commentThreads?part=snippet` with the question comment.
+5. Custom thumbnails work via `YOUTUBE_UPDATE_THUMBNAIL`, since the channel is verified.
+
+## Pipeline map (`pipeline/`)
+
+- `setup.sh`: installs dependencies and downloads the Kokoro models into `tts/`. `setup.sh 3d` also sets up three.js and Chromium.
+- `platform_cfg.py`: `PLATFORM=ig|yt` sets the handle, CTA, outro voice/text and filename suffix.
+- `render.py`: TTS, music bed, whoosh and easing.
+- `render3.py`: theme and fonts.
+- `render4.py`: the kinetic renderer, `build(story)`, and the scene registry `SCENES`.
+- `render_pqc.py`, `render_today.py`, `render_dec8.py`: scene libraries plus each day's stories. Reuse their primitives (browser, server, padlock, shield, chip, tag, stamp, card_list, iphone, tv, coin, person and so on).
+- `render_yt.py`: the 16:9 long-form explainer (chapters, subtitles, cache), with modes `sheet` / `part i n` / `join n`.
+- `render5.py`: face-cam intro and outro edits from AD's recordings. These live in `face/` and are not committed.
+- `r3d/`: the 3D clay style (three.js in headless Chrome, about 0.6 s per frame). Use `reel3d.py plan|stills|chunk i n|join n`, then `run.sh`.
+- Older styles: `render2.py` ("Paper Terminal") and `stories.py`.
+
+## Open strategy items
+
+- Daily scheduled run (AD to pick the time). Each day it researches, renders and pushes, then waits for approval.
+- Quality upgrades proposed:
+  - One 3D flagship reel a day.
+  - Kling hook shots (needs credits).
+  - AD's own face and voice intros.
+  - An ElevenLabs voice.
+  - Analytics-driven topic choice.

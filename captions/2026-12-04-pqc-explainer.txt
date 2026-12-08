@@ -1,0 +1,46 @@
+TITLE
+Did AI Just Break Encryption? The Post-Quantum Warning, Explained
+
+DESCRIPTION
+On December 2, 2026, the NSA, CISA and the White House Office of the National Cyber Director said AI companies disclosed discoveries that affect some cryptography in use today. A day later, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urged everyone to move to post-quantum cryptography as soon as possible.
+
+Did AI break encryption? No. Here's what actually happened: how today's encryption works, why "harvest now, decrypt later" makes this urgent, what Anthropic's lattice papers found, why 21 independent cryptographers called the attack "galactic", what India's quantum-safe roadmap says, and what you and your company should do next.
+
+Chapters
+0:00 Did AI just break encryption?
+0:38 The lock you use 100 times a day
+1:25 The problem from 1994
+1:57 Harvest now, decrypt later
+2:36 The fix: post-quantum cryptography
+3:30 What's inside the new lock: lattices
+4:13 An AI goes looking for cracks
+4:46 Galactic: why it's not a practical attack
+5:46 So why did the government sound the alarm?
+6:42 What about India?
+7:23 What you should actually do
+8:23 The real story
+Sources
+- NSA, CISA and ONCD joint statement (Dec 2, 2026): https://www.nsa.gov
+- Industry joint statement: https://openai.com/index/joint-statement-post-quantum-cryptography/
+- The Record: https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance
+- The Hacker News, Anthropic lattice papers: https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html
+- Cryptography Incident Review Group: https://cirg.org
+- DST, Quantum-Safe Ecosystem in India: https://dst.gov.in/quantum-safe-ecosystem-in-india
+- NCSC, PQC migration timelines: https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+- Apple, iMessage PQ3: https://security.apple.com/blog/imessage-pq3/
+- Cloudflare, State of the post-quantum Internet 2025: https://blog.cloudflare.com/pq-2025/
+
+Narration is an AI voiceover of my own script. Research, fact-checking and visuals by me.
+
+Follow on Instagram: @ad.cybernews
+
+#cybersecurity #postquantum #encryption
+
+TAGS
+post-quantum cryptography, PQC, ML-KEM, ML-DSA, quantum computing, encryption, NSA, CISA, harvest now decrypt later, lattice cryptography, Anthropic, AI cryptanalysis, crypto agility, cybersecurity news, India quantum roadmap
+
+UPLOAD SETTINGS
+- Altered or synthetic content: YES (AI voiceover)
+- Thumbnail: thumbnail.jpg
+- Category: Science & Technology
+- Pinned comment: "Is your company already planning its post-quantum switch? What's the hardest part: finding all the crypto, or changing it?"

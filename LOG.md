@@ -1,0 +1,46 @@
+# Reels log
+
+Newest first. Update after every render, approval and post, and push straight away. Both Claude Code and Claude chat read this file.
+
+## Open items
+
+- [ ] AD: pin the question comments on the Dec 8 posts (3 Instagram, 3 YouTube)
+- [ ] AD: choose a daily time for the scheduled run, then approve the scheduled task card
+- [ ] Set up the daily scheduled task once the time is chosen
+
+## 2026-12-08 (captions: captions/2026-12-08.md, code: pipeline/render_dec8.py)
+
+Status: POSTED (approved by AD)
+
+| Story | Instagram | YouTube |
+|---|---|---|
+| Chrome distrusts P-256 CAs from Mar 15, 2027 + OpenAI/Anthropic crypto flaws | https://www.instagram.com/reel/DgsNZvfuXe3/ | https://youtu.be/aHxk52zpyuY |
+| SEVA ransomware laundering service shut down (Belgrade arrests, €270M+ frozen) | https://www.instagram.com/reel/DgsNYlZibBi/ | https://youtu.be/V-gfO9GaLhQ |
+| Hisense VIDAA TV sent ACR fingerprints to Nexxen with personalised ads off | https://www.instagram.com/reel/DgsNYaHBxRb/ | https://youtu.be/X6WDzPHL7qI |
+
+Rejected (failed verification): "Exchange zero-day CVE-2026-145693" (only May's CVE-2026-42897 exists, patched in June), TeamViewer "max severity" (really high 8.8, fixed in 15.84, not exploited), Android 18 NFC claim.
+
+## 2026-12-05 to 2026-12-07
+
+Nothing posted. The Dec 4 scheduled task was a one-off, not recurring.
+
+## 2026-12-04 (captions: captions/2026-12-04.md, code: pipeline/render_today.py, r3d/)
+
+| Story | Instagram | YouTube |
+|---|---|---|
+| AI hacker failed against Perplexity, then got into 2 other companies (unnamed) | https://www.instagram.com/reel/DghjDxGhMHY/ | https://youtu.be/c_yTfeaUeiY |
+| WhatsApp on iPhone: update iOS | https://www.instagram.com/reel/DghjFNtJSzU/ | https://youtu.be/3HnJ8qmSvPk |
+| Fake MCP servers stealing crypto (not a Claude or Cursor bug) | https://www.instagram.com/reel/DghjDjChjlP/ | https://youtu.be/xqkpfwG4TpM |
+| Cloudflare CEO "things worse than that" (3D clay reel) | https://www.instagram.com/reel/DghEDmZoliE/ | https://youtu.be/bXodGwAT91Q |
+| Long-form: Did AI just break encryption? Post-quantum explainer (captions/2026-12-04-pqc-explainer.txt) | | https://youtu.be/OB8UO1Pi2UQ |
+
+The Dec 3 Instagram reels were also posted to YouTube on Dec 4 (see below).
+
+## 2026-12-03
+
+| Story | Instagram | YouTube (posted Dec 4) |
+|---|---|---|
+| US government tells the world to switch encryption (PQC) | https://www.instagram.com/reel/DgfXNw1AFZX/ | https://youtu.be/xIUNEt4CfWg |
+| WordPress sites hijacked through WP Rocket | https://www.instagram.com/reel/DgehHvlxwbo/ | https://youtu.be/30wZqlKCqMU |
+| Foxconn confirms breach, hackers demand $15M in Bitcoin | https://www.instagram.com/reel/Dgeg4MhyLOO/ | https://youtu.be/nv2_QRJY4cs |
+| 3 ISP servers backdoored in 13 minutes with AI in the loop | https://www.instagram.com/reel/Dgeg29iOLqV/ | https://youtu.be/DvYe0Swvfgk |

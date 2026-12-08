@@ -1,0 +1,7 @@
+tts
+out*/
+face/
+__pycache__/
+r3d/node_modules/
+r3d/out/
+*.wav
