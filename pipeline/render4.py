@@ -18,7 +18,7 @@ def word_times(audio, n_words):
     global _wm
     if _wm is None:
         from faster_whisper import WhisperModel
-        _wm = WhisperModel("base", compute_type="int8")
+        _wm = WhisperModel("base", device="cpu", compute_type="int8")
     from scipy.signal import resample_poly
     a16 = resample_poly(audio, 2, 3).astype(np.float32)
     segs, _ = _wm.transcribe(a16, language="en", word_timestamps=True)

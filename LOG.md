@@ -8,6 +8,19 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] AD: choose a daily time for the scheduled run, then approve the scheduled task card
 - [ ] Set up the daily scheduled task once the time is chosen
 
+## Laptop setup (Windows), done 2026-12-08
+
+Test render of the Dec 8 TV reel works (40 s, about 2 min 15 s). Nothing posted or added to `reels/`.
+
+Python 3.12 venv at `pipeline/.venv` (not committed). In Git Bash, from `pipeline/`:
+
+```
+source .venv/Scripts/activate
+PYTHONUTF8=1 PLATFORM=ig python render_dec8.py tv
+```
+
+First-time setup: `py -3.12 -m venv .venv`, activate, `bash setup.sh`. The 3D (`r3d/`) path is not tested on this machine.
+
 ## 2026-12-08 (captions: captions/2026-12-08.md, code: pipeline/render_dec8.py)
 
 Status: POSTED (approved by AD)
