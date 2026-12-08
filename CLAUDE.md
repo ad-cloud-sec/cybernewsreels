@@ -24,6 +24,7 @@ AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS
   - Attacker claims are labelled as claims. Arrested people are "alleged".
   - Never say a company was breached unless it confirmed.
   - Say what isn't confirmed.
+  - Before rejecting a brand-new CVE, check the primary sources (MSRC or the vendor advisory, NVD, CISA KEV), not just web search, which can lag a day or two.
   - Reject stories that don't verify. Trending claims are often wrong, e.g. a "max severity" bug that's really 8.8, or a CVE number that doesn't exist.
 - **Never include:** exploit instructions, company logos, copied article text, or real people's photos.
 - **AI disclosure, every time:**

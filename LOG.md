@@ -24,7 +24,7 @@ Status: POSTED Dec 8, 15:52 UTC (approved by AD). No patch at 15:50 UTC.
 
 Exchange Server zero-day CVE-2026-145693. Verified Dec 8 against MSRC, CVE.org, NVD and the CISA KEV catalog.
 
-Correction: the "Rejected" note below about this CVE is wrong. The CVE is real and listed as exploited.
+Note: the chat session wrongly rejected this CVE earlier on Dec 8 because search results hadn't indexed it yet (disclosed Dec 6). Lesson: check MSRC, NVD and CISA KEV directly before rejecting a new CVE.
 
 ## Laptop setup (Windows), done 2026-12-08
 
@@ -49,7 +49,7 @@ Status: POSTED (approved by AD)
 | SEVA ransomware laundering service shut down (Belgrade arrests, €270M+ frozen) | https://www.instagram.com/reel/DgsNYlZibBi/ | https://youtu.be/V-gfO9GaLhQ |
 | Hisense VIDAA TV sent ACR fingerprints to Nexxen with personalised ads off | https://www.instagram.com/reel/DgsNYaHBxRb/ | https://youtu.be/X6WDzPHL7qI |
 
-Rejected (failed verification): "Exchange zero-day CVE-2026-145693" (only May's CVE-2026-42897 exists, patched in June), TeamViewer "max severity" (really high 8.8, fixed in 15.84, not exploited), Android 18 NFC claim.
+Rejected (failed verification): TeamViewer "max severity" (really high 8.8, fixed in 15.84, not exploited), Android 18 NFC claim.
 
 ## 2026-12-05 to 2026-12-07
 
