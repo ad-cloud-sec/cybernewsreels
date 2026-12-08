@@ -17,6 +17,7 @@ AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS
 
 ## Hard rules
 
+- **Never clone AD's voice** (ElevenLabs instant clone or any other tool), for any video. AD decided this on Dec 8, 2026. AI narration uses stock voices only. AD's real voice is used only when he records it himself.
 - **Never post without AD's explicit approval** in the current conversation ("post them", "post", "yes post"). Rendering and pushing to Pages is fine without asking.
 - **No em dashes** anywhere: scripts, captions, comments, commit messages. Use periods, commas, colons or hyphens.
 - **Accuracy:**
