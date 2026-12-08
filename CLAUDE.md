@@ -84,7 +84,7 @@ Both surfaces need the Composio connector, with Instagram and YouTube connected.
 **YouTube:** channel `UC8t7kMXKKzNnje-JgbKcEdQ`, Composio account `youtube_kyle-dimera`.
 1. In the Composio workbench: download the `_yt.mp4` from Pages, then `upload_local_file` to get an s3key.
 2. Run `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with categoryId `28`, privacy `public`, the title ending in `#Shorts`, tags, and the description.
-3. PUT `youtube/v3/videos?part=status` with `selfDeclaredMadeForKids: false`, `containsSyntheticMedia: true` and `privacyStatus: public`.
+3. PUT `youtube/v3/videos?part=status` with `selfDeclaredMadeForKids: false`, `containsSyntheticMedia: true`, `privacyStatus: public`, `embeddable: true`, `publicStatsViewable: true` and `license: youtube`. Send all of them: a status field left out of this PUT can be reset.
 4. POST `commentThreads?part=snippet` with the question comment.
 5. Custom thumbnails work via `YOUTUBE_UPDATE_THUMBNAIL`, since the channel is verified.
 

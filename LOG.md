@@ -11,7 +11,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [x] Laptop: test render done Dec 8 (Hisense reel, Instagram, 40.1 s, not posted)
 - [ ] AD: pin the question comments on the Exchange reel (Instagram and YouTube)
 - [ ] After Dec 8 Patch Tuesday (about 11:30 PM IST): check for an Exchange patch. If one shipped, update both captions and comment on both posts
-- [ ] YouTube status update (CLAUDE.md step 3) resets embeddable and public view counts: send embeddable true and publicStatsViewable true too. The 3 earlier Dec 8 videos still hide view counts
+- [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
 ## 2026-12-08, second batch (captions: captions/2026-12-08-exchange.md, code: pipeline/render_dec8b.py)
 
