@@ -8,7 +8,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] AD: choose a daily time for the scheduled run, then approve the scheduled task card
 - [ ] Set up the daily scheduled task once the time is chosen
 - [x] Laptop (Windows) Claude Code set up Dec 8: Python 3.12 venv, setup.sh ok, Composio via the claude.ai connector, IG and YT verified with read-only checks
-- [ ] Laptop: one test render still to do
+- [x] Laptop: test render done Dec 8 (Hisense reel, Instagram, 40.1 s, not posted)
 
 ## Laptop setup (Windows), done 2026-12-08
 
