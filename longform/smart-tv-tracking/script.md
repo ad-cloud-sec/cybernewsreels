@@ -2,7 +2,7 @@
 
 Long video #2 for @ad.cybersec, narrated by AD in his own voice.
 Status: DRAFT, waiting for AD's approval. Not chunked, not rendered, not posted.
-Researched Dec 8, 2026. Target length about 10 minutes at a relaxed pace.
+Researched Dec 8, 2026. Target length about 10 to 11 minutes.
 
 ---
 
@@ -36,15 +36,15 @@ Who receives it? Usually the TV maker, and sometimes a partner company that work
 
 Now, an important difference. ACR is not a microphone listening to your family talk. It works on what the TV itself is playing.
 
-Voice features are a separate thing, with their own switch. So don't mix the two up. You should check both.
+Voice features are a separate thing, with their own switch. Check both.
 
 Here is the part that surprises people. Researchers studied Samsung and LG TVs in the UK and the US. They found ACR traffic even when the TV was only a screen for a laptop or a games console, connected by an HDMI cable.
 
 So "I only use it as a monitor" does not automatically protect you.
 
-The same study had good news too. They did not see this traffic while people watched Netflix or YouTube apps. And when they opted out, the traffic stopped. The settings worked on the TVs they tested.
+That study also found that opting out stopped the ACR traffic on those TVs. But a newer Northeastern University study tested 12 TVs from 10 makers. Only four of eight TV operating systems fully respected the opt-out. Samsung TVs still sent ACR-like traffic, including in 60 percent of HDMI tests.
 
-That is why this video is worth your ten minutes.
+So turning it off is still worth doing. On many TVs it cuts tracking a lot, but on some it may not stop all of it.
 
 ### 3. The Hisense case
 
@@ -72,15 +72,17 @@ One match is not much. Months of viewing is different. It can show when you are 
 
 That is useful to advertisers.
 
-This is not only a theory. In 2017, the United States Federal Trade Commission said the TV maker Vizio had collected second by second viewing data from 11 million TVs without proper consent, and sold it. Vizio paid 2.2 million dollars to settle.
+In 2017, the United States Federal Trade Commission said the TV maker Vizio had collected second by second viewing data from 11 million TVs without proper consent, and sold it. Vizio paid 2.2 million dollars to settle.
 
 In December 2025, the state of Texas sued five TV makers: Sony, Samsung, LG, Hisense and TCL. Texas alleged that they collected viewing data without people properly understanding it.
 
 Those are allegations, not a court's finding. Samsung and LG have since reached agreements with Texas, promising clearer consent. Those agreements are about people in Texas. So don't assume your TV changed. Check it.
 
+The cases against Sony, Hisense and TCL were still pending when I researched this.
+
 ### 5. Brand by brand
 
-One warning before we start. Menu names change between models, years and software updates. If your menu looks different, search inside Settings for the feature name I mention.
+Menu names change between models, years and software updates. If your menu looks different, search inside Settings for the feature name I mention.
 
 #### Samsung
 
@@ -150,7 +152,9 @@ Second, reset or delete the advertising ID wherever your TV offers it.
 
 Third, check again after a big software update, or after a factory reset. Setup screens and options can change, and you want to know what yours is set to today.
 
-And one honest point. Turning these off reduces tracking. It does not make your TV invisible. Your streaming apps have their own privacy settings, and they still know what you watch inside them.
+One optional step, if you want more. If you only use a streaming stick or console, you can keep the TV itself off your Wi-Fi. Its smart features will stop working. Check the stick or console settings too.
+
+And remember, your streaming apps have their own privacy settings, and they still know what you watch inside them.
 
 ### 7. The 60 second checklist
 
@@ -168,7 +172,7 @@ Five. Turn off voice features you don't use.
 
 Six. Check again after the next big update.
 
-That's it.
+Optional: if you only use a stick or console, keep the TV off Wi-Fi. Smart features stop.
 
 ### 8. Close
 
@@ -204,14 +208,14 @@ Tell me in the comments which brand you have, and what you found switched on. I'
 | 3:00 | The Hisense case |
 | 4:00 | Why it matters |
 | 5:05 | Samsung |
-| 5:45 | LG |
-| 6:05 | Sony |
+| 5:40 | LG |
+| 6:00 | Sony |
 | 6:25 | Google TV: Xiaomi, TCL, OnePlus |
-| 7:20 | Hisense VIDAA |
-| 7:45 | Amazon Fire TV |
-| 8:15 | Habits for any TV |
+| 7:15 | Hisense VIDAA |
+| 7:40 | Amazon Fire TV |
+| 8:10 | Habits for any TV |
 | 9:00 | 60 second checklist |
-| 9:40 | One last thought |
+| 9:45 | One last thought |
 
 ## Description line (required)
 
@@ -229,7 +233,11 @@ Narrated by AD. Script research and animations made with AI assistance. Sources 
 | Samsung: may include viewing history, watch time, TV identifiers, IP address; Samsung says it does not record or watch content | S2 (read) | Only if opted in to Viewing Information Services |
 | Partner companies receive data; Sony uses Samba TV | S3 (read), S10 (excerpt), S6 (read) | Texas's description of Sony is an allegation |
 | ACR is not a microphone on the room; voice is a separate setting | S1, S2, S4 (read) | Do not say TVs never listen |
-| ACR traffic seen with HDMI laptop or console; not with Netflix or YouTube apps; opting out stopped it | S1 (read) | Samsung and LG only, UK and US, study from 2024. "Not seen" is not proof for every model |
+| 2024 study: ACR traffic with HDMI laptop or console; opting out stopped it | S1 (read) | Samsung and LG only, UK and US |
+| Newer study: 12 TVs, 10 makers; opt-out fully honored on 4 of 8 operating systems (LG webOS, Sony Google TV, VIDAA, Fire TV) | S20, S21 (read), S19 (study site, not opened) | Traffic mostly encrypted, so ACR was inferred. Circulated late Oct, reported early Nov 2026 |
+| Samsung: ACR-like traffic after opt-out, 60% of HDMI sessions (18 of 30) | S20, S21 (read) | Samsung told The Verge it stops collecting after opt-out (seen in a search excerpt only) |
+| Keeping the TV off Wi-Fi stops its smart features (optional step) | Researchers' suggestion to keep TVs offline (search excerpt) | The stick or console collects under its own settings. Check TV settings before reconnecting |
+| Texas cases against Sony, Hisense, TCL still pending | S3 (read: filed), search on Dec 8 found no settlement | Not checked against court dockets. Recheck before publishing |
 | Hisense UK set sent audio fingerprints to Nexxen about every 2.7 s with personalised ads off; stopped via Enhanced Viewing Service | S14, S15, S16 (as used in captions/2026-12-08.md) | One model (55U65QEVS), one researcher |
 | No public reply from Hisense | S16 | As of Dec 7. Recheck before publishing |
 | Vizio: second by second data, 11 million TVs, sold, $2.2M | S7 (read) | Settled allegations |
@@ -266,3 +274,6 @@ Narrated by AD. Script research and animations made with AI assistance. Sources 
 - S16: Eastern Herald: https://easternherald.com/2026/12/06/hisense-tv-sent-viewing-data-to-an-ad-firm-every-2-7-seconds-researcher-says/
 - S17: Hisense privacy notice: https://mytv.hisense.com/wso/disclaimer?condition=pp
 - S18: Amazon India, privacy settings FAQ: https://www.amazon.in/gp/help/customer/display.html?nodeId=GQFYXZHZB2H629WN
+- S19: Northeastern University, "Watching the Watchers": https://watchingthewatchers.github.io/watchingthewatchers/
+- S20: Malwarebytes, Nov 5, 2026: https://www.malwarebytes.com/blog/news/2026/11/vizio-samsung-smart-tvs-seem-to-ignore-tracking-opt-outs
+- S21: FlatpanelsHD, Nov 4, 2026: https://flatpanelshd.com/news.php?id=1793793072&subaction=showfull
