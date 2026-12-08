@@ -9,11 +9,17 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] Set up the daily scheduled task once the time is chosen
 - [x] Laptop (Windows) Claude Code set up Dec 8: Python 3.12 venv, setup.sh ok, Composio via the claude.ai connector, IG and YT verified with read-only checks
 - [x] Laptop: test render done Dec 8 (Hisense reel, Instagram, 40.1 s, not posted)
-- [ ] Exchange zero-day reel: rendered, waiting for AD's approval. Before posting, recheck for a patch (Dec 8 Patch Tuesday, about 11:30 PM IST)
+- [ ] AD: pin the question comments on the Exchange reel (Instagram and YouTube)
+- [ ] After Dec 8 Patch Tuesday (about 11:30 PM IST): check for an Exchange patch. If one shipped, update both captions and comment on both posts
+- [ ] YouTube status update (CLAUDE.md step 3) resets embeddable and public view counts: send embeddable true and publicStatsViewable true too. The 3 earlier Dec 8 videos still hide view counts
 
 ## 2026-12-08, second batch (captions: captions/2026-12-08-exchange.md, code: pipeline/render_dec8b.py)
 
-Status: RENDERED, NOT POSTED
+Status: POSTED Dec 8, 15:52 UTC (approved by AD). No patch at 15:50 UTC.
+
+| Story | Instagram | YouTube |
+|---|---|---|
+| Exchange Server zero-day CVE-2026-145693 | https://www.instagram.com/reel/DgsXg4-gp8F/ | https://youtu.be/xB5YvQfQ2-4 |
 
 Exchange Server zero-day CVE-2026-145693. Verified Dec 8 against MSRC, CVE.org, NVD and the CISA KEV catalog.
 
