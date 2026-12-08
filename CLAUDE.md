@@ -74,7 +74,7 @@ AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS
 
 Both surfaces need the Composio connector, with Instagram and YouTube connected.
 
-**Instagram:** IG user id `29662802483354635`, graph.instagram.com v21.0, via Composio proxy.
+**Instagram:** IG user id `29662802483354635`, Composio account `instagram_belion-suist`, graph.instagram.com v21.0, via Composio proxy.
 1. POST `/{ig-user}/media` with `media_type=REELS`, `video_url`, `caption`, `share_to_feed=true` and `thumb_offset=2500`. This returns a container id.
 2. Poll GET `/{container}?fields=status_code` until it shows `FINISHED`. This takes under a minute.
 3. POST `/{ig-user}/media_publish` with `creation_id`.
