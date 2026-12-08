@@ -128,5 +128,5 @@ Both surfaces need the Composio connector, with Instagram and YouTube connected.
   - One 3D flagship reel a day.
   - Kling hook shots (needs credits).
   - AD's own face and voice intros.
-  - An ElevenLabs voice.
+  - ElevenLabs: on hold. The free plan has no commercial license, and cloning AD's voice is banned.
   - Analytics-driven topic choice.

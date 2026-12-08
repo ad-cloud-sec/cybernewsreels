@@ -4,6 +4,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
+- [ ] Long video #2 (first in AD's real voice): "Is your smart TV spying on you? How to check any brand". AD chose this Dec 8 and is starting it in Claude Code. Weekday for long videos not chosen yet
 - [ ] AD: pin the question comments on the Dec 8 posts (3 Instagram, 3 YouTube)
 - [ ] AD: choose a daily time for the scheduled run, then approve the scheduled task card
 - [ ] Set up the daily scheduled task once the time is chosen
