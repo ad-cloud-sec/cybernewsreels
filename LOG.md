@@ -15,7 +15,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
-## 2026-12-09 (captions: captions/2026-12-09.md, code: pipeline/render_dec09.py, pipeline/stock/)
+## 2026-12-09 FINAL (chat): animated style + Free-License Mixkit B-roll (captions: captions/2026-12-09.md, code: pipeline/render_dec09_broll.py)
+
+Status: RENDERED, on Pages, WAITING for AD's approval. NOT posted. Voice Kokoro am_liam.
+
+These replace the laptop renders for two reasons. First, 9 of the 18 clips in pipeline/stock/clips.json are Mixkit RESTRICTED License (47491, 23219, 47050, 23282, 14669, 49247, 26778, 19653, 31536), so they can't go on a monetized channel. Second, the laptop's WhatsApp caption called Scam Alert a limited beta, but WhatsApp began the rollout on Dec 8 (MacRumors, GBHackers, Trusted Reviews), with a Mumbai launch alongside SEBI. The laptop files are kept as reels/2026-12-09/*_laptop_RESTRICTED_do_not_post.mp4 and captions/2026-12-09-laptop-outdated.md. To keep the laptop's full stock-footage style, clips.json has to be rebuilt from Free clips only.
+
+Stock clips used (all Free, logged in licenses.md): 4915, 31378, 4290, 50742.
+
+## 2026-12-09 laptop version, SUPERSEDED (see above) (captions: captions/2026-12-09.md, code: pipeline/render_dec09.py, pipeline/stock/)
 
 Status: RENDERED and on Pages (IG and YT versions), captions and fact-check written. WAITING for AD's approval. NOT posted.
 

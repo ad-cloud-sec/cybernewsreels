@@ -85,11 +85,12 @@ Original plan (Dec 8): long videos use **AD's own recorded voice**. Shorts keep 
 
 Use Mixkit (mixkit.co) stock video, music and sound effects **wherever they fit**: B-roll between animations in long videos, music beds and SFX, and an occasional hook shot in Shorts. The animated style stays the brand, so stock supports it and never replaces it.
 
-- **License:** only assets under a Mixkit **Free** License. Never use Restricted License clips, because they ban commercial and monetized use. Check the label on every clip's page.
+- **License:** only assets under a Mixkit **Free** License. Never use Restricted License clips, because they ban commercial and monetized use. Check every clip programmatically: fetch its page (`/free-stock-video/<slug>-<id>/`) and require `data-license="videoFree"`. The JSON-LD `license` URL is NOT reliable (it says videoFree even on Restricted clips). On Dec 9, 9 of 18 clips in `stock/clips.json` turned out Restricted.
 - **No AI-generated clips** from Mixkit (or anywhere), so the real-voice videos don't need AI-footage labels.
 - **No recognizable brands or logos** in clips, and no clips that suggest a real company was hacked.
 - **Log every asset** in `licenses.md` at the repo root, with date, video slug, asset title, Mixkit page URL, license type and where it's used.
-- **Downloads:** Claude Code on AD's laptop downloads the files (chat's cloud workspace can't reach mixkit.co). Keep raw downloads in `pipeline/stock/`, which is gitignored. Commit only the final videos.
+- **Downloads:** both surfaces can reach mixkit.co (chat's cloud workspace too, tested Dec 9). Keep raw clip files out of git. Commit only the final videos.
+- **B-roll in the animated renderer:** add `"broll": "<id>.mp4"` (and optional `"broll_start"`) to a segment. `render4.BRoll` streams it full-bleed, darkened, with an "ILLUSTRATIVE FOOTAGE" label. Example: `pipeline/render_dec09_broll.py` (clips in `pipeline/stock/<id>.mp4`).
 - **Photos:** Mixkit has few stills. Use Pexels or Unsplash under the same rules, logged the same way.
 
 ## Voice and pronunciation (Kokoro, am_michael)
