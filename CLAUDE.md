@@ -79,6 +79,17 @@ Decided Dec 8, 2026: long videos use **AD's own recorded voice**. Shorts keep th
    - The description still says: "Narrated by AD. Script research and animations made with AI assistance. Sources below."
 7. **Storage:** raw recordings stay on AD's laptop or this session. Don't commit them. Commit only the final mp4 to `reels/<date>/`.
 
+## Stock media (Mixkit), decided Dec 9, 2026
+
+Use Mixkit (mixkit.co) stock video, music and sound effects **wherever they fit**: B-roll between animations in long videos, music beds and SFX, and an occasional hook shot in Shorts. The animated style stays the brand, so stock supports it and never replaces it.
+
+- **License:** only assets under a Mixkit **Free** License. Never use Restricted License clips, because they ban commercial and monetized use. Check the label on every clip's page.
+- **No AI-generated clips** from Mixkit (or anywhere), so the real-voice videos don't need AI-footage labels.
+- **No recognizable brands or logos** in clips, and no clips that suggest a real company was hacked.
+- **Log every asset** in `licenses.md` at the repo root, with date, video slug, asset title, Mixkit page URL, license type and where it's used.
+- **Downloads:** Claude Code on AD's laptop downloads the files (chat's cloud workspace can't reach mixkit.co). Keep raw downloads in `pipeline/stock/`, which is gitignored. Commit only the final videos.
+- **Photos:** Mixkit has few stills. Use Pexels or Unsplash under the same rules, logged the same way.
+
 ## Voice and pronunciation (Kokoro, am_michael)
 
 - Write "A.I." and "API" in `say`. Plain "AI" comes out as "I.I." or "uh".
