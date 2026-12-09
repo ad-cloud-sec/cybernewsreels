@@ -67,7 +67,9 @@ AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS
 
 ## Long videos (YouTube, AD's real voice)
 
-Decided Dec 8, 2026: long videos use **AD's own recorded voice**. Shorts keep the stock Kokoro voice.
+**Update Dec 9, 2026 (see LOG.md):** AD paused using his own face or voice. All narration, long and short, uses the free Kokoro voice `am_liam` (`KOKORO_VOICE=am_liam`). ElevenLabs is not used, since AD won't pay for it and the free tier has no commercial license. The real-voice steps below apply only if AD turns his voice back on.
+
+Original plan (Dec 8): long videos use **AD's own recorded voice**. Shorts keep the stock Kokoro voice.
 
 1. **Script:** 8 to 12 minutes, evergreen and searchable. Show it to AD first and get his OK.
 2. **Recording chunks:** split the approved script into numbered chunks of 30 to 60 seconds and save them to `longform/<slug>/script.md`.
