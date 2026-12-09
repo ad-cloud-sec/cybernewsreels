@@ -11,11 +11,18 @@ from playwright.sync_api import sync_playwright
 FPS = 30
 OUT = os.path.join(PIPE, "out4"); os.makedirs(OUT, exist_ok=True)
 
+def narration(key, i, say):
+    # VOICE=el uses pre-generated ElevenLabs clips in out4/vo/<key>/<segment>.mp3, otherwise Kokoro.
+    if os.environ.get("VOICE") != "el": return tts(say)
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(OUT, "vo", key, f"{i}.mp3"), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, np.float32); idx = np.where(np.abs(a) > 0.01)[0]
+    return a[max(0, idx[0] - 200): idx[-1] + 1600].copy()
+
 def build(key, stills=False):
-    story = day.STORIES[key]; slug = story["slug"]
+    story = day.STORIES[key]; slug = story["slug"] + ("_liam" if os.environ.get("VOICE") == "el" else "")
     t = 0.15; tl = []; voice = []
-    for s in story["segments"]:
-        a = tts(s["say"]); dur = len(a) / SR + 0.12
+    for i, s in enumerate(story["segments"]):
+        a = narration(key, i, s["say"]); dur = len(a) / SR + 0.12
         words = s["show"].split()
         tl.append(dict(scene=s["scene"], start=t, dur=dur, words=words, wt=[t + x for x in k.word_times(a, len(words))], impact=s.get("impact")))
         voice.append((t, a)); t += dur

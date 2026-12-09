@@ -24,7 +24,7 @@ AD found the PIL animations too basic and chose premium motion (HTML/CSS in head
 - Chaos ransomware takedown (script ready, motion scenes not built)
 - December Patch Tuesday, 2 exploited zero-days (script ready, motion scenes not built)
 
-Voice: AD asked for a more natural voice, then said to use ElevenLabs. Sent 4 stock-voice samples (Liam, Chris, Brian, Jessica, Multilingual v2). WAITING for his pick and a decision on the paid plan (free tier has no commercial license, so do not publish free-tier audio).
+Voice: AD asked for a more natural voice, then said to use ElevenLabs. Sent 4 stock-voice samples (Liam, Chris, Brian, Jessica, Multilingual v2). AD picked 1 = Liam (voice_id TX3LPaxmHKxFdv7VOQHJ). Preview with Liam sent to AD as a file, not pushed to Pages. Render with VOICE=el, clips in pipeline/out4/vo/<key>/<segment>.mp3. WAITING: paid plan decision (free tier has no commercial license, do not publish or post free-tier audio).
 
 Exchange check Dec 9: most outlets report no patch for CVE-2026-145693, BleepingComputer says patched. MSRC not checked directly. Yesterday's captions unchanged.
 
