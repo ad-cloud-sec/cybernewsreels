@@ -15,18 +15,18 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
-## 2026-12-09 (code: pipeline/render_dec09.py, pipeline/motion/)
+## 2026-12-09 (captions: captions/2026-12-09.md, code: pipeline/render_dec09.py, pipeline/stock/)
 
-Status: SAMPLE of new "premium motion" style (WhatsApp, Instagram cut) waiting for AD's OK. NOT posted.
+Status: RENDERED and on Pages (IG and YT versions), captions and fact-check written. WAITING for AD's approval. NOT posted.
 
-AD found the PIL animations too basic and chose premium motion (HTML/CSS in headless Chromium). Today's 3 stories wait for the new style:
-- WhatsApp Scam Alert (sample: reels/2026-12-09/08_whatsapp_scam_alert.mp4)
-- Chaos ransomware takedown (script ready, motion scenes not built)
-- December Patch Tuesday, 2 exploited zero-days (script ready, motion scenes not built)
+Style decision (AD confirmed Dec 9): stock footage plus big word-highlight captions, voice Kokoro am_liam (free, Apache 2.0). Renderer: pipeline/stock/stock.py, clip map in pipeline/stock/clips.json (Mixkit clip ids, files downloaded to /tmp/stock, not committed; Mixkit licence is free commercial use). Run: KOKORO_VOICE=am_liam PLATFORM=ig|yt python3 stock/stock.py wa|chaos|patch. The earlier HTML "premium motion" engine (pipeline/motion/) is dropped: AD said it looks AI-made. AD will not use his own face or voice for now. ElevenLabs not used (AD will not pay, free tier has no commercial licence).
 
-Voice: AD asked for a more natural voice, then said to use ElevenLabs. Sent 4 stock-voice samples (Liam, Chris, Brian, Jessica, Multilingual v2). AD picked 1 = Liam (voice_id TX3LPaxmHKxFdv7VOQHJ). Preview with Liam sent to AD as a file, not pushed to Pages. Render with VOICE=el, clips in pipeline/out4/vo/<key>/<segment>.mp3. WAITING: paid plan decision (free tier has no commercial license, do not publish or post free-tier audio).
+Stories (URLs: https://ad-cloud-sec.github.io/cybernewsreels/reels/2026-12-09/<file>):
+- 08_whatsapp_scam_alert(.mp4, _yt.mp4): Scam Alert is optional and off by default. Coverage dates from Jun to Aug 2026 (limited beta), so not same-day news.
+- 09_chaos_ransomware_takedown: German LKA/ZCN seized Chaos leak sites. Ukraine arrests were in November, video says "Earlier".
+- 10_patch_tuesday_two_zero_days: Exchange CVE-2026-145693 (mitigation only per several reports) and Azure API Management CVE-2026-139934 (fixed service side, rotate secrets).
 
-Exchange check Dec 9: most outlets report no patch for CVE-2026-145693, BleepingComputer says patched. MSRC not checked directly. Yesterday's captions unchanged.
+Exchange patch status still NOT checked directly against MSRC, NVD or CISA KEV from this environment.
 
 ## 2026-12-08, second batch (captions: captions/2026-12-08-exchange.md, code: pipeline/render_dec8b.py)
 

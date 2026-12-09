@@ -144,7 +144,7 @@ OUT = {"scene": "outro", "say": PF.OUTRO_SAY, "show": PF.OUTRO_SHOW}
 STORIES = {
  "wa": {"slug": "08_whatsapp_scam_alert", "segments": [
   S("w_hook", "Got a message from a stranger on WhatsApp? Your phone can now warn you."),
-  S("w_alert", "WhatsApp is rolling out Scam Alert. It pauses chats from unknown numbers that look like a scam."),
+  S("w_alert", "WhatsApp is rolling out Scam Alert. It warns you when a chat from an unknown number looks like a scam."),
   S("w_phone", "The check runs on your phone, so your chats stay encrypted."),
   S("w_off", "The catch? It's off by default.", impact="0.5"),
   S("w_fix", "Open Settings, tap Account, then Scam Alert, and switch it on. Do it for your parents too."),
@@ -153,7 +153,7 @@ STORIES = {
  "chaos": {"slug": "09_chaos_ransomware_takedown", "segments": [
   S("c_hook", "A ransomware gang called Chaos just lost its websites.", impact="0.45"),
   S("c_sites", "German police revealed they seized its dark web leak and extortion sites, with international partners."),
-  S("c_arrest", "In Ukraine, police arrested four suspects after 70 searches."),
+  S("c_arrest", "Earlier, in Ukraine, police arrested four suspects after 70 searches."),
   S("c_scale", "Investigators link the group to more than 670 victims, and about 370 million dollars in damage."),
   S("c_names", "They say it's the same crew once known as Royal, and then BlackSuit. New name, same people.",
     "They say it's the same crew once known as Royal, and then BlackSuit. New name, same people."),
