@@ -15,6 +15,17 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-09 (code: pipeline/render_dec09.py, pipeline/motion/)
+
+Status: SAMPLE of new "premium motion" style (WhatsApp, Instagram cut) waiting for AD's OK. NOT posted.
+
+AD found the PIL animations too basic and chose premium motion (HTML/CSS in headless Chromium). Today's 3 stories wait for the new style:
+- WhatsApp Scam Alert (sample: reels/2026-12-09/08_whatsapp_scam_alert.mp4)
+- Chaos ransomware takedown (script ready, motion scenes not built)
+- December Patch Tuesday, 2 exploited zero-days (script ready, motion scenes not built)
+
+Exchange check Dec 9: most outlets report no patch for CVE-2026-145693, BleepingComputer says patched. MSRC not checked directly. Yesterday's captions unchanged.
+
 ## 2026-12-08, second batch (captions: captions/2026-12-08-exchange.md, code: pipeline/render_dec8b.py)
 
 Status: POSTED Dec 8, 15:52 UTC (approved by AD). No patch at 15:50 UTC.
