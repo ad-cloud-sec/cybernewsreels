@@ -17,7 +17,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## 2026-12-09 FINAL (chat): animated style + Free-License Mixkit B-roll (captions: captions/2026-12-09.md, code: pipeline/render_dec09_broll.py)
 
-Status: RENDERED, on Pages, WAITING for AD's approval. NOT posted. Voice Kokoro am_liam.
+Status: INSTAGRAM POSTED Dec 9, 18:55 UTC (AD said "Post em"). Pinned-comment questions posted as comments, AD must pin them. YouTube upload in progress.
+
+| Story | Instagram |
+|---|---|
+| WhatsApp Scam Alert | https://www.instagram.com/reel/DgvRReKhHsp/ |
+| Chaos ransomware takedown | https://www.instagram.com/reel/DgvRUpdALTi/ |
+| Patch Tuesday, 2 exploited zero-days | https://www.instagram.com/reel/DgvRRk0SWAi/ |
+
+Voice Kokoro am_liam.
 
 These replace the laptop renders for two reasons. First, 9 of the 18 clips in pipeline/stock/clips.json are Mixkit RESTRICTED License (47491, 23219, 47050, 23282, 14669, 49247, 26778, 19653, 31536), so they can't go on a monetized channel. Second, the laptop's WhatsApp caption called Scam Alert a limited beta, but WhatsApp began the rollout on Dec 8 (MacRumors, GBHackers, Trusted Reviews), with a Mumbai launch alongside SEBI. The laptop files are kept as reels/2026-12-09/*_laptop_RESTRICTED_do_not_post.mp4 and captions/2026-12-09-laptop-outdated.md. To keep the laptop's full stock-footage style, clips.json has to be rebuilt from Free clips only.
 
