@@ -188,6 +188,216 @@ Tell me in the comments which brand you have, and what you found switched on. I'
 
 ---
 
+## Recording chunks
+
+Approved by AD on Dec 9, 2026. Record each chunk as a phone voice memo named `01.m4a`, `02.m4a` and so on. Read the text in your own words if something feels stiff, but keep the facts, the numbers and the hedges (for example "may", "one model", "allegations"). You can redo any chunk. Leave a one second pause before and after each chunk. Times assume a relaxed 150 words a minute.
+
+Say these names clearly: ACR (A C R), Nexxen, Samba TV, VIDAA (vee-da), Hisense, Gabriel Werneck, Northeastern University.
+
+### Chunk 01  (1. Hook, 2. What ACR is; 121 words, about 50 seconds)
+
+Did you ever agree to let your TV report what you watch?
+
+Many of us did. We just pressed "Agree" to get past the setup screen.
+
+I'm AD. I work in cloud security. In this video I'll show you what your TV may be collecting, and how to check it, brand by brand.
+
+No tools. No technical skill. Just your remote.
+
+The feature is called ACR. That stands for automatic content recognition.
+
+In plain words, it is software inside the TV that tries to work out what is playing.
+
+Think of a song recognition app. You hold up your phone, it listens to a few seconds, and it names the song. ACR does something similar, all by itself, for your TV.
+
+File: `01.m4a`
+
+### Chunk 02  (2. What ACR is; 111 words, about 45 seconds)
+
+It takes small samples of the picture or the sound. It turns each sample into a fingerprint. A fingerprint here is just a short code that stands for that moment of video or audio. That code is sent to a server and matched against a huge library. When it matches, the company knows what was on your screen.
+
+So what can be collected? Samsung's own support page gives a clear example. If you switched this feature on, the information may include what programmes you watched, how long you watched them, identifiers for your TV, and your IP address. An IP address is the number that shows where your internet connection is.
+
+File: `02.m4a`
+
+### Chunk 03  (2. What ACR is; 135 words, about 55 seconds)
+
+Samsung also says it does not record or watch the content on your screen. That can be true, and your viewing history can still be collected.
+
+Who receives it? Usually the TV maker, and sometimes a partner company that works in advertising or viewer measurement. On many Sony TVs, that partner is a company called Samba TV.
+
+Now, an important difference. ACR is not a microphone listening to your family talk. It works on what the TV itself is playing.
+
+Voice features are a separate thing, with their own switch. Check both.
+
+Here is the part that surprises people. Researchers studied Samsung and LG TVs in the UK and the US. They found ACR traffic even when the TV was only a screen for a laptop or a games console, connected by an HDMI cable.
+
+File: `03.m4a`
+
+### Chunk 04  (2. What ACR is, 3. The Hisense case; 129 words, about 50 seconds)
+
+So "I only use it as a monitor" does not automatically protect you.
+
+That study also found that opting out stopped the ACR traffic on those TVs. But a newer Northeastern University study tested 12 TVs from 10 makers. Only four of eight TV operating systems fully respected the opt-out. Samsung TVs still sent ACR-like traffic, including in 60 percent of HDMI tests.
+
+So turning it off is still worth doing. On many TVs it cuts tracking a lot, but on some it may not stop all of it.
+
+Let me give you a recent example.
+
+A researcher named Gabriel Werneck tested a Hisense TV sold in the UK, running Hisense's VIDAA system.
+
+The researcher had turned off personalised ads. Most of us would think, done, tracking is off.
+
+File: `04.m4a`
+
+### Chunk 05  (3. The Hisense case, 4. Why it matters; 119 words, about 50 seconds)
+
+But the TV kept sending audio fingerprints to an advertising company called Nexxen, about every 2.7 seconds. These were fingerprints of the sound the TV was playing, not recordings of people in the room.
+
+What stopped it was a different setting, called Enhanced Viewing Service.
+
+Now the limits, because they matter. This was one researcher, testing one TV model. Other models and other countries may behave differently. And at the time of this research, Hisense had not replied publicly.
+
+So I'm not telling you every Hisense TV does this. I'm telling you the lesson.
+
+The switch with the obvious name may not be the switch that matters.
+
+You might ask, who cares if a company knows I watch cricket?
+
+File: `05.m4a`
+
+### Chunk 06  (4. Why it matters; 105 words, about 40 seconds)
+
+One match is not much. Months of viewing is different. It can show when you are home, when you sleep, what language you watch, what your children watch, and what you are curious about.
+
+That is useful to advertisers.
+
+In 2017, the United States Federal Trade Commission said the TV maker Vizio had collected second by second viewing data from 11 million TVs without proper consent, and sold it. Vizio paid 2.2 million dollars to settle.
+
+In December 2025, the state of Texas sued five TV makers: Sony, Samsung, LG, Hisense and TCL. Texas alleged that they collected viewing data without people properly understanding it.
+
+File: `06.m4a`
+
+### Chunk 07  (4. Why it matters, 5. Brand by brand, Samsung; 123 words, about 50 seconds)
+
+Those are allegations, not a court's finding. Samsung and LG have since reached agreements with Texas, promising clearer consent. Those agreements are about people in Texas. So don't assume your TV changed. Check it.
+
+The cases against Sony, Hisense and TCL were still pending when I researched this.
+
+Menu names change between models, years and software updates. If your menu looks different, search inside Settings for the feature name I mention.
+
+Open Settings. Look for Terms and Privacy. On some models it is under Support. On newer ones it is under General and Privacy.
+
+Inside, open Privacy Choices.
+
+Turn off Viewing Information Services. That is Samsung's name for the ACR switch.
+
+Then turn off Interest Based Advertising. That controls ads chosen for you.
+
+File: `07.m4a`
+
+### Chunk 08  (Samsung, LG, Sony, Google TV and Android TV: Xiaomi, TCL, OnePlus and others; 135 words, about 55 seconds)
+
+If you never talk to your TV, turn off Voice Recognition Services too.
+
+Open Settings, then All Settings. Go to General, then System, then Additional Settings.
+
+Find Live Plus and turn it off. Live Plus is LG's name for this.
+
+In the same area, find the advertising options and turn on Limit Ad Tracking. Notice that this one you switch on, not off.
+
+Many Sony TVs have a feature called Samba Interactive TV. Search your settings for that name. You may find it under System Preferences, Privacy, or Initial Setup.
+
+Disable it.
+
+Some newer Sony models don't include it at all. If you can't find it, move to the Google TV steps, because Sony TVs run Google's TV software.
+
+If your TV runs Google TV, open Settings, then Privacy, then Ads. Choose Delete advertising ID.
+
+File: `08.m4a`
+
+### Chunk 09  (Google TV and Android TV: Xiaomi, TCL, OnePlus and others, Hisense with VIDAA; 124 words, about 50 seconds)
+
+An advertising ID is a number apps use to recognise your TV for ads. Deleting it limits that. It does not remove ads. On older Android TV menus, look under Device Preferences.
+
+Next, search your settings for Samba Interactive TV, Viewing Information, or anything similar. If it is there, turn it off.
+
+On TCL TVs, also look for Limit Ad Tracking and switch it on.
+
+I'll be honest here. I could not find an official page from Xiaomi or OnePlus showing a content recognition switch. That does not prove there is none, and it does not prove there is one. So read each item in your privacy menu.
+
+Open Settings, then Support, then the disclaimer and privacy section.
+
+Untick Enhanced Viewing Service and save.
+
+File: `09.m4a`
+
+### Chunk 10  (Hisense with VIDAA, Amazon Fire TV; 122 words, about 50 seconds)
+
+Then look in your settings for Automatic Content Recognition, and make sure it is off. Turn off personalised ads as well, but remember the case we just saw. That switch alone was not enough.
+
+If your Hisense runs Google TV, use the Google TV steps too.
+
+Open Settings, then Preferences, then Privacy Settings.
+
+If you have a Fire TV smart TV, you should see Automatic Content Recognition. Turn it off.
+
+On the same screen, turn off Interest-based Ads, Device Usage Data, and Collect App Usage Data.
+
+If you use a Fire TV Stick plugged into another brand of TV, you have two things to check: the stick, and the TV it is plugged into. Turning off one does not change the other.
+
+File: `10.m4a`
+
+### Chunk 11  (6. Three habits for any TV; 131 words, about 50 seconds)
+
+First, slow down on setup screens. When a TV asks you to agree to many things, read each box. You can often say no to viewing data and still use your apps.
+
+Second, reset or delete the advertising ID wherever your TV offers it.
+
+Third, check again after a big software update, or after a factory reset. Setup screens and options can change, and you want to know what yours is set to today.
+
+One optional step, if you want more. If you only use a streaming stick or console, you can keep the TV itself off your Wi-Fi. Its smart features will stop working. Check the stick or console settings too.
+
+And remember, your streaming apps have their own privacy settings, and they still know what you watch inside them.
+
+File: `11.m4a`
+
+### Chunk 12  (7. The 60 second checklist, 8. Close; 116 words, about 45 seconds)
+
+Here is the whole video in one minute. Pause it and do it now.
+
+One. Find the privacy menu in your TV's settings.
+
+Two. Turn off content recognition. Samsung calls it Viewing Information Services. LG calls it Live Plus. Many Sony TVs use Samba Interactive TV. Hisense VIDAA uses Enhanced Viewing Service. Fire TV smart TVs call it Automatic Content Recognition.
+
+Three. Turn off interest based ads, or turn on Limit Ad Tracking.
+
+Four. Delete or reset the advertising ID.
+
+Five. Turn off voice features you don't use.
+
+Six. Check again after the next big update.
+
+Optional: if you only use a stick or console, keep the TV off Wi-Fi. Smart features stop.
+
+One last thought.
+
+File: `12.m4a`
+
+### Chunk 13  (8. Close; 75 words, about 30 seconds)
+
+You watched this video, so you will probably fix your TV. But think about the TV in your parents' house. Someone set it up in a hurry and pressed Agree to everything.
+
+They are not going to search for this menu. You are.
+
+The next time you visit, borrow the remote for five minutes.
+
+Tell me in the comments which brand you have, and what you found switched on. I'm AD, and this is ad.cybersec.
+
+File: `13.m4a`
+
+---
+
 ## Titles (pick one)
 
 1. Is Your Smart TV Spying on You? How to Check Any Brand
