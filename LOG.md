@@ -89,3 +89,5 @@ The Dec 3 Instagram reels were also posted to YouTube on Dec 4 (see below).
 | WordPress sites hijacked through WP Rocket | https://www.instagram.com/reel/DgehHvlxwbo/ | https://youtu.be/30wZqlKCqMU |
 | Foxconn confirms breach, hackers demand $15M in Bitcoin | https://www.instagram.com/reel/Dgeg4MhyLOO/ | https://youtu.be/nv2_QRJY4cs |
 | 3 ISP servers backdoored in 13 minutes with AI in the loop | https://www.instagram.com/reel/Dgeg29iOLqV/ | https://youtu.be/DvYe0Swvfgk |
+
+- 2026-12-09: AD decided NOT to use his own face or voice for now. Narration stays ElevenLabs Liam (voice_id TX3LPaxmHKxFdv7VOQHJ), energetic delivery. Visual style still open (AD says the engine look reads as AI-made). Paid ElevenLabs plan still needed before publishing.
