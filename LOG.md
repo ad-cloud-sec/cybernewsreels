@@ -17,13 +17,18 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## 2026-12-09 FINAL (chat): animated style + Free-License Mixkit B-roll (captions: captions/2026-12-09.md, code: pipeline/render_dec09_broll.py)
 
-Status: INSTAGRAM POSTED Dec 9, 18:55 UTC (AD said "Post em"). Pinned-comment questions posted as comments, AD must pin them. YouTube upload in progress.
+Status: POSTED Dec 9, 18:55 UTC (AD said "Post em"), Instagram and YouTube. Pinned-comment questions posted as comments, AD must pin them (the APIs can't).
 
-| Story | Instagram |
-|---|---|
-| WhatsApp Scam Alert | https://www.instagram.com/reel/DgvRReKhHsp/ |
-| Chaos ransomware takedown | https://www.instagram.com/reel/DgvRUpdALTi/ |
-| Patch Tuesday, 2 exploited zero-days | https://www.instagram.com/reel/DgvRRk0SWAi/ |
+YouTube quota ran out mid-run (about 18:56 UTC). The three Shorts are public, but these steps FAILED and must be retried after the quota resets (midnight Pacific, 08:00 UTC Dec 10):
+- [ ] PUT videos?part=status with containsSyntheticMedia true (full body as in CLAUDE.md step 3) on dvck_1bgK7A (WhatsApp) and UstXwbeSaFo (Patch). Chaos DNG_Lrj3eXg was set OK. Until then those two lack the YouTube AI label (caption has the AI voiceover line).
+- [ ] Post the WhatsApp question comment on dvck_1bgK7A: "Did Scam Alert show up in your settings yet? Android or iPhone? 👇"
+
+| Story | Instagram | YouTube |
+|---|---|---|
+| WhatsApp Scam Alert | https://www.instagram.com/reel/DgvRReKhHsp/ | https://youtu.be/dvck_1bgK7A |
+| Chaos ransomware takedown | https://www.instagram.com/reel/DgvRUpdALTi/ | https://youtu.be/DNG_Lrj3eXg |
+| Patch Tuesday, 2 exploited zero-days | https://www.instagram.com/reel/DgvRRk0SWAi/ | https://youtu.be/UstXwbeSaFo |
+
 
 Voice Kokoro am_liam.
 
