@@ -48,9 +48,9 @@ def tts(text):
         if len(idx): s = s[max(0, idx[0] - 200): idx[-1] + 800]
         return s.astype(np.float32)
     if text.startswith("PH:"):
-        s, sr = _kok.create(text[3:], voice="am_michael", speed=1.08, lang="en-us", is_phonemes=True)
+        s, sr = _kok.create(text[3:], voice=_os.environ.get("KOKORO_VOICE","am_michael"), speed=1.08, lang="en-us", is_phonemes=True)
     else:
-        s, sr = _kok.create(text, voice="am_michael", speed=1.2, lang="en-us")
+        s, sr = _kok.create(text, voice=_os.environ.get("KOKORO_VOICE","am_michael"), speed=1.2, lang="en-us")
     assert sr == SR
     # trim silence
     a = np.abs(s); idx = np.where(a > 0.01)[0]
