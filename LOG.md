@@ -144,3 +144,8 @@ The Dec 3 Instagram reels were also posted to YouTube on Dec 4 (see below).
 - 2026-12-09: AD chose free Kokoro voice am_liam (Apache 2.0) for narration, since he will not pay for ElevenLabs. Use KOKORO_VOICE=am_liam. Visual direction: stock footage plus captions (stills first, not saved as style until AD confirms). Pexels/Pixabay return 403 from the shell, need another route for clips.
 
 - 2026-12-10 AD feedback: covers on all posts so far are poor. New cover rule added to CLAUDE.md (dedicated cover images, cover_url, YouTube thumbnails). Applies from the next batch. Open item: retrofit YouTube thumbnails on existing Shorts if AD wants.
+
+### 2026-12-10 08:10 UTC Dec 9 YouTube fixes DONE
+- [x] containsSyntheticMedia true set (full status body) on dvck_1bgK7A and UstXwbeSaFo, confirmed in the PUT responses.
+- [x] WhatsApp question comment posted on dvck_1bgK7A. AD: pin it.
+- [ ] Dec 10 Shorts (HashiCorp, NemesIIS, India I4C) still to upload to YouTube. Quota has reset. Waiting on dedicated thumbnails per the new cover rule.
