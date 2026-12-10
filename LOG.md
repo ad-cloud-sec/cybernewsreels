@@ -38,6 +38,7 @@ Stories (URLs https://ad-cloud-sec.github.io/cybernewsreels/reels/2026-12-11/<sl
 Checked Mixkit licenses: Free 41121, 1787, 4985, 40677 (last two not used). Restricted (do not use): 11800, 38731, 46991, 47798, 30687, 31350, 46992, 47795, 47790, 38787 (all the bitcoin clips).
 Fix in render_dec11: k.hacker/k.server take a pixel size (render_dec10 n_req passed 1.0, so its hacker was a dot).
 Kokoro says "Upbit" as "a bit": write "Up bit" in `say`.
+On-screen source line added under the header for all 6 videos (AD: "make sure we add source"), via pipeline/srcline_dec11.py. Sources are also in every caption. AD kept the FBI cover as is.
 Rejected for this batch: FortiManager CVE-2026-147577 and Cisco ESG zero-day (admin only), Windows Bluetooth bug (not security), ChatGPT outage (not security).
 
 ## 2026-12-10 (chat, TAKEN OVER at 06:0x UTC by a second chat session on AD's instruction "do whatever you need, post these now"; if you are the first session, STOP and do not post) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
