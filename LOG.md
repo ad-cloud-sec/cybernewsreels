@@ -19,7 +19,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate cyber_sec_101 profile. Beginner lessons, 2 to 3 a week suggested. Carousels or single illustrations are fine, not only video. Lives in `cyber101/`.
 
-- #1 Supply chain attacks (6-slide carousel): `cyber101/2026-12-10-supply-chain/`, code `cyber101/render_01.py`. RENDERED, WAITING for AD's approval. NOT posted.
+- #1 Supply chain attacks (6-slide carousel): `cyber101/2026-12-10-supply-chain/`, code `cyber101/render_01.py`. APPROVED by AD Dec 10, with a trending song. NOT posted via API: it cannot add music to carousels. AD to post from the Instagram app with Add audio. Do not API-post it, to avoid a duplicate. Record the permalink here once up.
 
 ## 2026-12-10 (chat, TAKEN OVER at 06:0x UTC by a second chat session on AD's instruction "do whatever you need, post these now"; if you are the first session, STOP and do not post) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
 
