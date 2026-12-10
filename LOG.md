@@ -32,12 +32,16 @@ Status: Instagram POSTED (AD: "Post them"), with dedicated covers via cover_url.
 
 | Story | Instagram | YouTube |
 |---|---|---|
-| Nestle confirms cyberattack | https://www.instagram.com/reel/DgyB0MVBQzi/ | pending |
-| FBI jobs portal hack, 100,000+ exposed | https://www.instagram.com/reel/DgyB0hhBbhx/ | pending |
-| "Quantum upgrade" crypto scam | https://www.instagram.com/reel/DgyB0dIOUBN/ | pending |
+| Nestle confirms cyberattack | https://www.instagram.com/reel/DgyB0MVBQzi/ | https://youtu.be/WYefqZIlku0 |
+| FBI jobs portal hack, 100,000+ exposed | https://www.instagram.com/reel/DgyB0hhBbhx/ | https://youtu.be/nRDpE-XQ_EU |
+| "Quantum upgrade" crypto scam | https://www.instagram.com/reel/DgyB0dIOUBN/ | https://youtu.be/yfl9dxWLPKE |
 
 Question comments posted on all three. AD: pin them (APIs can't pin).
-Open: YouTube Shorts for Dec 10 (3) and Dec 11 (3) still to upload, about 1,600 quota units each, so not all 6 fit in one day.
+YouTube Shorts uploaded Dec 10 ~20:45 UTC (AD: "Post now"). Quota ran out partway through the follow-up calls. Retry after the reset at 08:00 UTC Dec 11:
+- [x] WYefqZIlku0 (Nestle): AI label set, thumbnail set. [ ] question comment: "Have you got any \"Nestlé\" or \"Nespresso\" emails this week? 👇"
+- [x] nRDpE-XQ_EU (FBI): AI label, comment, thumbnail all done.
+- [ ] yfl9dxWLPKE (Quantum scam): AI label (full status PUT), comment "Have you seen a \"quantum upgrade\" message yet? Where did it come from? 👇", thumbnail covers/16_quantum_upgrade_crypto_scam_yt.jpg. Public WITHOUT the YouTube AI label until fixed (caption has the AI line).
+- [ ] Dec 10 Shorts (HashiCorp, NemesIIS, India I4C) still not on YouTube.
 
 AD asked for three more right away after good views on Dec 10.
 
