@@ -26,6 +26,20 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 - Dec 10: AD rejected the Chat theme ("boring, not like cyber security education"). Do not use it. Trying an illustrated attack-diagram look (dark navy circuit background, red attacker, green defence): `cyber101/sample_attack_diagram.py`, 2 sample slides sent, waiting for AD. Nothing from #2 is posted.
 - Dec 10: comic art for all 6 slides done (`cyber101/comic.py`). AD approved posting ("Let's post this") and wants Gemini art kept but with a better, more appealing style (read as: from the next post). POSTED: https://www.instagram.com/p/DgwhHikoV18/ . Question comment posted, AD to pin. For #3: show AD a few more appealing style options (Gemini art) before building.
 
+## 2026-12-11 (chat) (captions: captions/2026-12-11.md, code: pipeline/render_dec11.py, covers: pipeline/covers_dec11.py)
+
+Status: RENDERED, on Pages, covers made (first batch under the new cover rule). WAITING for AD's approval. NOT posted. AD asked for three more right away after good views on Dec 10.
+
+Stories (URLs https://ad-cloud-sec.github.io/cybernewsreels/reels/2026-12-11/<slug>.mp4, covers in covers/<slug>.jpg and <slug>_yt.jpg):
+- 14_nestle_confirms_cyberattack: Nestle confirmed Dec 10. Emperador ($80M, 51 GB) and The Cabal (987,400 records) shown as claims.
+- 15_fbi_jobs_portal_hack_100k: FBI told Congress 100,000+ exposed (Raskin letter Dec 9/10). Kept neutral, no cover-up allegations.
+- 16_quantum_upgrade_crypto_scam: Binance (Dec 5) and Upbit (Dec 10) cold-wallet moves, scam warnings.
+
+Checked Mixkit licenses: Free 41121, 1787, 4985, 40677 (last two not used). Restricted (do not use): 11800, 38731, 46991, 47798, 30687, 31350, 46992, 47795, 47790, 38787 (all the bitcoin clips).
+Fix in render_dec11: k.hacker/k.server take a pixel size (render_dec10 n_req passed 1.0, so its hacker was a dot).
+Kokoro says "Upbit" as "a bit": write "Up bit" in `say`.
+Rejected for this batch: FortiManager CVE-2026-147577 and Cisco ESG zero-day (admin only), Windows Bluetooth bug (not security), ChatGPT outage (not security).
+
 ## 2026-12-10 (chat, TAKEN OVER at 06:0x UTC by a second chat session on AD's instruction "do whatever you need, post these now"; if you are the first session, STOP and do not post) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
 
 FIRST SESSION STOPPED at ~06:25 UTC after seeing the takeover note: it posted nothing to Instagram or YouTube for Dec 10, deleted its scheduled YouTube follow-up, and only re-encoded reels/2026-12-10/*.mp4 to about 7 to 8 MB (6 Mbps, same content; the first push was 50 to 57 MB because of the film grain). Renderer now caps bitrate (crf 21, maxrate 6M). The Dec 9 YouTube fixes (AI label on dvck_1bgK7A and UstXwbeSaFo, WhatsApp comment) are still open for whichever session owns posting.
