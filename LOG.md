@@ -28,7 +28,18 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 
 ## 2026-12-11 (chat) (captions: captions/2026-12-11.md, code: pipeline/render_dec11.py, covers: pipeline/covers_dec11.py)
 
-Status: RENDERED, on Pages, covers made (first batch under the new cover rule). WAITING for AD's approval. NOT posted. AD asked for three more right away after good views on Dec 10.
+Status: Instagram POSTED (AD: "Post them"), with dedicated covers via cover_url. YouTube NOT yet uploaded.
+
+| Story | Instagram | YouTube |
+|---|---|---|
+| Nestle confirms cyberattack | https://www.instagram.com/reel/DgyB0MVBQzi/ | pending |
+| FBI jobs portal hack, 100,000+ exposed | https://www.instagram.com/reel/DgyB0hhBbhx/ | pending |
+| "Quantum upgrade" crypto scam | https://www.instagram.com/reel/DgyB0dIOUBN/ | pending |
+
+Question comments posted on all three. AD: pin them (APIs can't pin).
+Open: YouTube Shorts for Dec 10 (3) and Dec 11 (3) still to upload, about 1,600 quota units each, so not all 6 fit in one day.
+
+AD asked for three more right away after good views on Dec 10.
 
 Stories (URLs https://ad-cloud-sec.github.io/cybernewsreels/reels/2026-12-11/<slug>.mp4, covers in covers/<slug>.jpg and <slug>_yt.jpg):
 - 14_nestle_confirms_cyberattack: Nestle confirmed Dec 10. Emperador ($80M, 51 GB) and The Cabal (987,400 records) shown as claims.
