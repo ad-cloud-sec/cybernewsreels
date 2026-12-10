@@ -19,3 +19,4 @@ Every stock asset used in a published video. Free License only.
 | 2026-12-10 | cyber101_01_supply_chain | Hands of a person typing on a cell phone | https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/ | Mixkit Stock Video Free License | Slide 5 (still frame) |
 | 2026-12-10 | cyber101_02_passkeys | Happy man texting on his smartphone | https://mixkit.co/free-stock-video/happy-man-texting-on-his-smartphone-41174/ | Mixkit Stock Video Free License | Slide 1 (still frame) |
 | 2026-12-10 | cyber101_02_passkeys | Hands of a young woman typing on her smartphone | https://mixkit.co/free-stock-video/hands-of-a-young-woman-typing-on-her-smartphone-39774/ | Mixkit Stock Video Free License | Slide 2 (still frame) |
+- Bangers font (pipeline/fonts/Bangers-Regular.ttf): SIL Open Font License 1.1, https://github.com/googlefonts/bangers
