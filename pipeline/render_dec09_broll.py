@@ -133,17 +133,30 @@ def sc_m_azure(d, lt, dur):
 def sc_m_fix(d, lt, dur):
     card_list(d, 70, 220, 940, "TODAY", ["Install December updates", "Check Exchange mitigation", "Rotate exposed APIM secrets", "Review APIM activity"], lt, 0.1, ACC)
 
+def _btag(text, col, fg, y=300, size=64):
+    def f(d, lt, dur):
+        if lt > 0.15: tag(d, W // 2, y, text, col, fg, size)
+    return f
+
+sc_bw_hook = _btag("UNKNOWN NUMBER?", YEL, DARK)
+sc_bc_hook = _btag("RANSOMWARE GANG: CHAOS", RED, TEXT, size=56)
+sc_bc_arrest = _btag("4 ARRESTED IN UKRAINE", YEL, DARK)
+sc_bm_hook = _btag("1,329 FLAWS FIXED", ACC, DARK)
+
 k.SCENES.update({n[3:]: f for n, f in list(globals().items()) if n.startswith("sc_") and callable(f)})
+
+BROLL = {"bw_hook": "4915.mp4", "bc_hook": "31378.mp4", "bc_arrest": "4290.mp4", "bm_hook": "50742.mp4"}
 
 def S(scene, say, show=None, impact=None):
     s = {"scene": scene, "say": say, "show": (show or say).upper()}
+    if scene in BROLL: s["broll"] = BROLL[scene]; s["broll_start"] = {"bc_arrest": 1.0, "bc_hook": 3.5}.get(scene, 0)
     if impact: s["impact"] = impact
     return s
 
 OUT = {"scene": "outro", "say": PF.OUTRO_SAY, "show": PF.OUTRO_SHOW}
 STORIES = {
  "wa": {"slug": "08_whatsapp_scam_alert", "segments": [
-  S("w_hook", "Got a message from a stranger on WhatsApp? Your phone can now warn you."),
+  S("bw_hook", "Got a message from a stranger on WhatsApp? Your phone can now warn you."),
   S("w_alert", "WhatsApp is rolling out Scam Alert. It pauses chats from unknown numbers that look like a scam."),
   S("w_phone", "The check runs on your phone, so your chats stay encrypted."),
   S("w_off", "The catch? It's off by default.", impact="0.5"),
@@ -151,16 +164,16 @@ STORIES = {
   S("w_caveat", "It's rolling out in phases, and it won't catch everything. So never pay a stranger."),
   OUT]},
  "chaos": {"slug": "09_chaos_ransomware_takedown", "segments": [
-  S("c_hook", "A ransomware gang called Chaos just lost its websites.", impact="0.45"),
+  S("bc_hook", "A ransomware gang called Chaos just lost its websites.", impact="0.45"),
   S("c_sites", "German police revealed they seized its dark web leak and extortion sites, with international partners."),
-  S("c_arrest", "In Ukraine, police arrested four suspects after 70 searches."),
+  S("bc_arrest", "In Ukraine, police arrested four suspects after 70 searches."),
   S("c_scale", "Investigators link the group to more than 670 victims, and about 370 million dollars in damage."),
   S("c_names", "They say it's the same crew once known as Royal, and then BlackSuit. New name, same people.",
     "They say it's the same crew once known as Royal, and then BlackSuit. New name, same people."),
   S("c_fix", "Gangs rebrand. Your defence shouldn't wait. Keep an offline backup, and test that it restores."),
   OUT]},
  "patch": {"slug": "10_patch_tuesday_two_zero_days", "segments": [
-  S("m_hook", "Microsoft just fixed more than thirteen hundred flaws. But check these two first.",
+  S("bm_hook", "Microsoft just fixed more than thirteen hundred flaws. But check these two first.",
     "Microsoft just fixed more than 1,300 flaws. But check these two first."),
   S("m_two", "Attackers are already exploiting Exchange Server and Azure A.P.I. Management.",
     "Attackers are already exploiting Exchange Server and Azure API Management."),

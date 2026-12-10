@@ -15,6 +15,14 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-10 (chat, IN PROGRESS: do not duplicate) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
+
+Status: RENDERING in the chat session. AD approved posting ("Good let's post these"). Instagram posts as soon as renders pass QA. YouTube waits for the quota reset at 08:00 UTC (1:30 PM IST); chat has a follow-up scheduled to upload the Shorts then, plus the Dec 9 fixes (AI label on dvck_1bgK7A and UstXwbeSaFo, WhatsApp comment).
+
+Stories: 11 HashiCorp breach (CI bot compromise Dec 5, HCP Terraform suspended Dec 9), 12 NemesIIS CVE-2026-142748 exploited a day after the patch, 13 India I4C warning on AI-agent bank fraud (+ Haryana Rs 100.86 crore).
+
+Animation upgrade (render4.py): B-roll gets a Ken Burns push-in and a crop position (`broll_x`), glitch transitions replace the white flash, and every frame gets a vignette and light film grain. The B-roll code lost in the Dec 9 merge was recovered from a dangling stash.
+
 ## 2026-12-09 FINAL (chat): animated style + Free-License Mixkit B-roll (captions: captions/2026-12-09.md, code: pipeline/render_dec09_broll.py)
 
 Status: POSTED Dec 9, 18:55 UTC (AD said "Post em"), Instagram and YouTube. Pinned-comment questions posted as comments, AD must pin them (the APIs can't).

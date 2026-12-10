@@ -1,6 +1,6 @@
 # "Kinetic" style: big animated scenes, word-synced captions, camera moves, SFX.
 import os, sys, math, subprocess
-import numpy as np, soundfile as sf
+import numpy as np, soundfile as sf, cv2
 from PIL import Image, ImageDraw
 import render3 as b
 from render import tts, music_bed, whoosh, ease_out, ease_back, SR
@@ -276,6 +276,50 @@ def caption(c, words, idx, k):
         d.text((x + wb / 2, y), w, font=ff, fill=ACC if cur else TEXT, stroke_width=7, stroke_fill=DARK, anchor="mm")
         x += wb + d.textlength(" ", font=f) + 8
 
+# ---- finishing: vignette, film grain, glitch cut (drawn once / cheap per frame) ----
+_yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32)
+_r = np.sqrt(((_xx - W / 2) / (W * 0.62)) ** 2 + ((_yy - H / 2) / (H * 0.62)) ** 2)
+VIG = np.repeat(np.clip(255 * (1.08 - 0.42 * _r ** 2.2), 150, 255).astype(np.uint8)[:, :, None], 3, 2)
+_rng = np.random.default_rng(7)
+GRAIN = [np.repeat(cv2.resize(_rng.integers(0, 7, (H // 2, W // 2), dtype=np.uint8), (W, H), interpolation=cv2.INTER_NEAREST)[:, :, None], 3, 2) for _ in range(4)]
+del _yy, _xx, _r
+
+def glitch(canvas, amt, seed):
+    """RGB split + sliced horizontal offsets, strength amt in 0..1."""
+    a = np.array(canvas.convert("RGB")); rng = np.random.default_rng(seed)
+    sh = int(22 * amt)
+    if sh:
+        a[:, :, 0] = np.roll(a[:, :, 0], sh, 1); a[:, :, 2] = np.roll(a[:, :, 2], -sh, 1)
+    for _ in range(int(9 * amt)):
+        y = int(rng.integers(0, H - 80)); hgt = int(rng.integers(8, 70)); dx = int(rng.integers(-60, 60) * amt)
+        a[y:y + hgt] = np.roll(a[y:y + hgt], dx, 1)
+    return Image.fromarray(a).convert("RGBA")
+
+class BRoll:
+    """Streams a stock clip as full-bleed 9:16 frames (center crop, darkened). Used when a segment has "broll"."""
+    def __init__(self, path, start=0.0, x=0.5, zoom=0.08):
+        # oversize by zoom, then crop a shrinking window per frame (Ken Burns push-in)
+        self.zoom = zoom; self.i = 0; self.ow, self.oh = int(W * (1 + zoom)), int(H * (1 + zoom))
+        vf = "crop=ih*9/16:ih:(iw-ih*9/16)*%.3f:0,scale=%d:%d,eq=brightness=-0.03:saturation=0.95" % (x, self.ow, self.oh)
+        self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", str(start), "-i", path, "-vf", vf,
+                                   "-r", str(FPS), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        self.n = self.ow * self.oh * 3
+    def frame(self):
+        buf = self.p.stdout.read(self.n)
+        a = np.frombuffer(buf, np.uint8).reshape(self.oh, self.ow, 3)
+        k = 1 + self.zoom * (1 - min(1, self.i / (FPS * 6)))  # zoom from 1+zoom down to 1 over 6 s
+        cw, ch = int(W * k), int(H * k); x0, y0 = (self.ow - cw) // 2, (self.oh - ch) // 2
+        a = cv2.resize(a[y0:y0 + ch, x0:x0 + cw], (W, H), interpolation=cv2.INTER_LINEAR); self.i += 1
+        img = Image.fromarray(a).convert("RGBA")
+        g = Image.linear_gradient("L").resize((W, H))  # darker at bottom for captions
+        shade = Image.new("RGBA", (W, H), (6, 10, 18, 0)); shade.putalpha(g.point(lambda v: 40 + v * 110 // 255))
+        img.alpha_composite(shade)
+        ImageDraw.Draw(img).text((W - 40, H - 60), "ILLUSTRATIVE FOOTAGE", font=mono(24), fill=(200, 200, 200), anchor="rs")
+        return img
+    def close(self):
+        try: self.p.kill()
+        except Exception: pass
+
 def build(story):
     slug = story["slug"]; print("==", slug, flush=True)
     t = 0.2; tl = []; voice = []
@@ -299,6 +343,7 @@ def build(story):
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav,
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
                            "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4], stdin=subprocess.PIPE)
+    br = None; br_cur = -1
     for fi in range(int(total * FPS)):
         tt = fi / FPS; cur = 0
         for i, x in enumerate(tl):
@@ -314,17 +359,27 @@ def build(story):
         if z != 1:
             lw, lh = int(W * z), int(H * z)
             layer = layer.resize((lw, lh), Image.BILINEAR).crop(((lw - W) // 2, (lh - H) // 2, (lw - W) // 2 + W, (lh - H) // 2 + H))
-        canvas = b.background(tt)
+        if seg.get("broll"):
+            if br_cur != cur:
+                if br: br.close()
+                br = BRoll(os.path.join(os.path.dirname(os.path.abspath(__file__)), "stock", seg["broll"]), seg.get("broll_start", 0), seg.get("broll_x", 0.5)); br_cur = cur
+            canvas = br.frame()
+        else:
+            if br: br.close(); br = None; br_cur = -1
+            canvas = b.background(tt)
         b.header(canvas, cur, len(tl), min(1, lt / x["dur"]), tt)
         canvas.alpha_composite(layer, (ox, oy))
         # flash on scene cut
-        if cur > 0 and lt < 0.08:
-            canvas.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(90 * (1 - lt / 0.08)))))
+        if cur > 0 and lt < 0.12:
+            canvas = glitch(canvas, 1 - lt / 0.12, fi)
         # word-synced caption: show a 3-word window around current word
         wi = max([i for i, s0 in enumerate(x["wt"]) if s0 <= tt] or [0])
         g0 = (wi // 3) * 3
         caption(canvas, x["words"][g0:g0 + 3], wi - g0, tt - x["wt"][wi])
-        ff.stdin.write(canvas.convert("RGB").tobytes())
+        out = np.asarray(canvas.convert("RGB"))
+        out = cv2.multiply(out, VIG, scale=1 / 255)
+        out = cv2.add(out, GRAIN[fi % len(GRAIN)])
+        ff.stdin.write(out.tobytes())
     ff.stdin.close(); ff.wait(); print("done", mp4, round(total, 1), "s", flush=True)
 
 STORY = {
