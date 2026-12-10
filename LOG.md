@@ -15,7 +15,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
-## 2026-12-10 (chat, IN PROGRESS: do not duplicate) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
+## 2026-12-10 (chat, TAKEN OVER at 06:0x UTC by a second chat session on AD's instruction "do whatever you need, post these now"; if you are the first session, STOP and do not post) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
 
 Status: RENDERING in the chat session. AD approved posting ("Good let's post these"). Instagram posts as soon as renders pass QA. YouTube waits for the quota reset at 08:00 UTC (1:30 PM IST); chat has a follow-up scheduled to upload the Shorts then, plus the Dec 9 fixes (AI label on dvck_1bgK7A and UstXwbeSaFo, WhatsApp comment).
 
