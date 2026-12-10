@@ -25,7 +25,9 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 
 ## 2026-12-10 (chat, TAKEN OVER at 06:0x UTC by a second chat session on AD's instruction "do whatever you need, post these now"; if you are the first session, STOP and do not post) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
 
-Status: RENDERING in the chat session. AD approved posting ("Good let's post these"). Instagram posts as soon as renders pass QA. YouTube waits for the quota reset at 08:00 UTC (1:30 PM IST); chat has a follow-up scheduled to upload the Shorts then, plus the Dec 9 fixes (AI label on dvck_1bgK7A and UstXwbeSaFo, WhatsApp comment).
+FIRST SESSION STOPPED at ~06:25 UTC after seeing the takeover note: it posted nothing to Instagram or YouTube for Dec 10, deleted its scheduled YouTube follow-up, and only re-encoded reels/2026-12-10/*.mp4 to about 7 to 8 MB (6 Mbps, same content; the first push was 50 to 57 MB because of the film grain). Renderer now caps bitrate (crf 21, maxrate 6M). The Dec 9 YouTube fixes (AI label on dvck_1bgK7A and UstXwbeSaFo, WhatsApp comment) are still open for whichever session owns posting.
+
+Original status: RENDERING in the chat session. AD approved posting ("Good let's post these"). Instagram posts as soon as renders pass QA. YouTube waits for the quota reset at 08:00 UTC (1:30 PM IST); chat has a follow-up scheduled to upload the Shorts then, plus the Dec 9 fixes (AI label on dvck_1bgK7A and UstXwbeSaFo, WhatsApp comment).
 
 Stories: 11 HashiCorp breach (CI bot compromise Dec 5, HCP Terraform suspended Dec 9), 12 NemesIIS CVE-2026-142748 exploited a day after the patch, 13 India I4C warning on AI-agent bank fraud (+ Haryana Rs 100.86 crore).
 
