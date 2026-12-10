@@ -29,6 +29,13 @@ Stories: 11 HashiCorp breach (CI bot compromise Dec 5, HCP Terraform suspended D
 
 Animation upgrade (render4.py): B-roll gets a Ken Burns push-in and a crop position (`broll_x`), glitch transitions replace the white flash, and every frame gets a vignette and light film grain. The B-roll code lost in the Dec 9 merge was recovered from a dangling stash.
 
+### 2026-12-10 Instagram POSTED (06:12 UTC, approved by AD: "post these now")
+- 11 HashiCorp: https://www.instagram.com/reel/Dgwer31CjOw/ (question comment posted)
+- 12 NemesIIS: https://www.instagram.com/reel/DgwesQXhM5p/ (question comment posted)
+- 13 India I4C: https://www.instagram.com/reel/DgwesrLIDu-/ (question comment posted)
+- YouTube Dec 10 Shorts: NOT yet uploaded, waiting for quota reset at 08:00 UTC. Status of the batch: Instagram done, YouTube pending.
+- AD: pin the 3 Instagram question comments (APIs can't pin).
+
 ## 2026-12-09 FINAL (chat): animated style + Free-License Mixkit B-roll (captions: captions/2026-12-09.md, code: pipeline/render_dec09_broll.py)
 
 Status: POSTED Dec 9, 18:55 UTC (AD said "Post em"), Instagram and YouTube. Pinned-comment questions posted as comments, AD must pin them (the APIs can't).
