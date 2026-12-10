@@ -20,6 +20,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate cyber_sec_101 profile. Beginner lessons, 2 to 3 a week suggested. Carousels or single illustrations are fine, not only video. Lives in `cyber101/`.
 
 - #1 Supply chain attacks (6-slide carousel): `cyber101/2026-12-10-supply-chain/`, code `cyber101/render_01.py`. POSTED Dec 10 via API without music (AD: post now, he adds music in the app): https://www.instagram.com/p/DgwelVUFe1Y/ . Question comment posted, AD to pin. Images were served from raw.githubusercontent.com because GitHub Pages had not rebuilt.
+- Style rule from AD (Dec 10): use Mixkit imagery in Cyber 101 posts where necessary. Free License only, still frames from videos are fine, keep them visible enough to read as a picture, and log each in licenses.md. The overall series theme is not locked yet.
 
 ## 2026-12-10 (chat, TAKEN OVER at 06:0x UTC by a second chat session on AD's instruction "do whatever you need, post these now"; if you are the first session, STOP and do not post) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
 
