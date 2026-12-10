@@ -136,3 +136,5 @@ The Dec 3 Instagram reels were also posted to YouTube on Dec 4 (see below).
 - 2026-12-09: AD decided NOT to use his own face or voice for now. Narration stays ElevenLabs Liam (voice_id TX3LPaxmHKxFdv7VOQHJ), energetic delivery. Visual style still open (AD says the engine look reads as AI-made). Paid ElevenLabs plan still needed before publishing.
 
 - 2026-12-09: AD chose free Kokoro voice am_liam (Apache 2.0) for narration, since he will not pay for ElevenLabs. Use KOKORO_VOICE=am_liam. Visual direction: stock footage plus captions (stills first, not saved as style until AD confirms). Pexels/Pixabay return 403 from the shell, need another route for clips.
+
+- 2026-12-10 AD feedback: covers on all posts so far are poor. New cover rule added to CLAUDE.md (dedicated cover images, cover_url, YouTube thumbnails). Applies from the next batch. Open item: retrofit YouTube thumbnails on existing Shorts if AD wants.

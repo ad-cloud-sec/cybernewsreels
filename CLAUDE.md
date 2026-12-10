@@ -100,6 +100,14 @@ Use Mixkit (mixkit.co) stock video, music and sound effects **wherever they fit*
 - Outros use phoneme strings from `platform_cfg.py` (a `PH:` prefix).
 - `show` text is UPPERCASE and is what appears as captions.
 
+## Covers and thumbnails (AD, Dec 10, 2026: "the cover pics are not at all good, fix it next time")
+
+- Never rely on `thumb_offset` for the cover. It grabs a random mid-animation or mid-glitch frame.
+- Make a dedicated cover image per reel at 1080x1920, kept in `reels/<date>/covers/<slug>.jpg`: big hook text (max 6 words, UPPERCASE, high contrast), one clear visual, safe area for the Instagram grid crop (centre 1080x1350 must carry the text), no glitch or half-drawn frames, no logos.
+- Instagram: pass `cover_url` (the Pages URL of the jpg) in POST `/media` instead of `thumb_offset`.
+- YouTube: make a 1280x720 version and set it with `YOUTUBE_UPDATE_THUMBNAIL` after each upload.
+- Look at every cover (contact sheet) and show AD before posting. Posts already live cannot have the Instagram cover changed through the API.
+
 ## Posting (Composio MCP)
 
 Both surfaces need the Composio connector, with Instagram and YouTube connected.
