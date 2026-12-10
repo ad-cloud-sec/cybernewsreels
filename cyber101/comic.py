@@ -5,6 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(HERE, "2026-12-10-passkeys")
 def F(s): return ImageFont.truetype(os.path.join(HERE, "..", "pipeline", "fonts", "Bangers-Regular.ttf"), s)
 INK, YEL, RED, WHITE = (10, 10, 14), (255, 210, 40), (222, 36, 40), (255, 255, 255)
+BLUE = (24, 112, 220)
 def box(im, text, size, bg, fg, cx, cy, angle):
     f = F(size); d = ImageDraw.Draw(im); l, t, r, b = d.textbbox((0, 0), text, font=f)
     w, h = r - l + 70, b - t + 56
@@ -22,6 +23,10 @@ SLIDES = {
     2: [("TYPE IT ON A FAKE SITE...", 90, YEL, INK, 540, 195, 2), ("THEY KEEP IT!", 140, RED, WHITE, 560, 335, -3),
         ("Phishing pages copy real login screens.", 50, WHITE, INK, 540, 468, 1),
         ("Reuse that password? More accounts at risk.", 50, WHITE, INK, 540, 548, -1)],
+    3: [("A PASSKEY = TWO KEYS", 110, WHITE, INK, 540, 195, 2),
+        ("GOLD: PRIVATE. STAYS WITH YOU.", 70, YEL, INK, 540, 330, -2),
+        ("BLUE: PUBLIC. THE WEBSITE GETS IT.", 66, BLUE, WHITE, 540, 440, 1),
+        ("The blue key alone can't sign in as you.", 50, RED, WHITE, 540, 545, -1)],
 }
 
 for n, boxes in SLIDES.items():
