@@ -27,8 +27,16 @@ SLIDES = {
         ("GOLD: PRIVATE. STAYS WITH YOU.", 70, YEL, INK, 540, 330, -2),
         ("BLUE: PUBLIC. THE WEBSITE GETS IT.", 66, BLUE, WHITE, 540, 440, 1),
         ("The blue key alone can't sign in as you.", 50, RED, WHITE, 540, 545, -1)],
+    4: [("UNLOCK. YOU'RE IN.", 128, YEL, INK, 540, 200, 2), ("Fingerprint, face or PIN.", 66, WHITE, INK, 540, 336, -1),
+        ("Your private key is never sent.", 60, RED, WHITE, 540, 423, 1),
+        ("Your fingerprint stays on your device.", 52, WHITE, INK, 540, 504, -1)],
+    5: [("FAKE SITE?", 150, YEL, INK, 540, 215, 2), ("YOUR PASSKEY STAYS PUT!", 90, RED, WHITE, 560, 362, -3),
+        ("A passkey only works on the site that made it.", 48, WHITE, INK, 540, 478, 1)],
+    6: [("START TODAY", 134, YEL, INK, 540, 190, 2), ("1. Open your email's security settings", 56, WHITE, INK, 540, 305, -1),
+        ("2. Create a passkey on your own device", 56, WHITE, INK, 540, 388, 1),
+        ("3. Check your recovery options", 56, WHITE, INK, 540, 471, -1),
+        ("Still have a password? Keep it strong and unique.", 44, RED, WHITE, 540, 552, 1)],
 }
-
 for n, boxes in SLIDES.items():
     art = f"{D}/art/{n:02d}.png"
     if not os.path.exists(art): continue

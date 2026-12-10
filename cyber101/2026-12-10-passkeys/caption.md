@@ -2,7 +2,7 @@
 
 ## Caption
 
-Still typing passwords? 🔑
+Can your password be phished? 🎣
 
 A passkey lets you sign in the way you unlock your phone: fingerprint, face or PIN. There is no password to type into a fake website, because each passkey works only with the site that created it.
 
@@ -11,7 +11,7 @@ Start with your main email account, and check your recovery options while you ar
 💾 Save this for later
 🔁 Send it to someone who uses one password everywhere
 
-Made with AI assistance. Researched from the sources below. Stock imagery is illustrative.
+Made with AI assistance. Illustrations are AI generated. Researched from the sources below.
 
 Sources:
 • FIDO Alliance: fidoalliance.org/how-fido-works
