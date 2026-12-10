@@ -15,6 +15,12 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## Cyber 101 series (on @ad.cybernews), started 2026-12-10
+
+AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate cyber_sec_101 profile. Beginner lessons, 2 to 3 a week suggested. Carousels or single illustrations are fine, not only video. Lives in `cyber101/`.
+
+- #1 Supply chain attacks (6-slide carousel): `cyber101/2026-12-10-supply-chain/`, code `cyber101/render_01.py`. RENDERED, WAITING for AD's approval. NOT posted.
+
 ## 2026-12-10 (chat, TAKEN OVER at 06:0x UTC by a second chat session on AD's instruction "do whatever you need, post these now"; if you are the first session, STOP and do not post) captions: captions/2026-12-10.md, code: pipeline/render_dec10.py
 
 Status: RENDERING in the chat session. AD approved posting ("Good let's post these"). Instagram posts as soon as renders pass QA. YouTube waits for the quota reset at 08:00 UTC (1:30 PM IST); chat has a follow-up scheduled to upload the Shorts then, plus the Dec 9 fixes (AI label on dvck_1bgK7A and UstXwbeSaFo, WhatsApp comment).
