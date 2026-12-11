@@ -33,6 +33,19 @@ AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS
   - YouTube `containsSyntheticMedia: true`.
 - **YouTube:** descriptions can't contain `<` or `>`. Replace them with `→`.
 
+## Legal check, every topic (AD, Dec 11, 2026: "Always make sure that we are legally safe for posting the topic for each reel or post or video")
+
+Before sending AD anything for approval (reels, Shorts, long videos, Cyber 101 posts), run this check per item and write the result as a **Legal check** line under that item's fact-check in the captions file. Tell AD in one line per item when sending for approval. If any point fails, fix it or drop the topic. Claude is not a lawyer: flag anything uncertain to AD instead of guessing.
+
+1. **Defamation:** every claim about a named company or person is either confirmed by them, an official body, or court record, or is clearly labelled ("reportedly", "claims", "alleged"). No "X was hacked" unless X confirmed it. Headlines and covers count too: use "?" or "REPORTED" when unconfirmed.
+2. **Ongoing cases:** for lawsuits or arrests, say "alleged" and "allegations, not a court finding". Don't name private individuals who aren't public figures.
+3. **Copyright:** script and captions in our own words, no copied article text, sources credited. Stock assets only under a verified Free licence (see Stock media), logged in licenses.md. Music and SFX from our own code or Free-licence sources. No screenshots of news sites or paywalled content.
+4. **Trademarks:** brand names only to report news about them (nominative use). No logos, no brand colours or styling that suggests we're affiliated, no stock footage that looks like a named company's store or office.
+5. **Security content:** no exploit steps, payloads, working malicious links or attacker IPs/IOCs reproduced in the video. Point to the vendor advisory instead.
+6. **Privacy:** no leaked personal data shown, no real people's photos or faces of private individuals, no doxxing of attackers or victims.
+7. **Platform rules:** AI disclosure line in the caption, Instagram AI label, YouTube `containsSyntheticMedia: true`. Not financial or legal advice (crypto/scam stories give safety steps, not investment calls).
+8. **Politics and national security:** neutral, facts and official statements only, no opinions on parties or officials, no speculation on attribution.
+
 ## Daily workflow
 
 1. **Pick stories:**
@@ -61,7 +74,7 @@ AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS
    - Use the format of `captions/2026-12-08.md`.
    - Instagram: "Follow @ad.cybernews for cyber news, explained every day 🔐".
    - YouTube: "Subscribe for cyber news, explained every day 🔐 Instagram: @ad.cybernews".
-8. **Send AD** the links, captions and fact-check, and wait for approval.
+8. **Send AD** the links, captions, fact-check and the legal check (see Legal check above), and wait for approval.
 9. **Post** (below), then log the permalinks in LOG.md and push.
 10. **Remind AD to pin the comments.** The APIs can't pin.
 
