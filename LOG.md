@@ -47,7 +47,7 @@ Status: Instagram POSTED (AD: "Post them"), with dedicated covers via cover_url.
 
 Question comments posted on all three. AD: pin them (APIs can't pin).
 YouTube Shorts uploaded Dec 10 ~20:45 UTC (AD: "Post now"). Quota ran out partway through the follow-up calls. Retry after the reset at 08:00 UTC Dec 11:
-- [x] WYefqZIlku0 (Nestle): AI label set, thumbnail set. [ ] question comment STILL OPEN (quota): "Have you got any \"Nestlé\" or \"Nespresso\" emails this week? 👇"
+- [x] WYefqZIlku0 (Nestle): AI label set, thumbnail set. [x] question comment posted 08:05 UTC Dec 11: "Have you got any \"Nestlé\" or \"Nespresso\" emails this week? 👇"
 - [x] nRDpE-XQ_EU (FBI): AI label, comment, thumbnail all done.
 - [x] yfl9dxWLPKE (Quantum scam): AI label, comment and thumbnail done at 20:45 UTC Dec 10 (quota had a little room left).
 - [ ] Dec 10 Shorts (HashiCorp, NemesIIS, India I4C) still not on YouTube.
