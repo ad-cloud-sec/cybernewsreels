@@ -30,6 +30,15 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 - Dec 10: AD rejected the Chat theme ("boring, not like cyber security education"). Do not use it. Trying an illustrated attack-diagram look (dark navy circuit background, red attacker, green defence): `cyber101/sample_attack_diagram.py`, 2 sample slides sent, waiting for AD. Nothing from #2 is posted.
 - Dec 10: comic art for all 6 slides done (`cyber101/comic.py`). AD approved posting ("Let's post this") and wants Gemini art kept but with a better, more appealing style (read as: from the next post). POSTED: https://www.instagram.com/p/DgwhHikoV18/ . Question comment posted, AD to pin. For #3: show AD a few more appealing style options (Gemini art) before building.
 
+## 2026-12-11, fourth batch (chat) (captions: captions/2026-12-11-batch4.md, code: pipeline/render_dec11d.py, covers_dec11d.py, srcline_dec11d.py)
+
+AD: "These three reels got good views looks like timing n topics were good. Let's post 3 more right now. You already know everything" (go-ahead to post).
+- 21_changi_passport_data_stolen: CAG confirmed ~1.7M passengers' booking + passport data stolen from a cloud environment (detected Dec 6).
+- 22_i4c_apk_fraud_bust_49_arrested: MHA/I4C, 49 arrested (alleged), 8 states, fake govt APKs, 26,268 complaints, ~Rs 133 crore. Not a repeat of Dec 10 reel 13 (that was the AI-agent bank fraud advisory).
+- 23_ai_voice_clone_scam_ludhiana: PTI, 70-year-old woman lost ~Rs 18.5 lakh to a cloned voice of her US-based son. Victim NOT named (private individual).
+Legal check: all PASS (see captions file). Mixkit was rate-limiting (HTTP 429), so only already-verified Free clips were reused (1787, 4915, 42123). Changi cover background is our own drawing (pipeline/out4/changi_bg.png, not committed).
+Note: "✓" glyph is missing from the Space Grotesk font (batch 3 Bunnings card showed a box). Draw check marks with lines instead.
+
 ## 2026-12-11, third batch (chat) (captions: captions/2026-12-11-batch3.md, code: pipeline/render_dec11c.py, pipeline/fx.py, covers_dec11c.py, srcline_dec11c.py)
 
 Status: POSTED on Instagram and YouTube (AD: "Yes let's post the ones which you have already created").
