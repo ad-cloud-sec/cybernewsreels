@@ -26,6 +26,13 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 - Dec 10: AD rejected the Chat theme ("boring, not like cyber security education"). Do not use it. Trying an illustrated attack-diagram look (dark navy circuit background, red attacker, green defence): `cyber101/sample_attack_diagram.py`, 2 sample slides sent, waiting for AD. Nothing from #2 is posted.
 - Dec 10: comic art for all 6 slides done (`cyber101/comic.py`). AD approved posting ("Let's post this") and wants Gemini art kept but with a better, more appealing style (read as: from the next post). POSTED: https://www.instagram.com/p/DgwhHikoV18/ . Question comment posted, AD to pin. For #3: show AD a few more appealing style options (Gemini art) before building.
 
+## 2026-12-11, second batch (chat) (captions: captions/2026-12-11-sim-binding.md, code: pipeline/render_dec11b.py, srcline_dec11b.py, covers_dec11b.py)
+
+Status: RENDERED and on Pages, WAITING for AD's approval. NOT posted.
+
+- 17_india_sim_binding_softened (IG 42.3 s, YT 42.9 s): DoT/PIB Dec 10 graded SIM-binding transition for users existing on Dec 31. Transcript checked against script. On-screen source line burned in. Cover + YT thumbnail in reels/2026-12-11/covers/.
+- Wording choice: follows PIB ("graded, non-intrusive approach", SIM binding still to be implemented) rather than Reuters' "dropped". Web logout rules left out (status unclear).
+
 ## 2026-12-11 (chat) (captions: captions/2026-12-11.md, code: pipeline/render_dec11.py, covers: pipeline/covers_dec11.py)
 
 Status: Instagram POSTED (AD: "Post them"), with dedicated covers via cover_url. YouTube NOT yet uploaded.
