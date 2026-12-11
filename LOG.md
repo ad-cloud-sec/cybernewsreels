@@ -5,6 +5,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 ## Open items
 
 - [ ] Long video #2 "Is your smart TV spying on you? How to check any brand": AD said Dec 11 to make it with the Kokoro am_liam voice and post it. RENDERED (8:03, pipeline/render_tv.py, transcript checked, facts rechecked Dec 11), on Pages at reels/2026-12-11/smart_tv_tracking_long.mp4, thumbnail covers/smart_tv_long_yt.jpg, title/description/tags/pinned comment in longform/smart-tv-tracking/youtube.md. UPLOAD to YouTube after the quota reset (08:00 UTC Dec 11), with containsSyntheticMedia true (AI voice). Weekday for long videos still not chosen
+  - Instagram version POSTED Dec 11 ~03:35 UTC (AD: "Let's post this ad.cybernews video to Instagram for now"): https://www.instagram.com/reel/DgyxHIMN-kf/ . 9:16 frame around the 16:9 guide, "AD · CYBER NEWS" header, @ad.cybernews end card and outro (TVPLAT=ig in render_tv.py), cover covers/smart_tv_long_ig.jpg, caption captions/2026-12-11-smart-tv-long-ig.md. Question comment posted, AD to pin. YouTube version still scheduled for 08:15 UTC.
 - [ ] AD: pin the question comments on the Dec 8 posts (3 Instagram, 3 YouTube)
 - [ ] AD: choose a daily time for the scheduled run, then approve the scheduled task card
 - [ ] Set up the daily scheduled task once the time is chosen

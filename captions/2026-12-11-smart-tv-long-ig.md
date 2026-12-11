@@ -9,7 +9,7 @@ Is your smart TV spying on you? Here's how to check, brand by brand 📺🔍
 Most smart TVs have a feature called ACR (automatic content recognition). It fingerprints what's on screen and can send it back, including what you watched, for how long, and your IP address.
 
 In this 8 minute guide:
-• What ACR is, and what it is not (it's not a microphone on your room)
+• What ACR is, and what it is not (it's not a microphone in your room)
 • A Hisense case where turning off personalised ads wasn't enough
 • Vizio's $2.2M FTC settlement and the Texas lawsuits (allegations, not court findings)
 • Exact steps for Samsung, LG, Sony, Google TV (Xiaomi, TCL, OnePlus), Hisense VIDAA and Fire TV
