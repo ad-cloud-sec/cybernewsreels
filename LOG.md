@@ -28,6 +28,16 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 - Dec 10: AD rejected the Chat theme ("boring, not like cyber security education"). Do not use it. Trying an illustrated attack-diagram look (dark navy circuit background, red attacker, green defence): `cyber101/sample_attack_diagram.py`, 2 sample slides sent, waiting for AD. Nothing from #2 is posted.
 - Dec 10: comic art for all 6 slides done (`cyber101/comic.py`). AD approved posting ("Let's post this") and wants Gemini art kept but with a better, more appealing style (read as: from the next post). POSTED: https://www.instagram.com/p/DgwhHikoV18/ . Question comment posted, AD to pin. For #3: show AD a few more appealing style options (Gemini art) before building.
 
+## 2026-12-11, third batch (chat) (captions: captions/2026-12-11-batch3.md, code: pipeline/render_dec11c.py, pipeline/fx.py, covers_dec11c.py, srcline_dec11c.py)
+
+Status: RENDERED, WAITING for AD's approval. NOT posted. AD: "Let's go. Make sure we upgrade the animations."
+- 18_us_cyber_command_breach_reported: NBC (via sources) says 2 internal USCYBERCOM networks breached. Labelled "reportedly", Pentagon statement included, cover "HACKED?" + "REPORTED · NOT CONFIRMED".
+- 19_australia_cyberattack_wave: Woolworths (~14M records, online shut after 2nd attack), Bunnings 70k, David Jones, RAB, Adina. Empty-shelves cause left out.
+- 20_fortimanager_exploited: CVE-2026-147577 (9.6), exploited per Fortinet FG-IR-26-290, CISA KEV Dec 10, fixed 7.6.9 / 8.0.3.
+Motion upgrade (fx.py): drifting network backdrop with packets, kinetic text (overshoot, fade, RGB split), radar sweeps, dot-matrix Australia map with pulsing pins, crack lines, count-ups, 2 B-roll shots per reel. Source line moved to y=1395 (under captions): at y=132 it clipped the top tags.
+NEW RULE (AD, Dec 11): legal check for every topic, see CLAUDE.md "Legal check". All 3 pass (see captions file).
+Mixkit licences checked: Free 42112, 50737, 42088, 41646, 42123, 993. Restricted: 8764, 5410, 23215, 24033, 25438, 14991, 9085, 23282, 23158, 22760, 46633, 31086, 15914, 6749, 22293.
+
 ## 2026-12-11, second batch (chat) (captions: captions/2026-12-11-sim-binding.md, code: pipeline/render_dec11b.py, srcline_dec11b.py, covers_dec11b.py)
 
 Status: Instagram POSTED Dec 11, 02:59 UTC (AD: "Post it"), custom cover via cover_url: https://www.instagram.com/reel/Dgytd7BsNEc/ . Question comment posted, AD to pin. YouTube POSTED Dec 11, 11:51 UTC: https://youtube.com/shorts/FPTxObwtPkQ (status PUT with containsSyntheticMedia true, question comment posted, custom thumbnail set). AD to pin both comments. Legal check line added to captions/2026-12-11-sim-binding.md.
