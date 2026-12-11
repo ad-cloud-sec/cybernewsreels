@@ -14,7 +14,10 @@ head, body, mono = Y.head, Y.body, Y.mono
 pop, tag, stamp, padlock, shield = Y.pop, Y.tag, Y.stamp, Y.padlock, Y.shield
 prog, ctext, fit, bigline, box, check, rows, timeline, numbered, person = Y.prog, Y.ctext, Y.fit, Y.bigline, Y.box, Y.check, Y.rows, Y.timeline, Y.numbered, Y.person
 VOICE = os.environ.get("KOKORO_VOICE", "am_liam")
-NAME = "smart_tv_youtube"
+TVP = os.environ.get("TVPLAT", "yt")  # yt = @ad.cybersec, ig = @ad.cybernews
+NAME = "smart_tv_youtube" if TVP == "yt" else "smart_tv_ig"
+PFX = "tvpart" if TVP == "yt" else "tvigpart"
+if TVP == "ig": Y.BRAND = "AD · CYBER NEWS"
 
 
 # ---------------- primitives ----------------
@@ -322,7 +325,13 @@ def sc_comment(d, lt, dur, a):
     ctext(d, 420, 560, "What did you find switched on?", 56, ACC, anchor="lm")
     bigline(d, 200, "TELL US IN THE COMMENTS", YEL, 76)
 
-def sc_end(d, lt, dur, a): Y.sc_end(d, lt, dur, a)
+def sc_end(d, lt, dur, a):
+    if TVP == "yt": return Y.sc_end(d, lt, dur, a)
+    kk = pop(lt, 0); f = head(int(110 * kk)); s = "@ad.cybernews"; w = d.textlength(s, font=f)
+    d.rounded_rectangle((960 - w / 2 - 60, 330, 960 + w / 2 + 60, 510), 90, fill=ACC); d.text((960, 420), s, font=f, fill=Y.b.ON_ACC, anchor="mm")
+    if lt > 0.8:
+        kk2 = pop(lt, 0.8); d.rounded_rectangle((960 - 220 * kk2, 600, 960 + 220 * kk2, 700), 50, fill=RED)
+        if kk2 > 0.7: ctext(d, 960, 650, "FOLLOW", 52, TEXT)
 
 SC = {k_[3:]: v for k_, v in globals().items() if k_.startswith("sc_")}
 SC.update({
@@ -390,7 +399,8 @@ seg(11, "names", "For step two, here's what it's called. Samsung, Viewing Inform
 seg(12, "parents", "One last thought. You watched this video, so you'll probably fix your TV. But think about the TV in your parents' house. Someone set it up in a hurry and pressed Agree to everything.")
 seg(12, "remote", "They're not going to search for this menu. You are. The next time you visit, borrow the remote for five minutes.", imp=0.6)
 seg(12, "comment", "Tell us in the comments which brand you have, and what you found switched on.")
-seg(12, "end", "This is ad dot cybersec. Subscribe for more.", "This is ad.cybersec. Subscribe for more.")
+if TVP == "yt": seg(12, "end", "This is ad dot cybersec. Subscribe for more.", "This is ad.cybersec. Subscribe for more.")
+else: seg(12, "end", "This is A.D. Cyber News. Follow for more.", "This is AD Cyber News. Follow for more.")
 
 Y.CH, Y.S, Y.SPOKEN = CH, S, []
 
@@ -418,12 +428,12 @@ if __name__ == "__main__":
             sheet.save(os.path.join(OUT, f"tv_sheet{part // 4}.jpg"))
         print("\n".join(["0:00 " + CH[0]] + [f"{int(x['start'] // 60)}:{int(x['start'] % 60):02d} {CH[x['ch']]}" for x in tl if x["kind"] == "chapter"]))
     elif mode == "part":
-        i, n = int(sys.argv[2]), int(sys.argv[3]); out = os.path.join(OUT, f"tvpart{i}")
+        i, n = int(sys.argv[2]), int(sys.argv[3]); out = os.path.join(OUT, f"{PFX}{i}")
         Y.render(tl, voice, total, out, t0=int(total * i / n * Y.FPS) / Y.FPS, t1=int(total * (i + 1) / n * Y.FPS) / Y.FPS, audio=False); print("done part", i, flush=True)
     elif mode == "join":
         n = int(sys.argv[2]); out = os.path.join(OUT, NAME)
         Y.render(tl, voice, total, out, t0=0, t1=0, audio=True)
-        open(os.path.join(OUT, "tvparts.txt"), "w").write("".join(f"file 'tvpart{i}.video.mp4'\n" for i in range(n)))
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(OUT, "tvparts.txt"), "-i", out + ".wav", "-c:v", "copy",
+        open(os.path.join(OUT, PFX + "s.txt"), "w").write("".join(f"file '{PFX}{i}.video.mp4'\n" for i in range(n)))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(OUT, PFX + "s.txt"), "-i", out + ".wav", "-c:v", "copy",
                         "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out + ".mp4"])
         print("done", out + ".mp4", flush=True)
