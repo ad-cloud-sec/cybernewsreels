@@ -30,7 +30,7 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 
 ## 2026-12-11, second batch (chat) (captions: captions/2026-12-11-sim-binding.md, code: pipeline/render_dec11b.py, srcline_dec11b.py, covers_dec11b.py)
 
-Status: Instagram POSTED Dec 11, 02:59 UTC (AD: "Post it"), custom cover via cover_url: https://www.instagram.com/reel/Dgytd7BsNEc/ . Question comment posted, AD to pin. YouTube NOT yet uploaded: quota resets 08:00 UTC Dec 11. Upload this Short FIRST after the reset (time-sensitive), title "No SIM, No WhatsApp? India Just Changed the Rule #Shorts", thumbnail covers/17_india_sim_binding_softened_yt.jpg, containsSyntheticMedia true, comment "Do you use WhatsApp on a phone without its SIM, like a tablet or second phone? 👇". Chat session has a follow-up scheduled for 08:05 UTC.
+Status: Instagram POSTED Dec 11, 02:59 UTC (AD: "Post it"), custom cover via cover_url: https://www.instagram.com/reel/Dgytd7BsNEc/ . Question comment posted, AD to pin. YouTube POSTED Dec 11, 11:51 UTC: https://youtube.com/shorts/FPTxObwtPkQ (status PUT with containsSyntheticMedia true, question comment posted, custom thumbnail set). AD to pin both comments. Legal check line added to captions/2026-12-11-sim-binding.md.
 - Hashtags tuned for reach: #whatsapp #simbinding #whatsappupdate #telegram #DoT #india #technews #cybersecurity #cybernews
 
 - 17_india_sim_binding_softened (IG 42.3 s, YT 42.9 s): DoT/PIB Dec 10 graded SIM-binding transition for users existing on Dec 31. Transcript checked against script. On-screen source line burned in. Cover + YT thumbnail in reels/2026-12-11/covers/.

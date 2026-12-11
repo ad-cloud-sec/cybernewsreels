@@ -51,3 +51,5 @@ Follow @ad.cybernews for cyber news, explained every day 🔐
 | Tips: keep SIM active, verify in app, ignore SMS links | General safety advice, not from the notice | Advice, not a claim |
 
 Note: Reuters (via The Week, NewsMobile) headlined this as the government "dropping" mandatory SIM binding. The PIB text says apps must still implement it, with a graded transition for existing users. The reel uses the narrower PIB wording. Web/desktop logout rules (6 h, later 12 h or risk-based per different reports) are not mentioned because current status is unclear.
+
+**Legal check:** Pass. Government policy story, every claim from the PIB release, DoT notice or official broadcaster, attributed. No company accused of wrongdoing. App names used only to report the news, no logos or brand styling. Script and caption in our own words, sources credited, Mixkit Free-licence clip logged. No personal data. Neutral wording on the government decision, no opinion. AI disclosure in caption, YouTube containsSyntheticMedia true.
