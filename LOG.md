@@ -4,7 +4,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
-- [ ] Long video #2 "Is your smart TV spying on you? How to check any brand": AD said Dec 11 to make it with the Kokoro am_liam voice and post it. RENDERED (8:03, pipeline/render_tv.py, transcript checked, facts rechecked Dec 11), on Pages at reels/2026-12-11/smart_tv_tracking_long.mp4, thumbnail covers/smart_tv_long_yt.jpg, title/description/tags/pinned comment in longform/smart-tv-tracking/youtube.md. UPLOAD to YouTube after the quota reset (08:00 UTC Dec 11), with containsSyntheticMedia true (AI voice). Weekday for long videos still not chosen
+- [x] Long video #2 "Is your smart TV spying on you? How to check any brand": AD said Dec 11 to make it with the Kokoro am_liam voice and post it. RENDERED (8:03, pipeline/render_tv.py, transcript checked, facts rechecked Dec 11), on Pages at reels/2026-12-11/smart_tv_tracking_long.mp4, thumbnail covers/smart_tv_long_yt.jpg, title/description/tags/pinned comment in longform/smart-tv-tracking/youtube.md. UPLOAD to YouTube after the quota reset (08:00 UTC Dec 11), with containsSyntheticMedia true (AI voice). Weekday for long videos still not chosen
+  - YouTube POSTED Dec 11 08:16 UTC: https://youtu.be/IKBU3gY_tCE (containsSyntheticMedia true, thumbnail set, question comment posted, AD to pin).
   - Instagram version POSTED Dec 11 ~03:35 UTC (AD: "Let's post this ad.cybernews video to Instagram for now"): https://www.instagram.com/reel/DgyxHIMN-kf/ . 9:16 frame around the 16:9 guide, "AD · CYBER NEWS" header, @ad.cybernews end card and outro (TVPLAT=ig in render_tv.py), cover covers/smart_tv_long_ig.jpg, caption captions/2026-12-11-smart-tv-long-ig.md. Question comment posted, AD to pin. YouTube version still scheduled for 08:15 UTC.
 - [ ] AD: pin the question comments on the Dec 8 posts (3 Instagram, 3 YouTube)
 - [ ] AD: choose a daily time for the scheduled run, then approve the scheduled task card
@@ -54,7 +55,7 @@ YouTube Shorts uploaded Dec 10 ~20:45 UTC (AD: "Post now"). Quota ran out partwa
 
 AD asked for three more right away after good views on Dec 10.
 
-**Branding fix (AD, Dec 11: "our YouTube channel is ad.cybersec"):** YouTube versions were showing the Instagram name "AD · CYBER NEWS" in the header. Now `render3.BRAND` is "AD · CYBERSEC" when PLATFORM=yt, `render_yt.BRAND` is "AD · CYBERSEC", and YouTube thumbnails say "@AD.CYBERSEC". Smart TV long video re-rendered with the new header. New 1280x720 thumbnails for the 3 Dec 11 Shorts are on Pages (covers/*_yt.jpg). [ ] Re-apply them with YOUTUBE_UPDATE_THUMBNAIL after the quota reset (WYefqZIlku0, nRDpE-XQ_EU, yfl9dxWLPKE). The Dec 11 Shorts videos themselves keep the old header (can't replace an uploaded video).
+**Branding fix (AD, Dec 11: "our YouTube channel is ad.cybersec"):** YouTube versions were showing the Instagram name "AD · CYBER NEWS" in the header. Now `render3.BRAND` is "AD · CYBERSEC" when PLATFORM=yt, `render_yt.BRAND` is "AD · CYBERSEC", and YouTube thumbnails say "@AD.CYBERSEC". Smart TV long video re-rendered with the new header. New 1280x720 thumbnails for the 3 Dec 11 Shorts are on Pages (covers/*_yt.jpg). [x] Re-applied with YOUTUBE_UPDATE_THUMBNAIL Dec 11 08:17 UTC (WYefqZIlku0, nRDpE-XQ_EU, yfl9dxWLPKE). The Dec 11 Shorts videos themselves keep the old header (can't replace an uploaded video).
 
 Stories (URLs https://ad-cloud-sec.github.io/cybernewsreels/reels/2026-12-11/<slug>.mp4, covers in covers/<slug>.jpg and <slug>_yt.jpg):
 - 14_nestle_confirms_cyberattack: Nestle confirmed Dec 10. Emperador ($80M, 51 GB) and The Cabal (987,400 records) shown as claims.
