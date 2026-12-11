@@ -32,7 +32,7 @@ Sources:
 
 Follow @ad.cybernews for cyber news, explained every day 🔐
 
-#simbinding #whatsapp #telegram #DoT #india #cybersecurity #cybernews
+#whatsapp #simbinding #whatsappupdate #telegram #DoT #india #technews #cybersecurity #cybernews
 
 **Pinned comment:** Do you use WhatsApp on a phone without its SIM, like a tablet or second phone? 👇
 
