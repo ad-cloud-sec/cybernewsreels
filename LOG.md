@@ -45,6 +45,8 @@ YouTube Shorts uploaded Dec 10 ~20:45 UTC (AD: "Post now"). Quota ran out partwa
 
 AD asked for three more right away after good views on Dec 10.
 
+**Branding fix (AD, Dec 11: "our YouTube channel is ad.cybersec"):** YouTube versions were showing the Instagram name "AD · CYBER NEWS" in the header. Now `render3.BRAND` is "AD · CYBERSEC" when PLATFORM=yt, `render_yt.BRAND` is "AD · CYBERSEC", and YouTube thumbnails say "@AD.CYBERSEC". Smart TV long video re-rendered with the new header. New 1280x720 thumbnails for the 3 Dec 11 Shorts are on Pages (covers/*_yt.jpg). [ ] Re-apply them with YOUTUBE_UPDATE_THUMBNAIL after the quota reset (WYefqZIlku0, nRDpE-XQ_EU, yfl9dxWLPKE). The Dec 11 Shorts videos themselves keep the old header (can't replace an uploaded video).
+
 Stories (URLs https://ad-cloud-sec.github.io/cybernewsreels/reels/2026-12-11/<slug>.mp4, covers in covers/<slug>.jpg and <slug>_yt.jpg):
 - 14_nestle_confirms_cyberattack: Nestle confirmed Dec 10. Emperador ($80M, 51 GB) and The Cabal (987,400 records) shown as claims.
 - 15_fbi_jobs_portal_hack_100k: FBI told Congress 100,000+ exposed (Raskin letter Dec 9/10). Kept neutral, no cover-up allegations.

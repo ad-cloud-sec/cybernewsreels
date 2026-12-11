@@ -1,4 +1,5 @@
 # 16:9 long-form explainer renderer (YouTube) in the @ad.cybernews blog theme.
+BRAND = "AD · CYBERSEC"  # YouTube channel is @ad.cybersec (AD, Dec 11, 2026)
 import os, sys, math, subprocess, hashlib, pickle, random
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFilter
@@ -574,7 +575,7 @@ def background(tt):
 def header(c, ch, total_p):
     d = ImageDraw.Draw(c)
     d.rectangle((60, 34, 104, 78), fill=ACC); d.text((82, 56), "//", font=head(30), fill=DARK, anchor="mm")
-    d.text((122, 56), "AD · CYBER NEWS", font=head(34), fill=TEXT, anchor="lm")
+    d.text((122, 56), BRAND, font=head(34), fill=TEXT, anchor="lm")
     d.text((W - 60, 46), f"{ch:02d} · {CH[ch].upper()}", font=mono(24), fill=MUTED, anchor="rm")
     d.text((W - 60, 78), "AI VOICE", font=mono(20), fill=ACC, anchor="rm")
     d.rectangle((0, H - 8, W, H), fill=SURF); d.rectangle((0, H - 8, int(W * total_p), H), fill=ACC)

@@ -7,6 +7,8 @@ from PIL import Image, ImageDraw, ImageFont
 import importlib
 _sm = importlib.import_module(os.environ.get("STORIES_MODULE", "stories"))
 STORIES, BRAND = _sm.STORIES, _sm.BRAND
+import platform_cfg as _pf
+if _pf.P == "yt": BRAND = "AD · CYBERSEC"  # YouTube channel is @ad.cybersec (AD, Dec 11, 2026)
 import platform_cfg as PF
 HANDLE = PF.HANDLE
 OUTRO_SUB = getattr(_sm, "OUTRO_SUB", "Cyber news, explained daily")

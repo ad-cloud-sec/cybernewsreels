@@ -49,7 +49,7 @@ def make(slug, clip, t, x, lines, kicker):
             d.text((W / 2 + 6, y - top + 6), txt, font=f, fill=(0, 0, 0), anchor="ma")
             d.text((W / 2, y - top), txt, font=f, fill=col, anchor="ma"); y += h + gap
         bf = gfont(40 if H > W else 28)
-        d.text((W / 2, H - (360 if H > W else 50)), "AD | CYBER NEWS", font=bf, fill=TEAL, anchor="mm")
+        d.text((W / 2, H - (360 if H > W else 50)), "AD | CYBER NEWS" if H > W else "@AD.CYBERSEC", font=bf, fill=TEAL, anchor="mm")
         im.convert("RGB").save(os.path.join(OUT, slug + tag + ".jpg"), quality=92)
 
 make("14_nestle_confirms_cyberattack", "41121.mp4", 3.0, 0.5,
