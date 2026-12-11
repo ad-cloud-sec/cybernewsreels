@@ -4,6 +4,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
+- [ ] GitHub Pages stopped deploying new files on Dec 11 (~12:00 UTC): tracked files are ~982 MB, at the 1 GB Pages site limit. Old posted videos need moving out of the Pages site (e.g. delete posted mp4s from reels/ or move hosting) before new videos go live on Pages. Ask AD before deleting. Workaround used: raw.githubusercontent.com URLs for Instagram video_url.
+
 - [x] Long video #2 "Is your smart TV spying on you? How to check any brand": AD said Dec 11 to make it with the Kokoro am_liam voice and post it. RENDERED (8:03, pipeline/render_tv.py, transcript checked, facts rechecked Dec 11), on Pages at reels/2026-12-11/smart_tv_tracking_long.mp4, thumbnail covers/smart_tv_long_yt.jpg, title/description/tags/pinned comment in longform/smart-tv-tracking/youtube.md. UPLOAD to YouTube after the quota reset (08:00 UTC Dec 11), with containsSyntheticMedia true (AI voice). Weekday for long videos still not chosen
   - YouTube POSTED Dec 11 08:16 UTC: https://youtu.be/IKBU3gY_tCE (containsSyntheticMedia true, thumbnail set, question comment posted, AD to pin).
   - Instagram version POSTED Dec 11 ~03:35 UTC (AD: "Let's post this ad.cybernews video to Instagram for now"): https://www.instagram.com/reel/DgyxHIMN-kf/ . 9:16 frame around the 16:9 guide, "AD · CYBER NEWS" header, @ad.cybernews end card and outro (TVPLAT=ig in render_tv.py), cover covers/smart_tv_long_ig.jpg, caption captions/2026-12-11-smart-tv-long-ig.md. Question comment posted, AD to pin. YouTube version still scheduled for 08:15 UTC.
@@ -30,7 +32,16 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 
 ## 2026-12-11, third batch (chat) (captions: captions/2026-12-11-batch3.md, code: pipeline/render_dec11c.py, pipeline/fx.py, covers_dec11c.py, srcline_dec11c.py)
 
-Status: RENDERED and on Pages. AD approved posting ("Yes let's post the ones which you have already created", Dec 11 ~12:00 UTC). Posting now. AD: "Let's go. Make sure we upgrade the animations."
+Status: POSTED on Instagram and YouTube (AD: "Yes let's post the ones which you have already created").
+
+| Story | Instagram | YouTube |
+|---|---|---|
+| US Cyber Command reportedly breached | https://www.instagram.com/reel/DgztHEQhDh_/ | https://youtu.be/k_2YPYQLqDE |
+| Australia's week of cyberattacks | https://www.instagram.com/reel/DgztEJyPidm/ | https://youtu.be/RsIKFeeop64 |
+| FortiManager exploited | https://www.instagram.com/reel/Dgzs__xt5Lc/ | https://youtu.be/EVczEQ32GzE |
+
+IG: custom covers, question comments posted, AD to pin. Video URLs were raw.githubusercontent.com because Pages did not deploy the new mp4s (see Open item on Pages size).
+YT quota ran out mid-way. Done: all 3 uploaded, thumbnails on k_2YPYQLqDE and RsIKFeeop64, AI label on RsIKFeeop64 and EVczEQ32GzE, comments on k_2YPYQLqDE and RsIKFeeop64. [ ] After reset (08:00 UTC Dec 12): AI label (full status PUT) on k_2YPYQLqDE; comment "Network admins: is your FortiManager admin page reachable from the internet? 👇" and thumbnail covers/20_fortimanager_exploited_yt.jpg on EVczEQ32GzE. Chat follow-up scheduled 08:05 UTC Dec 12.
 - 18_us_cyber_command_breach_reported: NBC (via sources) says 2 internal USCYBERCOM networks breached. Labelled "reportedly", Pentagon statement included, cover "HACKED?" + "REPORTED · NOT CONFIRMED".
 - 19_australia_cyberattack_wave: Woolworths (~14M records, online shut after 2nd attack), Bunnings 70k, David Jones, RAB, Adina. Empty-shelves cause left out.
 - 20_fortimanager_exploited: CVE-2026-147577 (9.6), exploited per Fortinet FG-IR-26-290, CISA KEV Dec 10, fixed 7.6.9 / 8.0.3.
