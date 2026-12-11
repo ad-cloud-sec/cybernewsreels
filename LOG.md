@@ -30,7 +30,7 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 
 ## 2026-12-11, third batch (chat) (captions: captions/2026-12-11-batch3.md, code: pipeline/render_dec11c.py, pipeline/fx.py, covers_dec11c.py, srcline_dec11c.py)
 
-Status: RENDERED, WAITING for AD's approval. NOT posted. AD: "Let's go. Make sure we upgrade the animations."
+Status: RENDERED and on Pages. AD approved posting ("Yes let's post the ones which you have already created", Dec 11 ~12:00 UTC). Posting now. AD: "Let's go. Make sure we upgrade the animations."
 - 18_us_cyber_command_breach_reported: NBC (via sources) says 2 internal USCYBERCOM networks breached. Labelled "reportedly", Pentagon statement included, cover "HACKED?" + "REPORTED · NOT CONFIRMED".
 - 19_australia_cyberattack_wave: Woolworths (~14M records, online shut after 2nd attack), Bunnings 70k, David Jones, RAB, Adina. Empty-shelves cause left out.
 - 20_fortimanager_exploited: CVE-2026-147577 (9.6), exploited per Fortinet FG-IR-26-290, CISA KEV Dec 10, fixed 7.6.9 / 8.0.3.
