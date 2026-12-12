@@ -8,7 +8,9 @@ SRC = {
  "26_deloitte_payroll_breach": "SOURCES: DELOITTE STATEMENT · BLOOMBERG (VIA CYBER SECURITY NEWS) · GBHACKERS",
  "27_us_unemployment_systems_attacked": "SOURCES: AP · STATELINE · FOX 32 · CISA",
 }
+import sys
 for slug, text in SRC.items():
+    if len(sys.argv) > 1 and not any(a in slug for a in sys.argv[1:]): continue
     im = Image.new("RGBA", (1080, 60), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     s = 28
     while d.textlength(text, font=ImageFont.truetype(F, s)) > 1000: s -= 1
