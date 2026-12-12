@@ -56,7 +56,7 @@ Status: POSTED on Instagram and YouTube (AD: "Yes let's post the ones which you 
 | FortiManager exploited | https://www.instagram.com/reel/Dgzs__xt5Lc/ | https://youtu.be/EVczEQ32GzE |
 
 IG: custom covers, question comments posted, AD to pin. Video URLs were raw.githubusercontent.com because Pages did not deploy the new mp4s (see Open item on Pages size).
-YT quota ran out mid-way. Done: all 3 uploaded, thumbnails on k_2YPYQLqDE and RsIKFeeop64, AI label on RsIKFeeop64 and EVczEQ32GzE, comments on k_2YPYQLqDE and RsIKFeeop64. [ ] After reset (08:00 UTC Dec 12): AI label (full status PUT) on k_2YPYQLqDE; comment "Network admins: is your FortiManager admin page reachable from the internet? 👇" and thumbnail covers/20_fortimanager_exploited_yt.jpg on EVczEQ32GzE. Chat follow-up scheduled 08:05 UTC Dec 12.
+YT quota ran out mid-way. Done: all 3 uploaded, thumbnails on k_2YPYQLqDE and RsIKFeeop64, AI label on RsIKFeeop64 and EVczEQ32GzE, comments on k_2YPYQLqDE and RsIKFeeop64. [x] Finished 08:06 UTC Dec 12: AI label on k_2YPYQLqDE, comment and thumbnail on EVczEQ32GzE. All 3 batch 3 Shorts complete.
 - 18_us_cyber_command_breach_reported: NBC (via sources) says 2 internal USCYBERCOM networks breached. Labelled "reportedly", Pentagon statement included, cover "HACKED?" + "REPORTED · NOT CONFIRMED".
 - 19_australia_cyberattack_wave: Woolworths (~14M records, online shut after 2nd attack), Bunnings 70k, David Jones, RAB, Adina. Empty-shelves cause left out.
 - 20_fortimanager_exploited: CVE-2026-147577 (9.6), exploited per Fortinet FG-IR-26-290, CISA KEV Dec 10, fixed 7.6.9 / 8.0.3.
