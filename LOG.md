@@ -28,8 +28,13 @@ Catch-up sweep (Dec 10 to 12): picked
 - 26_deloitte_payroll_breach: Deloitte confirmed US employee payroll records breach (Dec 11); Bloomberg: attack Sep 21, staff told Dec 10. Clients unaffected, it says.
 - 27_us_unemployment_systems_attacked: at least 17 US states' unemployment systems hit, 7 portals offline (AP, Stateline, FOX).
 Skipped: Microsoft out-of-band IIS fix CVE-2026-105519 (too close to reel 12 NemesIIS), Citrix NetScaler FLASHHILL bootkit (admin-only, maybe next batch), Apple 5-hour outage (no cyber link confirmed), NBC News cyber event (single unnamed source), Dimon/Solomon White House AI roundtable (no news beyond the meeting), HCP Terraform (already reel 11), Cyber Command (already reel 18), Java4Shell (Nov 17, old), Germany attributing attacks to Russia (Dec 12 date in CERT-EU brief is from 2025, not current).
-All animated, no stock clips. Legal check PASS for all 3 (see captions file).
-Status: RENDERING.
+All animated, no stock clips. Legal check PASS for all 3 (see captions file). Transcripts checked. Source lines burned in. Covers in reels/2026-12-12/covers/ (drawn from our own scenes).
+Instagram POSTED Dec 12 ~17:38-17:41 UTC (raw.githubusercontent.com URLs, cover_url, question comments posted, AD to pin, AD to turn on the AI label):
+- Samsung: https://www.instagram.com/reel/Dg22ypbuD-B/
+- Deloitte: https://www.instagram.com/reel/Dg220PQPy-6/
+- US unemployment: https://www.instagram.com/reel/Dg23IQjhdte/
+YouTube: NOT uploaded yet (quota already used by the border Short). [ ] After the 08:00 UTC Dec 13 reset and the border follow-ups: upload the 3 `_yt.mp4` Shorts (titles in the captions file), status PUT with containsSyntheticMedia true (full body), comment, thumbnail covers/<slug>_yt.jpg. Chat follow-up scheduled 08:20 UTC Dec 13.
+Note: the first render of reel 27 was killed mid-encode (moov atom missing); re-rendered fine.
 
 ## 2026-12-12 (chat) (captions: captions/2026-12-12.md, code: pipeline/render_dec12.py, covers_dec12.py, srcline_dec12.py)
 
