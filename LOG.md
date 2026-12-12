@@ -19,6 +19,18 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-12, second batch (chat) (captions: captions/2026-12-12-batch2.md, code: pipeline/render_dec12b.py, covers_dec12b.py, srcline_dec12b.py)
+
+Why: AD asked "Did we post today's 3-6 reels?" Only 1 new reel had gone out on Dec 12 IST (border systems). AD: "Post them now" (go-ahead for 2 to 3 more).
+
+Catch-up sweep (Dec 10 to 12): picked
+- 25_samsung_files_leaked_via_partner: Samsung internal docs (10GB+) reportedly leaked via a Korean cloud partner (IT Chosun via SamMobile, Android Headlines, Sammy Fans). Samsung says it is investigating. Labelled REPORTED.
+- 26_deloitte_payroll_breach: Deloitte confirmed US employee payroll records breach (Dec 11); Bloomberg: attack Sep 21, staff told Dec 10. Clients unaffected, it says.
+- 27_us_unemployment_systems_attacked: at least 17 US states' unemployment systems hit, 7 portals offline (AP, Stateline, FOX).
+Skipped: Microsoft out-of-band IIS fix CVE-2026-105519 (too close to reel 12 NemesIIS), Citrix NetScaler FLASHHILL bootkit (admin-only, maybe next batch), Apple 5-hour outage (no cyber link confirmed), NBC News cyber event (single unnamed source), Dimon/Solomon White House AI roundtable (no news beyond the meeting), HCP Terraform (already reel 11), Cyber Command (already reel 18), Java4Shell (Nov 17, old), Germany attributing attacks to Russia (Dec 12 date in CERT-EU brief is from 2025, not current).
+All animated, no stock clips. Legal check PASS for all 3 (see captions file).
+Status: RENDERING.
+
 ## 2026-12-12 (chat) (captions: captions/2026-12-12.md, code: pipeline/render_dec12.py, covers_dec12.py, srcline_dec12.py)
 
 Why: AD spotted a viral Firstpost reel (555k views) on Eaton Zveare's "God Mode at the Border" talk (Black Hat Europe, Dec 10) that we had missed: it broke after the Dec 11 batches and nobody swept again. New rule in CLAUDE.md: "Don't miss big stories" (catch-up sweep before every batch, log picked and skipped stories, flag late breakers to AD).
