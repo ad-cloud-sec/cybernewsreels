@@ -19,6 +19,17 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-12 (chat) (captions: captions/2026-12-12.md, code: pipeline/render_dec12.py, covers_dec12.py, srcline_dec12.py)
+
+Why: AD spotted a viral Firstpost reel (555k views) on Eaton Zveare's "God Mode at the Border" talk (Black Hat Europe, Dec 10) that we had missed: it broke after the Dec 11 batches and nobody swept again. New rule in CLAUDE.md: "Don't miss big stories" (catch-up sweep before every batch, log picked and skipped stories, flag late breakers to AD).
+
+AD: "let's post the reel" (go-ahead).
+- 24_border_systems_six_countries_exposed (IG 48.2 s, YT 48.6 s): six countries' immigration portals (Nigeria, Ethiopia, Ghana, Zambia, Sri Lanka, Fiji). All animated, no stock clips, no passport images, famous people named only. Transcript checked. Source line burned in. Cover drawn from our own scene (pipeline/out4/border_bg.png, not committed).
+- Instagram POSTED Dec 12 ~17:00 UTC with cover_url (raw.githubusercontent.com): https://www.instagram.com/reel/Dg2yLW5hBPX/ . Question comment posted, AD to pin, AD to turn on the AI label.
+- YouTube UPLOADED: https://youtube.com/shorts/V4SJEFPw9Ok (public). Quota ran out right after the upload.
+  [ ] After the reset (08:00 UTC Dec 13): status PUT with containsSyntheticMedia true (full body), comment "Have you ever applied for an e-visa online? Which country? 👇", thumbnail covers/24_border_systems_six_countries_exposed_yt.jpg. Chat follow-up scheduled 08:05 UTC Dec 13.
+- Left out (single source): UK government investigation, Narendra Modi's passport, Nigeria's "2025 cyberattack" statement.
+
 ## Cyber 101 series (on @ad.cybernews), started 2026-12-10
 
 AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate cyber_sec_101 profile. Beginner lessons, 2 to 3 a week suggested. Carousels or single illustrations are fine, not only video. Lives in `cyber101/`.
