@@ -38,7 +38,7 @@ Status: Instagram POSTED (raw.githubusercontent.com URLs, custom covers, questio
 - Changi: https://www.instagram.com/reel/Dgz1iRITWri/
 - I4C APK bust: https://www.instagram.com/reel/Dgz1ifRBbxX/
 - AI voice clone: https://www.instagram.com/reel/Dgz1m-ZBqvx/
-[ ] YouTube: quota exhausted today. Upload the 3 _yt.mp4 after the reset (08:00 UTC Dec 12), titles: "Changi Airport: passport data of 1.7M passengers stolen #Shorts", "Fake govt app scam: 49 arrested across 8 states #Shorts", "Your son's voice on the phone? It was AI #Shorts". AI label, comment, thumbnail as usual. Chat follow-up scheduled 08:10 UTC Dec 12.
+[x] YouTube POSTED 08:12 UTC Dec 12, all complete (AI label, comment, thumbnail): Changi https://youtu.be/2NpA7TWraJ0 , I4C APK https://youtu.be/dMyp74hZTpw , AI voice clone https://youtu.be/7SnBoI3BFwA . AD to pin comments.
 - 21_changi_passport_data_stolen: CAG confirmed ~1.7M passengers' booking + passport data stolen from a cloud environment (detected Dec 6).
 - 22_i4c_apk_fraud_bust_49_arrested: MHA/I4C, 49 arrested (alleged), 8 states, fake govt APKs, 26,268 complaints, ~Rs 133 crore. Not a repeat of Dec 10 reel 13 (that was the AI-agent bank fraud advisory).
 - 23_ai_voice_clone_scam_ludhiana: PTI, 70-year-old woman lost ~Rs 18.5 lakh to a cloned voice of her US-based son. Victim NOT named (private individual).
