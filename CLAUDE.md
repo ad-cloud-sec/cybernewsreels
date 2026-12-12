@@ -46,9 +46,18 @@ Before sending AD anything for approval (reels, Shorts, long videos, Cyber 101 p
 7. **Platform rules:** AI disclosure line in the caption, Instagram AI label, YouTube `containsSyntheticMedia: true`. Not financial or legal advice (crypto/scam stories give safety steps, not investment calls).
 8. **Politics and national security:** neutral, facts and official statements only, no opinions on parties or officials, no speculation on attribution.
 
+## Don't miss big stories (AD, Dec 12, 2026)
+
+AD found a viral story we never covered (Eaton Zveare's immigration-system hacks, Black Hat Europe, Firstpost reel at 555k views). It broke after our last batch and nobody looked again. So, before every batch AND at the start of every session that touches the reels:
+
+1. **Catch-up sweep** of the last 24 to 48 hours, beyond the usual threat feeds: mainstream news with cyber angles (Firstpost, BBC, Reuters, The Hindu, NDTV, Times of India, Moneycontrol tech), conference talks (Black Hat, DEF CON, RSA and similar, in the week they run), and India-specific stories (CERT-In, I4C, DoT, MeitY, RBI).
+2. **Trending check:** which cyber stories are getting big views on Instagram and YouTube news accounts right now. A story with famous names, a country, or a consumer angle (passports, banking, phones) is a priority even if it isn't the most technical.
+3. **Write the result in LOG.md** under the batch: stories picked, and stories seen but skipped with a one-line reason. A big story that is neither posted nor listed as skipped means the sweep wasn't done.
+4. If a big story breaks after the day's batch, flag it to AD straight away with a one-line pitch instead of waiting for the next day.
+
 ## Daily workflow
 
-1. **Pick stories:**
+1. **Pick stories** (after the catch-up sweep above):
    - 3 stories from the last 24 to 48 hours, verified across 2+ sources.
    - Mix them, e.g. one for businesses or admins, one consumer or privacy story, one crime or law-enforcement story.
    - Check LOG.md for repeats.
