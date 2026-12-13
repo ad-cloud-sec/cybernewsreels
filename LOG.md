@@ -19,6 +19,20 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-13 (chat) (captions: captions/2026-12-13.md, code: pipeline/render_dec13.py, covers_dec13.py, srcline_dec13.py)
+
+AD: "Post today's 6 reels" (go-ahead). Catch-up sweep done, picked and skipped stories listed at the end of the captions file.
+All animated, no stock clips. Legal check PASS for all 6. Transcripts checked. Source lines burned in. Covers in reels/2026-12-13/covers/ (blurred frames of our own scenes).
+Instagram POSTED Dec 13 (raw.githubusercontent.com URLs, cover_url, question comments posted, AD to pin, AD to turn on the AI label):
+- 28 Ryanair/APEXX 500k: https://www.instagram.com/reel/Dg5eszxAxnw/
+- 29 GitHub 4,300 repos: https://www.instagram.com/reel/Dg5eu5kIs-y/
+- 30 AI agent stealers: https://www.instagram.com/reel/Dg5eyIZAAOa/
+- 31 Operation Octopus 4.0: https://www.instagram.com/reel/Dg5etJ8QQEh/
+- 32 UKAEA: https://www.instagram.com/reel/Dg5etQah127/
+- 33 Vite: https://www.instagram.com/reel/Dg5exw_hZF9/
+YouTube: 28 Ryanair UPLOADED (public) https://youtube.com/shorts/riWDlSeeryY , then quota ran out.
+  [ ] After the 08:00 UTC Dec 14 reset (do the Dec 12 batch 2 and Cyber 101 #3 follow-ups first): riWDlSeeryY status PUT (containsSyntheticMedia true), comment, thumbnail. Then upload 29 to 33 (_yt.mp4, titles and comments in the captions file, thumbnails covers/<slug>_yt.jpg). Expect quota to run out around the 5th upload: carry the rest to Dec 15. Chat follow-up scheduled 08:20 UTC Dec 14.
+
 ## 2026-12-12, second batch (chat) (captions: captions/2026-12-12-batch2.md, code: pipeline/render_dec12b.py, covers_dec12b.py, srcline_dec12b.py)
 
 Why: AD asked "Did we post today's 3-6 reels?" Only 1 new reel had gone out on Dec 12 IST (border systems). AD: "Post them now" (go-ahead for 2 to 3 more).
