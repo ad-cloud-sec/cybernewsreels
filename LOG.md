@@ -44,7 +44,7 @@ AD: "let's post the reel" (go-ahead).
 - 24_border_systems_six_countries_exposed (IG 48.2 s, YT 48.6 s): six countries' immigration portals (Nigeria, Ethiopia, Ghana, Zambia, Sri Lanka, Fiji). All animated, no stock clips, no passport images, famous people named only. Transcript checked. Source line burned in. Cover drawn from our own scene (pipeline/out4/border_bg.png, not committed).
 - Instagram POSTED Dec 12 ~17:00 UTC with cover_url (raw.githubusercontent.com): https://www.instagram.com/reel/Dg2yLW5hBPX/ . Question comment posted, AD to pin, AD to turn on the AI label.
 - YouTube UPLOADED: https://youtube.com/shorts/V4SJEFPw9Ok (public). Quota ran out right after the upload.
-  [ ] After the reset (08:00 UTC Dec 13): status PUT with containsSyntheticMedia true (full body), comment "Have you ever applied for an e-visa online? Which country? 👇", thumbnail covers/24_border_systems_six_countries_exposed_yt.jpg. Chat follow-up scheduled 08:05 UTC Dec 13.
+  [x] Done 08:06 UTC Dec 13: status PUT (containsSyntheticMedia true), question comment posted (AD to pin), custom thumbnail set.
 - Left out (single source): UK government investigation, Narendra Modi's passport, Nigeria's "2025 cyberattack" statement.
 
 ## Cyber 101 series (on @ad.cybernews), started 2026-12-10
