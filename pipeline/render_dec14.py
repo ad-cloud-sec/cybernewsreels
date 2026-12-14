@@ -198,10 +198,10 @@ def S(scene, say, show=None, impact=None):
 OUT = {"scene": "outro", "say": PF.OUTRO_SAY, "show": PF.OUTRO_SHOW}
 STORIES = {
  "az": {"slug": "34_azure_outage_grounds_indigo", "segments": [
-  S("az_hook", "Flying IndiGo today? Hundreds of flights were cancelled. And it wasn't a hack.", impact="0.75"),
+  S("az_hook", "Flying Indigo today? Hundreds of flights were cancelled. And it wasn't a hack.", impact="0.75"),
   S("az_what", "On Sunday night, the part of Microsoft's Azure cloud that stores data failed across many regions, and other cloud services went down with it."),
   S("az_cause", "Microsoft traced it to a small program called the Host Agent, which manages its storage servers. It kept crashing, or failing to start."),
-  S("az_indigo", "IndiGo's booking and check in systems were hit. It cancelled more than two hundred and fifty flights on Monday, and is offering refunds or free rebooking.",
+  S("az_indigo", "Indigo's booking and check in systems were hit. It cancelled more than two hundred and fifty flights on Monday, and is offering refunds or free rebooking.",
     "IndiGo's booking and check-in systems were hit. It cancelled more than 250 flights on Monday, and is offering refunds or free rebooking.", impact="0.55"),
   S("az_not", "Microsoft says this is not a cyberattack, and customer data is not at risk. But one cloud fault can still ground an airline."),
   S("az_fix", "Flying soon? Check your flight status in the airline app before you leave, and claim refunds only on the official app or site. Outages bring out scammers."),
