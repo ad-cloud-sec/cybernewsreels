@@ -19,6 +19,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-14 (chat) (captions: captions/2026-12-14.md, code: pipeline/render_dec14.py, covers_dec14.py, srcline_dec14.py)
+
+AD: "Post today's 3 posts" (go-ahead, ~05:22 UTC). Nothing was prepared, so swept, made and posted 3. Picked and skipped stories listed at the end of the captions file.
+- 34_azure_outage_grounds_indigo: Azure Storage outage (Host Agent), IndiGo 250+ cancellations, Microsoft says not a cyberattack.
+- 35_delhi_police_84_crore_nbfc_fraud: Delhi Police IFSO, 41 arrested, Rs 84 crore allegedly siphoned from NBFCs, Rs 27 crore frozen.
+- 36_fnatic_ai_assisted_breach: Fnatic confirmed "AI-assisted" attack, 265k+ emails, The Cabal claims it.
+All animated, no stock clips. Legal check PASS for all 3.
+Status: RENDERING.
+
 ## 2026-12-13 (chat) (captions: captions/2026-12-13.md, code: pipeline/render_dec13.py, covers_dec13.py, srcline_dec13.py)
 
 AD: "Post today's 6 reels" (go-ahead). Catch-up sweep done, picked and skipped stories listed at the end of the captions file.
