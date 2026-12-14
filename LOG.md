@@ -28,7 +28,10 @@ AD: "Post today's 3 posts" (go-ahead, ~05:22 UTC). Nothing was prepared, so swep
 All animated, no stock clips. Legal check PASS for all 3. Transcripts checked (narration says "Indigo" and "Fanatic" so Kokoro pronounces them right; on-screen text keeps IndiGo/Fnatic). Source lines burned in. Covers in reels/2026-12-14/covers/.
 RENDERED and pushed (reels/2026-12-14/34_, 35_, 36_ mp4 and _yt.mp4, raw URLs return 200).
 Instagram post FAILED Dec 14 05:31 to 05:39 UTC: POST /media and GET content_publishing_limit return 500 "unknown error" (OAuthException code 1); /me and /me/media reads work. Same Meta-side error hit Cyber 101 #4. Nothing published.
-  [ ] Retry Instagram (captions in captions/2026-12-14.md, video_url and cover_url via raw.githubusercontent.com, question comments). Chat follow-up scheduled 06:15 UTC Dec 14.
+Instagram API recovered ~06:30 UTC. Instagram POSTED Dec 14 ~06:31 UTC (cover_url, question comments posted, AD to pin, AD to turn on the AI label):
+- 34 Azure/IndiGo: https://www.instagram.com/reel/Dg60LnBRnvP/
+- 35 Delhi NBFC fraud: https://www.instagram.com/reel/Dg60J4FhdSH/
+- 36 Fnatic: https://www.instagram.com/reel/Dg60K4JKEHb/
   [ ] YouTube: queue after Dec 12 batch 2 fixes and Dec 13 uploads, likely Dec 15.
 
 ## 2026-12-13 (chat) (captions: captions/2026-12-13.md, code: pipeline/render_dec13.py, covers_dec13.py, srcline_dec13.py)
