@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<style>
+@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}
+@font-face{font-family:Inter;src:url(Inter.ttf)}
+@font-face{font-family:SG;src:url(SpaceGrotesk.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#04070c}
+#gl{position:absolute;inset:0}
+#ui{position:absolute;inset:0;perspective:1400px;font-family:Inter,sans-serif;color:#eef3f5}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.75) 100%);pointer-events:none}
+#grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay}
+.pill{position:absolute;left:50%;transform:translateX(-50%);top:190px;padding:14px 30px;border-radius:40px;
+ background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.22);backdrop-filter:blur(14px);
+ font:700 34px SG;letter-spacing:4px;white-space:nowrap}
+.pill i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#ff3b4a;margin-right:14px;box-shadow:0 0 18px #ff3b4a}
+.head{position:absolute;left:0;right:0;text-align:center;font-family:Anton;line-height:.92;text-transform:uppercase;
+ text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.cap{position:absolute;left:60px;right:60px;top:1420px;text-align:center;font:900 76px Inter;line-height:1.08;
+ text-transform:uppercase;letter-spacing:-1px;paint-order:stroke;-webkit-text-stroke:10px rgba(0,0,0,.85)}
+.cap{display:flex;flex-wrap:wrap;justify-content:center;column-gap:42px}.cap span{display:inline-block}
+.panel{position:absolute;left:110px;width:860px;border-radius:34px;background:linear-gradient(160deg,rgba(30,44,58,.72),rgba(8,14,22,.72));
+ border:1.5px solid rgba(120,220,215,.35);box-shadow:0 40px 120px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(18px);overflow:hidden}
+.row{display:flex;align-items:center;height:64px;margin:0 36px;border-bottom:1px solid rgba(255,255,255,.07);font:600 30px SG;color:#9fb3bd}
+.bar{height:18px;border-radius:9px;background:#2a3a48;margin-left:24px}
+.card{position:absolute;width:300px;height:380px;border-radius:30px;background:linear-gradient(170deg,rgba(32,46,60,.85),rgba(10,16,24,.85));
+ border:2px solid rgba(120,220,215,.35);box-shadow:0 30px 90px rgba(0,0,0,.65);display:flex;flex-direction:column;align-items:center;justify-content:center;backdrop-filter:blur(12px)}
+.card b{font:400 54px Anton;letter-spacing:1px;margin-top:26px}
+.card s{text-decoration:none;font:700 24px SG;letter-spacing:5px;margin-top:14px;padding:8px 18px;border-radius:20px;background:#ff3b4a;color:#fff}
+</style></head>
+<body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div class="vig"></div>
+<div id="ui"></div>
+<canvas id="grain" width="540" height="960"></canvas>
+<script src="words.js"></script>
+<script type="module">
+import * as THREE from 'three';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+
+const W=1080,H=1920, TEAL=new THREE.Color('#38d6cc'), RED=new THREE.Color('#ff2e44');
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H,false); renderer.setPixelRatio(1); renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.05;
+const scene=new THREE.Scene(); scene.background=new THREE.Color('#04070c'); scene.fog=new THREE.FogExp2('#04070c',0.018);
+const cam=new THREE.PerspectiveCamera(42,W/H,0.1,400);
+
+// seeded rng
+let seed=7; const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+
+// ground grid
+const grid=new THREE.GridHelper(260,130,0x0f3a40,0x0a2228); grid.position.y=0; scene.add(grid);
+// towers
+const N=26, GAP=3.4, towers=[];
+const boxG=new THREE.BoxGeometry(1,1,1);
+const winTex=(()=>{const c=document.createElement('canvas');c.width=64;c.height=256;const x=c.getContext('2d');x.fillStyle='#070c12';x.fillRect(0,0,64,256);
+ for(let r=0;r<32;r++)for(let k=0;k<4;k++){if(Math.random()<.55){x.fillStyle=`rgba(80,230,220,${.35+Math.random()*.6})`;x.fillRect(6+k*14,4+r*8,8,4)}}
+ const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;return t})();
+for(let i=0;i<N;i++)for(let j=0;j<N;j++){
+ const h=1.5+Math.pow(rnd(),2.2)*14; const w=1.2+rnd()*1.2;
+ const mat=new THREE.MeshStandardMaterial({color:0x0b1219,emissive:0xffffff,emissiveMap:winTex,emissiveIntensity:.9,roughness:.35,metalness:.6});
+ mat.emissiveMap=winTex.clone(); mat.emissiveMap.repeat.set(1,h/6); mat.emissiveMap.needsUpdate=true;
+ const m=new THREE.Mesh(boxG,mat); m.scale.set(w,h,w);
+ m.position.set((i-N/2)*GAP+(rnd()-.5),h/2,(j-N/2)*GAP+(rnd()-.5)); scene.add(m);
+ towers.push({m,h,mat,hitAt:1e9});
+}
+// pick 80 victims near center, staggered
+const center=towers.slice().sort((a,b)=>a.m.position.length()-b.m.position.length());
+const victims=center.slice(0,140).sort(()=>rnd()-.5).slice(0,80);
+victims.forEach((v,i)=>{v.hitAt=0.9+ i*0.045 + rnd()*0.1});
+// hero tower (NASA) bigger
+const hero=center[0]; hero.m.scale.y=hero.h=18; hero.m.position.y=9; hero.hitAt=2.05;
+
+// beams
+const beamG=new THREE.CylinderGeometry(.08,.08,1,8);
+const beams=victims.concat([hero]).map(v=>{const b=new THREE.Mesh(beamG,new THREE.MeshBasicMaterial({color:RED,transparent:true,opacity:0}));scene.add(b);return {v,b}});
+// rings at hit
+const ringG=new THREE.RingGeometry(.6,.8,40);
+const rings=victims.concat([hero]).map(v=>{const r=new THREE.Mesh(ringG,new THREE.MeshBasicMaterial({color:RED,transparent:true,opacity:0,side:THREE.DoubleSide}));r.rotation.x=-Math.PI/2;scene.add(r);return {v,r}});
+// particles
+const pg=new THREE.BufferGeometry(),P=1500,pp=new Float32Array(P*3);for(let i=0;i<P;i++){pp[i*3]=(rnd()-.5)*120;pp[i*3+1]=rnd()*40;pp[i*3+2]=(rnd()-.5)*120}
+pg.setAttribute('position',new THREE.BufferAttribute(pp,3));
+scene.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0x5fe8de,size:.12,transparent:true,opacity:.6})));
+
+scene.add(new THREE.HemisphereLight(0x3fd0ff,0x05070a,.6));
+const dl=new THREE.DirectionalLight(0x9fefff,1.2); dl.position.set(20,40,10); scene.add(dl);
+
+const comp=new EffectComposer(renderer); comp.addPass(new RenderPass(scene,cam));
+const bloom=new UnrealBloomPass(new THREE.Vector2(W/2,H/2),1.1,.55,.2); comp.addPass(bloom); comp.addPass(new OutputPass());
+
+const ease=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3), easeIO=x=>x<=0?0:x>=1?1:x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a));
+const spring=x=>{if(x<=0)return 0;if(x>=1)return 1;return 1-Math.exp(-6*x)*Math.cos(10*x)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+
+// camera path
+function camAt(t){
+ const a=easeIO(seg(t,0,4.8)), b=easeIO(seg(t,4.6,10));
+ const p=new THREE.Vector3(lerp(46,14,a),lerp(30,16,a),lerp(46,18,a));
+ p.applyAxisAngle(new THREE.Vector3(0,1,0),lerp(0,.9,b)+t*.03);
+ p.y+=lerp(0,10,b);
+ cam.position.copy(p); cam.lookAt(hero.m.position.x,lerp(4,10,b),hero.m.position.z);
+}
+
+// ---- UI ----
+const ui=document.getElementById('ui');
+const words=window.WORDS;
+ui.innerHTML=`
+<div class="pill" id="pill"><i></i>REPORTED · REUTERS</div>
+<div class="head" id="h1" style="top:330px;font-size:120px">HACKERS USING AI</div>
+<div class="head" id="h2" style="top:470px;font-size:300px;color:#fff">NASA<span style="color:#ff3b4a">?</span></div>
+<div class="head" id="h3" style="top:800px;font-size:118px;color:#ffd23f"><span id="cnt">+0</span> US AGENCIES</div>
+<div class="panel" id="panel" style="top:430px;height:640px">
+  <div style="padding:34px 36px 18px;font:400 58px Anton;letter-spacing:1px">ATTACKERS' OWN DATA</div>
+  <div style="margin:0 36px 14px;font:700 26px SG;letter-spacing:4px;color:#38d6cc">REVIEWED BY REUTERS</div>
+  <div style="position:absolute;left:0;right:0;top:195px;bottom:0;overflow:hidden"><div id="rows"></div></div>
+</div>
+<div class="card" id="c0" style="left:60px;top:560px">${'ROCKET'}<b>NASA</b><s>LISTED</s></div>
+<div class="card" id="c1" style="left:390px;top:500px">${'BOLT'}<b>ENERGY</b><s>LISTED</s></div>
+<div class="card" id="c2" style="left:720px;top:560px">${'DOC'}<b>PATENTS</b><s>LISTED</s></div>
+<div class="cap" id="cap"></div>`;
+const ICON={ROCKET:`<svg width="120" height="140" viewBox="0 0 60 70"><path d="M30 2 C42 14 44 34 40 50 H20 C16 34 18 14 30 2Z" fill="#eef3f5"/><circle cx="30" cy="26" r="6" fill="#0b1219"/><path d="M20 40 L10 56 L20 52Z M40 40 L50 56 L40 52Z" fill="#38d6cc"/><path d="M24 52 L30 68 L36 52Z" fill="#ff7a3a"/></svg>`,
+ BOLT:`<svg width="120" height="140" viewBox="0 0 60 70"><path d="M36 2 L12 40 H28 L22 68 L48 28 H32 Z" fill="#ffd23f"/></svg>`,
+ DOC:`<svg width="120" height="140" viewBox="0 0 60 70"><path d="M10 4 H38 L50 16 V66 H10Z" fill="#eef3f5"/><path d="M38 4 V16 H50" fill="#9fb3bd"/><rect x="17" y="28" width="26" height="4" fill="#0b1219"/><rect x="17" y="38" width="26" height="4" fill="#0b1219"/><rect x="17" y="48" width="18" height="4" fill="#0b1219"/></svg>`};
+['c0','c1','c2'].forEach((id,i)=>{const e=document.getElementById(id);e.innerHTML=e.innerHTML.replace(['ROCKET','BOLT','DOC'][i],ICON[['ROCKET','BOLT','DOC'][i]])});
+const rowsEl=document.getElementById('rows'); let rh='';
+const labels=['GOV · FEDERAL','GOV · STATE','GOV · LOCAL','GOV · FEDERAL','GOV · STATE','GOV · FEDERAL','GOV · LOCAL','GOV · STATE','GOV · FEDERAL','GOV · LOCAL','GOV · STATE','GOV · FEDERAL'];
+for(let i=0;i<24;i++){rh+=`<div class="row" id="r${i}"><span style="width:300px">${labels[i%12]}</span><div class="bar" style="width:${180+((i*97)%260)}px"></div><span style="margin-left:auto;color:#ff3b4a" id="x${i}">●</span></div>`}
+rowsEl.innerHTML=rh;
+
+// captions: groups of up to 3 words
+const groups=[];let g=[];words.forEach((w,i)=>{g.push(i);const end=w[0].match(/[.,?]$/);if(g.length===3||end){groups.push(g);g=[]}});if(g.length)groups.push(g);
+const KEY=/NASA|80|AI|AGENCIES|REUTERS|DATA|ENERGY|PATENT/i;
+function caption(t){
+ let gi=groups.findIndex(gr=>t>=words[gr[0]][1]-0.05 && t<words[gr[gr.length-1]][2]+0.25);
+ if(gi<0){document.getElementById('cap').innerHTML='';return}
+ const gr=groups[gi], t0=words[gr[0]][1];
+ const sc=spring(seg(t,t0-0.05,t0+0.25));
+ document.getElementById('cap').innerHTML=gr.map(i=>{const w=words[i][0].replace(/^\.|\.$/g,'').replace(/,$/,'').toUpperCase().replace('U .S.','US');
+   const on=t>=words[i][1]; const k=KEY.test(w); const col=on?(k?'#ffd23f':'#ffffff'):'rgba(255,255,255,.55)';
+   const s=(t>=words[i][1]&&t<words[i][2])?1.07:1;
+   return `<span style="color:${col};transform:scale(${s})">${w}</span>`}).join(' ');
+ document.getElementById('cap').style.transform=`translateY(${(1-sc)*40}px) scale(${.9+.1*sc})`;
+ document.getElementById('cap').style.opacity=clamp(sc*1.5);
+}
+
+// grain
+const gc=document.getElementById('grain').getContext('2d'), gd=gc.createImageData(540,960);
+function grain(t){let s=(Math.floor(t*30)*9301+49297)%233280;for(let i=0;i<gd.data.length;i+=4){s=(s*9301+49297)%233280;const v=s/233280*255;gd.data[i]=gd.data[i+1]=gd.data[i+2]=v;gd.data[i+3]=255}gc.putImageData(gd,0,0)}
+
+const $=id=>document.getElementById(id);
+function set(id,o,tr){const e=$(id);e.style.opacity=o;e.style.transform=tr}
+window.renderAt=function(t){
+ camAt(t);
+ // towers hit
+ towers.forEach(v=>{const k=seg(t,v.hitAt,v.hitAt+.35);
+   if(k>0){v.mat.emissive.copy(new THREE.Color(1,1,1).lerp(RED,k));v.mat.emissiveIntensity=.9+1.6*k*(1+.3*Math.sin(t*14+v.hitAt*9))} else {v.mat.emissive.setRGB(1,1,1);v.mat.emissiveIntensity=.9}});
+ beams.forEach(({v,b})=>{const k=seg(t,v.hitAt-.25,v.hitAt), f=1-seg(t,v.hitAt,v.hitAt+.6); const top=60;
+   const y0=lerp(top,v.h,ease(k)); b.position.set(v.m.position.x,(top+y0)/2,v.m.position.z); b.scale.set(1,Math.max(.01,top-y0),1); b.material.opacity=k>0?f*.95:0});
+ rings.forEach(({v,r})=>{const k=seg(t,v.hitAt,v.hitAt+.7); r.position.set(v.m.position.x,v.h+.05,v.m.position.z); r.scale.setScalar(1+k*2.2); r.material.opacity=k>0&&k<1?(1-k):0});
+ bloom.strength=1.0+.5*Math.exp(-Math.pow((t-2.1)*4,2));
+ comp.render();
+ // UI
+ const out1=seg(t,4.7,5.1);
+ set('pill',clamp(seg(t,.1,.4)),`translateX(-50%) translateY(${(1-ease(seg(t,.1,.5)))*-30}px)`);
+ set('h1',clamp(seg(t,0,.25))*(1-out1),`translateY(${(1-spring(seg(t,0,.5)))*60}px)`);
+ const s2=spring(seg(t,2.05,2.5));
+ set('h2',clamp(seg(t,2.05,2.15))*(1-out1),`scale(${lerp(1.6,1,s2)})`);
+ set('h3',clamp(seg(t,2.7,2.9))*(1-out1),`translateY(${(1-spring(seg(t,2.7,3.2)))*50}px)`);
+ $('cnt').textContent='+'+Math.round(80*ease(seg(t,2.7,4.2)));
+ // panel
+ const pin=spring(seg(t,5.0,5.6)), pout=seg(t,7.3,7.6);
+ set('panel',clamp(seg(t,5.0,5.2))*(1-pout),`rotateX(${lerp(28,8,pin)}deg) rotateY(${lerp(-18,-6,pin)}deg) translateY(${(1-pin)*120}px) scale(${lerp(.8,1,pin)-pout*.1})`);
+ $('rows').style.transform=`translateY(${-ease(seg(t,5.3,7.4))*560}px)`;
+ for(let i=0;i<24;i++){const on=t>5.4+i*.09;$('x'+i).style.opacity=on?1:0;$('r'+i).style.color=on?'#eef3f5':'#6c808b'}
+ // cards
+ [[0,7.6],[1,8.45],[2,9.35]].forEach(([i,at])=>{const k=spring(seg(t,at,at+.5)); const ry=[-14,0,14][i];
+   set('c'+i,clamp(seg(t,at,at+.12)),`translateZ(${(1-k)*-600}px) rotateY(${ry*(1-.4*k)}deg) translateY(${(1-k)*80}px)`);
+   const s=$('c'+i).querySelector('s'); s.style.opacity=t>at+.35?1:0;
+   $('c'+i).style.borderColor=t>at+.35?'rgba(255,59,74,.9)':'rgba(120,220,215,.35)';
+   $('c'+i).style.boxShadow=t>at+.35?'0 0 60px rgba(255,46,68,.45),0 30px 90px rgba(0,0,0,.65)':'0 30px 90px rgba(0,0,0,.65)'});
+ caption(t); grain(t);
+ return true;
+};
+window.READY=true;
+</script></body></html>

@@ -4,6 +4,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
+- [ ] AD to review the premium 3D sample (samples/2026-12-14_premium_3d_nasa_hook.mp4, engine pipeline/premium/). If approved, rebuild the reel pipeline on it and make it the channel style. Until then keep the current renderer.
+
 - [ ] GitHub Pages stopped deploying new files on Dec 11 (~12:00 UTC): tracked files are ~982 MB, at the 1 GB Pages site limit. Old posted videos need moving out of the Pages site (e.g. delete posted mp4s from reels/ or move hosting) before new videos go live on Pages. Ask AD before deleting. Workaround used: raw.githubusercontent.com URLs for Instagram video_url.
 
 - [x] Long video #2 "Is your smart TV spying on you? How to check any brand": AD said Dec 11 to make it with the Kokoro am_liam voice and post it. RENDERED (8:03, pipeline/render_tv.py, transcript checked, facts rechecked Dec 11), on Pages at reels/2026-12-11/smart_tv_tracking_long.mp4, thumbnail covers/smart_tv_long_yt.jpg, title/description/tags/pinned comment in longform/smart-tv-tracking/youtube.md. UPLOAD to YouTube after the quota reset (08:00 UTC Dec 11), with containsSyntheticMedia true (AI voice). Weekday for long videos still not chosen
