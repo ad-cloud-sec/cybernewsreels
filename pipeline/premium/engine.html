@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<style>
+@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}
+@font-face{font-family:Inter;src:url(Inter.ttf)}
+@font-face{font-family:SG;src:url(SpaceGrotesk.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#04070c}
+#gl{position:absolute;inset:0}
+#ui{position:absolute;inset:0;perspective:1400px;font-family:Inter,sans-serif;color:#eef3f5}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 100%)}
+#grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay}
+.abs{position:absolute}
+.brand{position:absolute;left:54px;top:70px;font:700 30px SG;letter-spacing:3px;color:#eef3f5;opacity:.9}
+.brand b{color:#38d6cc}
+.prog{position:absolute;left:54px;right:54px;top:122px;height:5px;display:flex;gap:8px}
+.prog div{flex:1;background:rgba(255,255,255,.16);border-radius:3px;overflow:hidden}
+.prog div i{display:block;height:100%;background:#38d6cc}
+.pill{position:absolute;left:50%;top:180px;padding:14px 30px;border-radius:40px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.22);
+ backdrop-filter:blur(14px);font:700 34px SG;letter-spacing:4px;white-space:nowrap;transform:translateX(-50%)}
+.pill i{display:inline-block;width:16px;height:16px;border-radius:50%;margin-right:14px}
+.head{position:absolute;left:30px;right:30px;text-align:center;font-family:Anton;line-height:.95;text-transform:uppercase;text-shadow:0 10px 40px rgba(0,0,0,.7)}
+.cap{position:absolute;left:50px;right:50px;top:1420px;display:flex;flex-wrap:wrap;justify-content:center;column-gap:40px;font:900 76px Inter;line-height:1.1;
+ text-transform:uppercase;letter-spacing:-1px;paint-order:stroke;-webkit-text-stroke:10px rgba(0,0,0,.85)}
+.cap span{display:inline-block}
+.glass{position:absolute;border-radius:34px;background:linear-gradient(160deg,rgba(30,44,58,.78),rgba(8,14,22,.78));border:1.5px solid rgba(120,220,215,.35);
+ box-shadow:0 40px 120px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(18px);overflow:hidden}
+.card{position:absolute;width:300px;height:360px;border-radius:30px;background:linear-gradient(170deg,rgba(32,46,60,.88),rgba(10,16,24,.88));
+ border:2px solid rgba(120,220,215,.35);box-shadow:0 30px 90px rgba(0,0,0,.65);display:flex;flex-direction:column;align-items:center;justify-content:center;backdrop-filter:blur(12px)}
+.card b{font:400 50px Anton;letter-spacing:1px;margin-top:22px;text-align:center;line-height:1}
+.card s{text-decoration:none;font:700 24px SG;letter-spacing:4px;margin-top:16px;padding:8px 18px;border-radius:20px;color:#fff}
+.row{display:flex;align-items:center;min-height:86px;margin:0 40px;border-bottom:1px solid rgba(255,255,255,.08);font:700 40px Inter;gap:22px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;font:700 30px SG;color:#04070c;flex:none}
+.tag{position:absolute;left:50%;padding:16px 34px;border-radius:18px;font:400 56px Anton;letter-spacing:1px;white-space:nowrap;transform:translateX(-50%)}
+.endcard{position:absolute;left:70px;right:70px;top:500px;text-align:center;padding:60px 20px;border-radius:40px;background:rgba(4,7,12,.82);border:1.5px solid rgba(120,220,215,.35);backdrop-filter:blur(16px)}
+</style></head>
+<body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div class="vig"></div>
+<div id="ui"></div>
+<canvas id="grain" width="540" height="960"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const Q=new URLSearchParams(location.search);
+const TL=await (await fetch(Q.get('tl'))).json();
+const W=1080,H=1920;
+const C={teal:'#38d6cc',red:'#ff3b4a',yel:'#ffd23f',green:'#3ee08f',white:'#eef3f5',muted:'#8aa0ab'};
+const col=c=>C[c]||c;
+
+// ---------- three core ----------
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H,false); renderer.setPixelRatio(1); renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.05;
+const scene=new THREE.Scene(); scene.background=new THREE.Color('#04070c');
+const cam=new THREE.PerspectiveCamera(42,W/H,0.1,600);
+const comp=new EffectComposer(renderer); comp.addPass(new RenderPass(scene,cam));
+const bloom=new UnrealBloomPass(new THREE.Vector2(W/2,H/2),1.0,.55,.2); comp.addPass(bloom); comp.addPass(new OutputPass());
+let s0=11; const rnd=()=>{s0=(s0*16807)%2147483647;return (s0-1)/2147483646};
+const U={
+ ease:x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3),
+ easeIO:x=>x<=0?0:x>=1?1:x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,
+ clamp:(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),
+ seg:(t,a,b)=>Math.max(0,Math.min(1,(t-a)/(b-a))),
+ spring:x=>x<=0?0:x>=1?1:1-Math.exp(-6*x)*Math.cos(10*x),
+ lerp:(a,b,x)=>a+(b-a)*x, rnd, RoundedBoxGeometry,
+ canvasTex:(w,h,draw)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');draw(x,w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t},
+ particles:(n,spread,height,color,size)=>{const g=new THREE.BufferGeometry(),p=new Float32Array(n*3);for(let i=0;i<n;i++){p[i*3]=(rnd()-.5)*spread;p[i*3+1]=rnd()*height;p[i*3+2]=(rnd()-.5)*spread}
+   g.setAttribute('position',new THREE.BufferAttribute(p,3));const m=new THREE.Points(g,new THREE.PointsMaterial({color,size,transparent:true,opacity:.6}));scene.add(m);return m},
+ bloom, C, col
+};
+const mod=await import('./sets/'+TL.set+'.js');
+const SET=mod.default(THREE,scene,cam,U,TL);
+
+// ---------- icons ----------
+const I={
+ rocket:`<svg viewBox="0 0 60 70"><path d="M30 2C42 14 44 34 40 50H20C16 34 18 14 30 2Z" fill="#eef3f5"/><circle cx="30" cy="26" r="6" fill="#0b1219"/><path d="M20 40L10 56L20 52ZM40 40L50 56L40 52Z" fill="#38d6cc"/><path d="M24 52L30 68L36 52Z" fill="#ff7a3a"/></svg>`,
+ bolt:`<svg viewBox="0 0 60 70"><path d="M36 2L12 40H28L22 68L48 28H32Z" fill="#ffd23f"/></svg>`,
+ doc:`<svg viewBox="0 0 60 70"><path d="M10 4H38L50 16V66H10Z" fill="#eef3f5"/><path d="M38 4V16H50" fill="#9fb3bd"/><rect x="17" y="28" width="26" height="4" fill="#0b1219"/><rect x="17" y="38" width="26" height="4" fill="#0b1219"/><rect x="17" y="48" width="18" height="4" fill="#0b1219"/></svg>`,
+ box:`<svg viewBox="0 0 60 70"><path d="M30 8L54 20V50L30 62L6 50V20Z" fill="#c8945a"/><path d="M30 8L54 20L30 32L6 20Z" fill="#e0b07a"/><path d="M30 32V62" stroke="#7a5530" stroke-width="2"/><rect x="18" y="13" width="8" height="12" transform="skewY(26)" fill="#f2e6d4"/></svg>`,
+ plane:`<svg viewBox="0 0 60 70"><path d="M30 4C33 4 34 8 34 12V28L56 42V48L34 40V56L42 62V66L30 63L18 66V62L26 56V40L4 48V42L26 28V12C26 8 27 4 30 4Z" fill="#eef3f5"/></svg>`,
+ mail:`<svg viewBox="0 0 60 70"><rect x="4" y="16" width="52" height="38" rx="5" fill="#eef3f5"/><path d="M6 19L30 38L54 19" stroke="#0b1219" stroke-width="4" fill="none"/></svg>`,
+ lock:`<svg viewBox="0 0 60 70"><path d="M17 32V22A13 13 0 0 1 43 22V32" stroke="#eef3f5" stroke-width="7" fill="none"/><rect x="9" y="30" width="42" height="34" rx="6" fill="#ff3b4a"/><rect x="27" y="40" width="6" height="14" rx="3" fill="#fff"/></svg>`,
+ key:`<svg viewBox="0 0 60 70"><circle cx="20" cy="26" r="13" stroke="#ffd23f" stroke-width="7" fill="none"/><path d="M29 35L52 58M44 50L50 44M38 44L43 39" stroke="#ffd23f" stroke-width="7"/></svg>`,
+ otp:`<svg viewBox="0 0 60 70"><rect x="14" y="4" width="32" height="62" rx="6" fill="#eef3f5"/><rect x="18" y="12" width="24" height="44" fill="#0b1219"/><text x="30" y="40" font-size="11" font-family="SG" fill="#ffd23f" text-anchor="middle" font-weight="700">4 8 2</text></svg>`,
+ cart:`<svg viewBox="0 0 60 70"><path d="M4 14H14L22 46H50L56 22H18" stroke="#eef3f5" stroke-width="5" fill="none"/><circle cx="25" cy="56" r="5" fill="#eef3f5"/><circle cx="46" cy="56" r="5" fill="#eef3f5"/></svg>`,
+ passport:`<svg viewBox="0 0 60 70"><rect x="10" y="4" width="40" height="62" rx="5" fill="#1d3f74"/><circle cx="30" cy="30" r="10" stroke="#e8c76a" stroke-width="3" fill="none"/><path d="M20 30H40M30 20V40" stroke="#e8c76a" stroke-width="2"/><rect x="18" y="50" width="24" height="4" fill="#e8c76a"/></svg>`,
+ globe:`<svg viewBox="0 0 60 70"><circle cx="30" cy="35" r="24" stroke="#38d6cc" stroke-width="4" fill="none"/><ellipse cx="30" cy="35" rx="11" ry="24" stroke="#38d6cc" stroke-width="3" fill="none"/><path d="M6 35H54M10 22H50M10 48H50" stroke="#38d6cc" stroke-width="3"/></svg>`,
+ star:`<svg viewBox="0 0 60 70"><path d="M30 6L37 26H58L41 38L47 58L30 46L13 58L19 38L2 26H23Z" fill="#ffd23f"/></svg>`,
+ warn:`<svg viewBox="0 0 60 70"><path d="M30 6L58 60H2Z" fill="#ff3b4a"/><rect x="27" y="24" width="6" height="20" fill="#fff"/><rect x="27" y="49" width="6" height="6" fill="#fff"/></svg>`,
+ shield:`<svg viewBox="0 0 60 70"><path d="M30 4L54 14V34C54 50 43 61 30 66C17 61 6 50 6 34V14Z" fill="#3ee08f"/><path d="M19 35L27 43L42 27" stroke="#04070c" stroke-width="6" fill="none"/></svg>`,
+ building:`<svg viewBox="0 0 60 70"><path d="M6 24L30 8L54 24Z" fill="#38d6cc"/><rect x="8" y="24" width="44" height="38" fill="#1d2b38"/><rect x="14" y="30" width="6" height="26" fill="#38d6cc"/><rect x="27" y="30" width="6" height="26" fill="#38d6cc"/><rect x="40" y="30" width="6" height="26" fill="#38d6cc"/></svg>`,
+};
+const icon=(n,s=120)=>`<div style="width:${s}px;height:${s*7/6}px">${(I[n]||I.warn).replace('<svg','<svg width="100%" height="100%"')}</div>`;
+
+// ---------- UI build ----------
+const ui=document.getElementById('ui');
+const segs=TL.segments, NB=segs.filter(s=>!s.outro).length;
+let html=`<div class="brand">AD <b>·</b> CYBER NEWS</div><div class="prog">${segs.filter(s=>!s.outro).map((s,i)=>`<div><i id="pb${i}"></i></div>`).join('')}</div>
+<div class="pill" id="pill"><i style="background:${col(TL.pill[1])};box-shadow:0 0 18px ${col(TL.pill[1])}"></i>${TL.pill[0]}</div>`;
+const EL=[];  // {id, seg, ov}
+segs.forEach((s,si)=>{(s.ov||[]).forEach((o,oi)=>{const id=`o${si}_${oi}`;EL.push({id,si,o});html+=build(id,o)})});
+function build(id,o){
+ const y=o.y??400;
+ if(o.t==='head') return `<div class="head" id="${id}" style="top:${y}px">${o.lines.map(l=>`<div style="font-size:${l[2]||140}px;color:${col(l[1]||'white')}">${l[0]}</div>`).join('')}</div>`;
+ if(o.t==='count') return `<div class="head" id="${id}" style="top:${y}px"><div style="font-size:${o.size||230}px;color:${col(o.color||'yel')}"><span id="${id}n">0</span></div><div style="font-size:64px;margin-top:10px">${o.label}</div></div>`;
+ if(o.t==='tag') return `<div class="tag" id="${id}" style="top:${y}px;background:${col(o.bg||'red')};color:${col(o.fg||'white')}">${o.text}</div>`;
+ if(o.t==='cards'){const n=o.items.length, w=n===2?340:300, gap=30, x0=(W-(n*w+(n-1)*gap))/2;
+   return o.items.map((it,k)=>`<div class="card" id="${id}c${k}" style="left:${x0+k*(w+gap)}px;width:${w}px;top:${y+(k%2?-50:0)*(n===3?1:0)}px">${icon(it[0])}<b>${it[1]}</b>${it[2]?`<s style="background:${col(it[3]||'red')}">${it[2]}</s>`:''}</div>`).join('')}
+ if(o.t==='list') return `<div class="glass" id="${id}" style="left:80px;right:80px;top:${y}px"><div style="padding:34px 40px 16px;font:400 60px Anton">${o.title}</div>${o.sub?`<div style="margin:0 40px 10px;font:700 26px SG;letter-spacing:4px;color:#38d6cc">${o.sub}</div>`:''}
+   ${o.rows.map((r,k)=>`<div class="row" id="${id}r${k}"><span class="num" style="background:${col(o.color||'red')}">${k+1}</span><span>${r}</span></div>`).join('')}<div style="height:24px"></div></div>`;
+ if(o.t==='quote') return `<div class="glass" id="${id}" style="left:80px;right:80px;top:${y}px;padding:40px 46px"><div style="font:400 120px Anton;color:${col(o.color||'teal')};line-height:.6">“</div><div style="font:800 54px Inter;line-height:1.15">${o.text}</div><div style="font:700 28px SG;letter-spacing:4px;color:#8aa0ab;margin-top:22px">${o.by}</div></div>`;
+ if(o.t==='end') return `<div class="endcard" id="${id}"><div style="display:inline-block;padding:20px 40px;border-radius:24px;background:#38d6cc;color:#04070c;font:700 40px SG;letter-spacing:4px">${o.cta}</div>
+   <div style="font:400 150px Anton;margin-top:40px;line-height:1">${o.handle}</div><div style="font:800 46px Inter;color:#ffd23f;margin-top:30px">CYBER NEWS, EXPLAINED<br>EVERY DAY</div></div>`;
+ return '';
+}
+ui.innerHTML=html+`<div class="cap" id="cap"></div>`;
+const $=id=>document.getElementById(id);
+
+// captions
+const KEY=new RegExp(TL.keywords||'$^','i');
+function caption(t){
+ const s=segs.find(x=>t>=x.start-0.02&&t<x.start+x.dur); const cap=$('cap');
+ if(!s||!s.words.length){cap.innerHTML='';return}
+ if(s.outro){cap.innerHTML='';return}
+ let wi=0; s.words.forEach((w,i)=>{if(t>=w[1])wi=i});
+ const g0=Math.floor(wi/3)*3, gr=s.words.slice(g0,g0+3), t0=gr[0][1];
+ const sc=U.spring(U.seg(t,t0-0.03,t0+0.25));
+ cap.innerHTML=gr.map((w,k)=>{const on=t>=w[1], act=on&&(k===gr.length-1||t<gr[k+1][1]); const kw=KEY.test(w[0]);
+   const c=on?(kw?'#ffd23f':'#fff'):'rgba(255,255,255,.5)'; return `<span style="color:${c};transform:scale(${act?1.07:1})">${w[0]}</span>`}).join('');
+ cap.style.transform=`translateY(${(1-sc)*36}px) scale(${.92+.08*sc})`;
+}
+// grain
+const gc=$('grain').getContext('2d'), gd=gc.createImageData(540,960);
+function grain(t){let s=(Math.floor(t*30)*9301+49297)%233280;for(let i=0;i<gd.data.length;i+=4){s=(s*9301+49297)%233280;const v=s/233280*255;gd.data[i]=gd.data[i+1]=gd.data[i+2]=v;gd.data[i+3]=255}gc.putImageData(gd,0,0)}
+
+function setEl(e,op,tr){if(!e)return;e.style.opacity=op;e.style.transform=tr}
+function anim(t){
+ EL.forEach(({id,si,o})=>{const s=segs[si]; const a=s.start+(o.at??0.05)*s.dur, b=s.start+s.dur-0.15, lt=t-a;
+   const vis=t>=a&&t<b+0.2, fo=1-U.seg(t,b,b+0.2);
+   if(o.t==='cards'){o.items.forEach((it,k)=>{const at=a+k*(o.step??0.35), kk=U.spring(U.seg(t,at,at+.5)), e=$(id+'c'+k); const ry=(k-(o.items.length-1)/2)*-12;
+      setEl(e,(t>=at&&vis?1:0)*fo,`translateZ(${(1-kk)*-600}px) rotateY(${ry*(1-.4*kk)}deg) translateY(${(1-kk)*80}px)`);
+      const badge=e.querySelector('s'); if(badge){const on=t>at+.4;badge.style.opacity=on?1:0;e.style.borderColor=on?col(it[3]||'red'):'rgba(120,220,215,.35)';e.style.boxShadow=on?`0 0 60px ${col(it[3]||'red')}66,0 30px 90px rgba(0,0,0,.65)`:'0 30px 90px rgba(0,0,0,.65)'}});return}
+   const e=$(id); if(!vis){e.style.opacity=0;return}
+   const k=U.spring(U.seg(t,a,a+.5));
+   if(o.t==='head'){const slam=o.slam?U.lerp(1.5,1,U.spring(U.seg(t,a,a+.45))):1; setEl(e,U.clamp(U.seg(t,a,a+.12))*fo,`translateY(${o.slam?0:(1-k)*60}px) scale(${slam})`)}
+   else if(o.t==='count'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`translateY(${(1-k)*50}px)`);const v=Math.round(o.to*U.ease(U.seg(t,a,a+(o.dur||1.4))));$(id+'n').textContent=(o.fmt||'{}').replace('{}',v.toLocaleString('en-US'))}
+   else if(o.t==='tag'){setEl(e,U.clamp(U.seg(t,a,a+.1))*fo,`translateX(-50%) scale(${U.lerp(1.4,1,U.spring(U.seg(t,a,a+.4)))}) rotate(${o.rot||0}deg)`)}
+   else if(o.t==='list'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`rotateX(${U.lerp(24,6,k)}deg) rotateY(${U.lerp(-14,-4,k)}deg) translateY(${(1-k)*110}px) scale(${U.lerp(.82,1,k)})`);
+      o.rows.forEach((r,j)=>{const at=a+.35+j*(o.step??0.6), rk=U.spring(U.seg(t,at,at+.4)); setEl($(id+'r'+j),U.clamp(U.seg(t,at,at+.1)),`translateX(${(1-rk)*-80}px)`)})}
+   else if(o.t==='quote'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`rotateY(${U.lerp(-16,-4,k)}deg) translateY(${(1-k)*90}px)`)}
+   else if(o.t==='end'){setEl(e,U.clamp(U.seg(t,a,a+.15)),`scale(${U.lerp(.85,1,k)})`)}
+ });
+}
+window.renderAt=function(t){
+ const si=Math.max(0,segs.findIndex(s=>t<s.start+s.dur)); const s=segs[si>=0?si:segs.length-1]; const lt=t-s.start;
+ SET.update(t,si,lt,s.dur,s.beat||'',s);
+ comp.render();
+ // pill and progress
+ const out=segs.find(x=>x.outro); const ofade=out?U.seg(t,out.start,out.start+.3):0;
+ setEl($('pill'),U.clamp(U.seg(t,.1,.4))*(1-ofade),`translateX(-50%) translateY(${(1-U.ease(U.seg(t,.1,.5)))*-30}px)`);
+ segs.filter(x=>!x.outro).forEach((x,i)=>{$('pb'+i).style.width=(100*U.clamp((t-x.start)/x.dur))+'%'});
+ anim(t); caption(t); grain(t); return true;
+};
+window.READY=true;
+</script></body></html>
