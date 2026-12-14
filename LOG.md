@@ -53,7 +53,7 @@ YouTube: 28 Ryanair UPLOADED (public) https://youtube.com/shorts/riWDlSeeryY , t
   - 31 Octopus 4.0: https://youtube.com/shorts/nMn-85mvzEs
   - 32 UKAEA: https://youtube.com/shorts/9It4hAZKZik
   - 33 Vite: https://youtube.com/shorts/eimqdJ9yFlw
-  Quota used today: about 10,500 units planned budget was 10,000, so Dec 14 batch and Cyber 101 #4 YouTube uploads move to the next reset (08:00 UTC Dec 15).
+  Quota used today: about 8,900 of 10,000 units (5 uploads plus status, comment and thumbnail calls), so no room for another upload: Dec 14 batch and Cyber 101 #4 YouTube uploads go after the next reset (08:00 UTC Dec 15).
 
 ## 2026-12-12, second batch (chat) (captions: captions/2026-12-12-batch2.md, code: pipeline/render_dec12b.py, covers_dec12b.py, srcline_dec12b.py)
 
