@@ -46,7 +46,14 @@ Instagram POSTED Dec 13 (raw.githubusercontent.com URLs, cover_url, question com
 - 32 UKAEA: https://www.instagram.com/reel/Dg5etQah127/
 - 33 Vite: https://www.instagram.com/reel/Dg5exw_hZF9/
 YouTube: 28 Ryanair UPLOADED (public) https://youtube.com/shorts/riWDlSeeryY , then quota ran out.
-  [ ] After the 08:00 UTC Dec 14 reset (do the Dec 12 batch 2 and Cyber 101 #3 follow-ups first): riWDlSeeryY status PUT (containsSyntheticMedia true), comment, thumbnail. Then upload 29 to 33 (_yt.mp4, titles and comments in the captions file, thumbnails covers/<slug>_yt.jpg). Expect quota to run out around the 5th upload: carry the rest to Dec 15. Chat follow-up scheduled 08:20 UTC Dec 14.
+  [x] Done 08:25 UTC Dec 14: all 6 Shorts public with AI label (containsSyntheticMedia true), question comment (AD to pin) and custom thumbnail.
+  - 28 Ryanair: https://youtube.com/shorts/riWDlSeeryY
+  - 29 GitHub: https://youtube.com/shorts/_QIS2ufumUQ
+  - 30 AI agent stealers: https://youtube.com/shorts/f6byITiQzAs
+  - 31 Octopus 4.0: https://youtube.com/shorts/nMn-85mvzEs
+  - 32 UKAEA: https://youtube.com/shorts/9It4hAZKZik
+  - 33 Vite: https://youtube.com/shorts/eimqdJ9yFlw
+  Quota used today: about 10,500 units planned budget was 10,000, so Dec 14 batch and Cyber 101 #4 YouTube uploads move to the next reset (08:00 UTC Dec 15).
 
 ## 2026-12-12, second batch (chat) (captions: captions/2026-12-12-batch2.md, code: pipeline/render_dec12b.py, covers_dec12b.py, srcline_dec12b.py)
 
