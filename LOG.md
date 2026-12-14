@@ -5,7 +5,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 ## Open items
 
 - [x] Dec 15: AD approved the premium 3D sample ("This is great") and wants unique graphics for each reel from now on. Locked in CLAUDE.md (Visual style section).
-- [ ] Build the full premium reel pipeline: TTS + word timings to words.js, per-story 3D sets in pipeline/premium/sets/, outro, both platforms, source line, covers from a 3D frame. First use: next batch.
+- [x] Premium reel pipeline built Dec 14 (UTC): pipeline/premium/build.py <stories module> <key> [plan|stills|render]. Renders body once (2 parallel Chrome processes), outro per platform, audio per platform. ~5 min per reel. Sets so far: phone_scam, cargo_halt, globe_travel (+ data city in index.html sample).
+- [ ] Premium engine to-dos: burn the source line in (engine overlay), make covers from a clean 3D frame (renderAt with captions hidden) instead of a blurred frame.
 
 - [ ] GitHub Pages stopped deploying new files on Dec 11 (~12:00 UTC): tracked files are ~982 MB, at the 1 GB Pages site limit. Old posted videos need moving out of the Pages site (e.g. delete posted mp4s from reels/ or move hosting) before new videos go live on Pages. Ask AD before deleting. Workaround used: raw.githubusercontent.com URLs for Instagram video_url.
 
@@ -21,6 +22,19 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After Dec 8 Patch Tuesday (about 11:30 PM IST): check for an Exchange patch. If one shipped, update both captions and comment on both posts
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
+
+## 2026-12-15 IST batch (chat, Dec 14 ~19:40 UTC) FIRST PREMIUM 3D BATCH (captions: captions/2026-12-15.md, code: pipeline/premium/stories_dec15.py, sets/, covers: pipeline/covers_dec15.py)
+
+AD: "Yeah You decide for now. Do what is best. Post next 3 reels right now" (go-ahead). Sweep picked/skipped at the end of the captions file.
+- 40_amazon_scam_warning (set phone_scam): Amazon's own warning about impersonation scams (fake orders, account locks, OTP requests).
+- 41_ana_cargo_halted_cyber (set cargo_halt): ANA confirms attempted unauthorized access, domestic cargo suspended at all airports; Japan Post/Yamato/Sagawa delays. Narration says "All Nippon Airways" (Kokoro mangles "A N A").
+- 42_korea_keta_breach (set globe_travel): Korea Justice Ministry confirms K-ETA breach, ~12,000 foreign travelers. Narration avoids "K-ETA" (Kokoro mangles it), on-screen text keeps it.
+Pronunciation rule: avoid spelled acronyms Kokoro can't say; use the full name in `say`, keep the acronym in `show`.
+Legal check PASS for all 3, transcripts checked. Instagram POSTED Dec 14 ~20:40 UTC (cover_url, question comments posted, AD to pin, AD to turn on the AI label):
+- 40 Amazon scam warning: https://www.instagram.com/reel/Dg8TXZrvQAh/
+- 41 ANA cargo halt: https://www.instagram.com/reel/Dg8TXGhT3lx/
+- 42 Korea K-ETA breach: https://www.instagram.com/reel/Dg8TXHhg-Oc/
+  [ ] YouTube: add to the Shorts backlog (titles/comments in the captions file, thumbnails covers/<slug>_yt.jpg).
 
 ## 2026-12-14, second batch, US daytime (chat) (captions: captions/2026-12-14-batch2.md, code: pipeline/render_dec14b.py, covers_dec14b.py, srcline_dec14b.py)
 
