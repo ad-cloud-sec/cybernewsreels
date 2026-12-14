@@ -55,6 +55,15 @@ AD found a viral story we never covered (Eaton Zveare's immigration-system hacks
 3. **Write the result in LOG.md** under the batch: stories picked, and stories seen but skipped with a one-line reason. A big story that is neither posted nor listed as skipped means the sweep wasn't done.
 4. If a big story breaks after the day's batch, flag it to AD straight away with a one-line pitch instead of waiting for the next day.
 
+## Visual style: premium 3D (AD, Dec 15, 2026: "This is great. Let's try to use such unique graphics for each reel from now onwards")
+
+Locked as the channel style from the next batch, news reels and Cyber 101 alike. Engine: `pipeline/premium/` (three.js in headless Chrome plus an HTML overlay, see its README). The old PIL renderer (`render4`) is retired for new reels.
+
+- **Unique per reel:** every story gets its own 3D set built for it (for example a data city for mass government hacks, a giant phone for consumer scams, a power grid for energy attacks, a bank vault for fraud). Never reuse the same set two reels in a row.
+- **Same brand frame every time,** so viewers recognise the channel: REPORTED/CONFIRMED pill at the top, Anton headlines, karaoke captions with yellow keywords, teal and red palette, film grain, the same outro.
+- **Build a set library** in `pipeline/premium/sets/` and reuse or remix sets so each reel stays quick to make.
+- Accuracy and legal rules are unchanged: no logos, no real people, labels like "REPORTED" or "?" when unconfirmed.
+
 ## Daily workflow
 
 1. **Pick stories** (after the catch-up sweep above):

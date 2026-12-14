@@ -4,7 +4,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
-- [ ] AD to review the premium 3D sample (samples/2026-12-14_premium_3d_nasa_hook.mp4, engine pipeline/premium/). If approved, rebuild the reel pipeline on it and make it the channel style. Until then keep the current renderer.
+- [x] Dec 15: AD approved the premium 3D sample ("This is great") and wants unique graphics for each reel from now on. Locked in CLAUDE.md (Visual style section).
+- [ ] Build the full premium reel pipeline: TTS + word timings to words.js, per-story 3D sets in pipeline/premium/sets/, outro, both platforms, source line, covers from a 3D frame. First use: next batch.
 
 - [ ] GitHub Pages stopped deploying new files on Dec 11 (~12:00 UTC): tracked files are ~982 MB, at the 1 GB Pages site limit. Old posted videos need moving out of the Pages site (e.g. delete posted mp4s from reels/ or move hosting) before new videos go live on Pages. Ask AD before deleting. Workaround used: raw.githubusercontent.com URLs for Instagram video_url.
 
