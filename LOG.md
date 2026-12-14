@@ -75,6 +75,7 @@ AD: "let's post the reel" (go-ahead).
 
 AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate cyber_sec_101 profile. Beginner lessons, 2 to 3 a week suggested. Carousels or single illustrations are fine, not only video. Lives in `cyber101/`.
 
+- RULE (AD, Dec 14): from now on, Cyber 101 picks BASIC cybersecurity concepts (phishing, passwords, MFA, malware, ransomware, VPN, Wi-Fi safety, backups and so on).
 - #1 Supply chain attacks (6-slide carousel): `cyber101/2026-12-10-supply-chain/`, code `cyber101/render_01.py`. POSTED Dec 10 via API without music (AD: post now, he adds music in the app): https://www.instagram.com/p/DgwelVUFe1Y/ . Question comment posted, AD to pin. Images were served from raw.githubusercontent.com because GitHub Pages had not rebuilt.
 - Style rule from AD (Dec 10): use Mixkit imagery in Cyber 101 posts where necessary. Free License only, still frames from videos are fine, keep them visible enough to read as a picture, and log each in licenses.md. The overall series theme is not locked yet.
 - #2 Passkeys (6-slide carousel, "Chat" theme: lesson as a text conversation. AD asked Claude to pick the best option, Dec 10): `cyber101/2026-12-10-passkeys/`, code `cyber101/render_02.py`. RENDERED, WAITING for AD approval. NOT posted. Cyber 101 stays standalone: no tie-in to or repeat of news posts (AD, Dec 10).
@@ -84,6 +85,7 @@ AD agreed to run Cyber 101 as a series on @ad.cybernews rather than the separate
 - #3 What is a zero-day? FIRST CYBER 101 REEL (AD Dec 12: "Let's post cyber 101 post, this time we will post reel"). Animated in the news-reel style with a yellow "CYBER 101 · #3" tag on every scene, Kokoro am_liam. Videos reels/2026-12-12/c101_03_what_is_a_zero_day(_yt).mp4, covers in reels/2026-12-12/covers/, caption + fact-check + legal check in cyber101/2026-12-12-zero-day/caption.md, code pipeline/render_c101_03.py and covers_c101_03.py. Topic picked from the #1 pinned question (zero-days / passkeys / phishing; passkeys already done). AD: "Post it". Instagram POSTED Dec 12 ~17:35 UTC with cover_url (raw.githubusercontent.com): https://www.instagram.com/reel/Dg21Vi7gfhh/ . Question comment posted, AD to pin, AD to turn on the AI label.
   - YouTube UPLOADED Dec 13 (public): https://youtube.com/shorts/T3Fba2GxxDU . Quota ran out right after the upload (other Dec 13 Shorts used it).
   [ ] After the reset (08:00 UTC Dec 14): status PUT with containsSyntheticMedia true (full body), comment "Be honest: how long does \"Update available\" sit on your phone before you tap it? 👇", thumbnail covers/c101_03_what_is_a_zero_day_yt.jpg. Chat follow-up scheduled 08:05 UTC Dec 14.
+- #4 What is phishing? (reel, basic concept). AD Dec 14: "Post today's cyber 101". reels/2026-12-14/c101_04_what_is_phishing(_yt).mp4, covers reels/2026-12-14/covers/, caption + fact-check + legal check cyber101/2026-12-14-phishing/caption.md, code pipeline/render_c101_04.py, covers_c101_04.py. RENDERED, posting to Instagram now.
 
 ## 2026-12-11, fourth batch (chat) (captions: captions/2026-12-11-batch4.md, code: pipeline/render_dec11d.py, covers_dec11d.py, srcline_dec11d.py)
 
