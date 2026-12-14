@@ -218,13 +218,14 @@ STORIES = {
     "Never rent out your bank account or SIM card for a commission. That makes you part of the crime. Lost money? Call 1930."),
   OUT]},
  "fn": {"slug": "36_fnatic_ai_assisted_breach", "segments": [
-  S("fn_hook", "Play Valorant or League? A top esports team just got hacked, and it says A.I. helped the attackers.", impact="0.6"),
-  S("fn_what", "Fnatic confirmed a sophisticated, A.I. assisted cyberattack that hit several of its services.",
+  S("fn_hook", "Play Valorant or League? A top e-sports team just got hacked, and it says A.I. helped the attackers.", "Play Valorant or League? A top esports team just got hacked, and it says AI helped the attackers.", impact="0.6"),
+  S("fn_what", "Fanatic confirmed a sophisticated, A.I. assisted cyberattack that hit several of its services.",
     "Fnatic confirmed a sophisticated, AI-assisted cyberattack that hit several of its services."),
   S("fn_data", "Usernames, email addresses and hashed passwords were taken. Reports say more than two hundred and sixty five thousand email addresses.",
     "Usernames, email addresses and hashed passwords were taken. Reports say more than 265,000 email addresses."),
-  S("fn_claim", "A group calling itself The Cabal claims it did this and posted the data online. Fnatic says it told the authorities and secured its systems."),
-  S("fn_fix", "Had a Fnatic account? Change that password anywhere you reused it, turn on two step login, and ignore fake Fnatic emails.",
+  S("fn_claim", "A group calling itself The Cabal claims it did this and posted the data online. Fanatic says it told the authorities and secured its systems.",
+    "A group calling itself The Cabal claims it did this and posted the data online. Fnatic says it told the authorities and secured its systems."),
+  S("fn_fix", "Had a Fanatic account? Change that password anywhere you reused it, turn on two step login, and ignore fake Fanatic emails.",
     "Had a Fnatic account? Change that password anywhere you reused it, turn on two-step login, and ignore fake Fnatic emails."),
   OUT]},
 }
