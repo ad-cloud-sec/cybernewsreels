@@ -25,7 +25,12 @@ AD: "Feel like we get more views in usa day time. Let's post 3 more reels now" (
 - 37_nasa_agencies_ai_hacking_wave: Reuters, NASA/DOE/USPTO + ~80 agencies via Microsoft IIS flaw and AI tools. Labelled "reportedly". Etherscan confirmed breach via same flaws folded in.
 - 38_mailbird_update_shipped_malware: Mailbird confirmed tampered Next 4.38.2 Windows installers/updates. Fix 4.39.1.
 - 39_uk_blames_russia_energy_cyberattack: UK attributes June energy attack to FSB Centre 16 ("almost certainly"), sanctions it.
-All animated, legal check PASS for all 3, transcripts checked, source lines burned in, covers in reels/2026-12-14/covers/. RENDERED and pushed, posting to Instagram now.
+All animated, legal check PASS for all 3, transcripts checked, source lines burned in, covers in reels/2026-12-14/covers/. Instagram POSTED Dec 14 ~16:05 UTC (cover_url, question comments posted, AD to pin, AD to turn on the AI label):
+- 37 NASA/agencies: https://www.instagram.com/reel/Dg74R88BTnK/
+- 38 Mailbird: https://www.instagram.com/reel/Dg74R9PhcWV/
+- 39 UK/FSB energy: https://www.instagram.com/reel/Dg74R_Oxfzg/
+  [ ] YouTube: add to the Shorts backlog (after 29 to 36 and Cyber 101 #4). Titles and comments in the captions file, thumbnails covers/<slug>_yt.jpg.
+  [ ] Compare views of this US-daytime batch with the 06:30 UTC batch after 48 h to decide on a second daily slot.
 
 ## 2026-12-14 (chat) (captions: captions/2026-12-14.md, code: pipeline/render_dec14.py, covers_dec14.py, srcline_dec14.py)
 
