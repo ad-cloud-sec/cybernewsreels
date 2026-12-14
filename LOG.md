@@ -63,7 +63,7 @@ Instagram POSTED Dec 12 ~17:38-17:41 UTC (raw.githubusercontent.com URLs, cover_
 - Deloitte: https://www.instagram.com/reel/Dg220PQPy-6/
 - US unemployment: https://www.instagram.com/reel/Dg23IQjhdte/
 YouTube UPLOADED Dec 13 ~17:45 UTC (public): Samsung https://youtube.com/shorts/bAOwILbv-Sg (title changed to "Samsung's files reportedly leaked via a partner #Shorts"), Deloitte https://youtube.com/shorts/xqCR03ylQtk, unemployment https://youtube.com/shorts/B2ciSrYh2d0. Quota ran out right after the 3 uploads.
-  [ ] After the 08:00 UTC Dec 14 reset: status PUT with containsSyntheticMedia true (full body) on bAOwILbv-Sg, xqCR03ylQtk, B2ciSrYh2d0 (skip any AD already labelled in Studio), question comments (captions file), thumbnails covers/<slug>_yt.jpg. Chat follow-up scheduled 08:05 UTC Dec 14.
+  DONE Dec 14 ~08:07 UTC: containsSyntheticMedia true (full status body), question comments and thumbnails set on bAOwILbv-Sg, xqCR03ylQtk, B2ciSrYh2d0. AD to pin the comments.
 Note: the first render of reel 27 was killed mid-encode (moov atom missing); re-rendered fine.
 
 ## 2026-12-12 (chat) (captions: captions/2026-12-12.md, code: pipeline/render_dec12.py, covers_dec12.py, srcline_dec12.py)
