@@ -23,7 +23,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
-## 2026-12-15, second batch, 6 reels, upgraded 3D engine (chat, Dec 15 UTC) IN PROGRESS (code: pipeline/premium/stories_dec15b.py, new sets in pipeline/premium/sets/)
+## 2026-12-15, second batch, 6 reels, upgraded 3D engine (chat, Dec 15 UTC) ALL 6 POSTED (code: pipeline/premium/stories_dec15b.py, new sets in pipeline/premium/sets/)
 
 AD: "Upgrade the animation and graphics as if you are running your channel and post next 6 reels now" (go-ahead to post).
 Engine upgrade: impact FX pass (chromatic split, flash, lens warp), camera shake on impacts and cuts, light-sweep transitions, per-letter kinetic headlines, source line burned in by the engine, clean mode (?clean=1) for covers.
