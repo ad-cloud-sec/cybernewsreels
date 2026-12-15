@@ -32,6 +32,9 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#04070c
 .row{display:flex;align-items:center;min-height:86px;margin:0 40px;border-bottom:1px solid rgba(255,255,255,.08);font:700 40px Inter;gap:22px}
 .num{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;font:700 30px SG;color:#04070c;flex:none}
 .tag{position:absolute;left:50%;padding:16px 34px;border-radius:18px;font:400 56px Anton;letter-spacing:1px;white-space:nowrap;transform:translateX(-50%)}
+.sweep{position:absolute;top:-400px;left:0;width:700px;height:2800px;background:linear-gradient(90deg,rgba(56,214,204,0),rgba(56,214,204,.22) 40%,rgba(255,255,255,.55) 50%,rgba(56,214,204,.22) 60%,rgba(56,214,204,0));mix-blend-mode:screen;transform:rotate(18deg) translateX(-1600px);pointer-events:none}
+.src{position:absolute;left:50%;top:1338px;transform:translateX(-50%);padding:9px 18px;border-radius:10px;background:rgba(5,10,14,.66);font:600 24px SG;letter-spacing:1.5px;color:#cfdadd;white-space:nowrap}
+.head .ch{display:inline-block;will-change:transform}
 .endcard{position:absolute;left:70px;right:70px;top:500px;text-align:center;padding:60px 20px;border-radius:40px;background:rgba(4,7,12,.82);border:1.5px solid rgba(120,220,215,.35);backdrop-filter:blur(16px)}
 </style></head>
 <body>
@@ -45,6 +48,7 @@ import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
 import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {ShaderPass} from 'three/addons/postprocessing/ShaderPass.js';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 
 const Q=new URLSearchParams(location.search);
@@ -59,7 +63,14 @@ renderer.setSize(W,H,false); renderer.setPixelRatio(1); renderer.toneMapping=THR
 const scene=new THREE.Scene(); scene.background=new THREE.Color('#04070c');
 const cam=new THREE.PerspectiveCamera(42,W/H,0.1,600);
 const comp=new EffectComposer(renderer); comp.addPass(new RenderPass(scene,cam));
-const bloom=new UnrealBloomPass(new THREE.Vector2(W/2,H/2),1.0,.55,.2); comp.addPass(bloom); comp.addPass(new OutputPass());
+const bloom=new UnrealBloomPass(new THREE.Vector2(W/2,H/2),1.0,.55,.2); comp.addPass(bloom);
+const FX=new ShaderPass({uniforms:{tDiffuse:{value:null},amt:{value:0},flash:{value:0},warp:{value:0}},
+ vertexShader:`varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+ fragmentShader:`uniform sampler2D tDiffuse;uniform float amt,flash,warp;varying vec2 vUv;
+ void main(){vec2 c=vUv-.5;float r=dot(c,c);vec2 uv=.5+c*(1.-warp*r);vec2 d=c*amt*(.4+r*2.);
+  vec3 col=vec3(texture2D(tDiffuse,uv+d).r,texture2D(tDiffuse,uv).g,texture2D(tDiffuse,uv-d).b);
+  col+=flash*vec3(1.,.96,.92)*(1.-r*1.2);gl_FragColor=vec4(col,1.);}`});
+comp.addPass(FX); comp.addPass(new OutputPass());
 let s0=11; const rnd=()=>{s0=(s0*16807)%2147483647;return (s0-1)/2147483646};
 const U={
  ease:x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3),
@@ -94,6 +105,13 @@ const I={
  warn:`<svg viewBox="0 0 60 70"><path d="M30 6L58 60H2Z" fill="#ff3b4a"/><rect x="27" y="24" width="6" height="20" fill="#fff"/><rect x="27" y="49" width="6" height="6" fill="#fff"/></svg>`,
  shield:`<svg viewBox="0 0 60 70"><path d="M30 4L54 14V34C54 50 43 61 30 66C17 61 6 50 6 34V14Z" fill="#3ee08f"/><path d="M19 35L27 43L42 27" stroke="#04070c" stroke-width="6" fill="none"/></svg>`,
  building:`<svg viewBox="0 0 60 70"><path d="M6 24L30 8L54 24Z" fill="#38d6cc"/><rect x="8" y="24" width="44" height="38" fill="#1d2b38"/><rect x="14" y="30" width="6" height="26" fill="#38d6cc"/><rect x="27" y="30" width="6" height="26" fill="#38d6cc"/><rect x="40" y="30" width="6" height="26" fill="#38d6cc"/></svg>`,
+ coin:`<svg viewBox="0 0 60 70"><ellipse cx="30" cy="38" rx="24" ry="24" fill="#ffd23f"/><ellipse cx="30" cy="35" rx="24" ry="24" fill="#ffe27a"/><circle cx="30" cy="35" r="17" stroke="#c99a12" stroke-width="3" fill="none"/><text x="30" y="44" font-size="26" font-family="SG" font-weight="700" fill="#8a6408" text-anchor="middle">€</text></svg>`,
+ rupee:`<svg viewBox="0 0 60 70"><ellipse cx="30" cy="38" rx="24" ry="24" fill="#ffd23f"/><ellipse cx="30" cy="35" rx="24" ry="24" fill="#ffe27a"/><circle cx="30" cy="35" r="17" stroke="#c99a12" stroke-width="3" fill="none"/><text x="30" y="44" font-size="26" font-family="SG" font-weight="700" fill="#8a6408" text-anchor="middle">₹</text></svg>`,
+ server:`<svg viewBox="0 0 60 70"><rect x="10" y="6" width="40" height="58" rx="5" fill="#1d2b38" stroke="#38d6cc" stroke-width="2"/><rect x="16" y="14" width="28" height="8" rx="2" fill="#0b1219"/><rect x="16" y="28" width="28" height="8" rx="2" fill="#0b1219"/><rect x="16" y="42" width="28" height="8" rx="2" fill="#0b1219"/><circle cx="40" cy="18" r="2.5" fill="#ff3b4a"/><circle cx="40" cy="32" r="2.5" fill="#ff3b4a"/><circle cx="40" cy="46" r="2.5" fill="#3ee08f"/></svg>`,
+ bank:`<svg viewBox="0 0 60 70"><path d="M4 24L30 8L56 24Z" fill="#eef3f5"/><rect x="10" y="28" width="6" height="26" fill="#eef3f5"/><rect x="22" y="28" width="6" height="26" fill="#eef3f5"/><rect x="34" y="28" width="6" height="26" fill="#eef3f5"/><rect x="46" y="28" width="6" height="26" fill="#eef3f5"/><rect x="4" y="56" width="52" height="6" fill="#eef3f5"/></svg>`,
+ user:`<svg viewBox="0 0 60 70"><circle cx="30" cy="22" r="13" fill="#eef3f5"/><path d="M6 64C6 46 16 38 30 38C44 38 54 46 54 64Z" fill="#eef3f5"/></svg>`,
+ chip:`<svg viewBox="0 0 60 70"><rect x="14" y="19" width="32" height="32" rx="4" fill="#1d2b38" stroke="#38d6cc" stroke-width="3"/><rect x="22" y="27" width="16" height="16" fill="#38d6cc"/><path d="M20 13V19M30 13V19M40 13V19M20 51V57M30 51V57M40 51V57M8 25H14M8 35H14M8 45H14M46 25H52M46 35H52M46 45H52" stroke="#38d6cc" stroke-width="3"/></svg>`,
+ bug:`<svg viewBox="0 0 60 70"><ellipse cx="30" cy="40" rx="14" ry="19" fill="#ff3b4a"/><circle cx="30" cy="20" r="8" fill="#ff3b4a"/><path d="M16 32L6 26M16 42H4M16 52L6 58M44 32L54 26M44 42H56M44 52L54 58M26 14L22 6M34 14L38 6" stroke="#ff3b4a" stroke-width="3"/><path d="M30 24V58" stroke="#04070c" stroke-width="2"/></svg>`,
 };
 const icon=(n,s=120)=>`<div style="width:${s}px;height:${s*7/6}px">${(I[n]||I.warn).replace('<svg','<svg width="100%" height="100%"')}</div>`;
 
@@ -118,7 +136,10 @@ function build(id,o){
    <div style="font:400 150px Anton;margin-top:40px;line-height:1">${o.handle}</div><div style="font:800 46px Inter;color:#ffd23f;margin-top:30px">CYBER NEWS, EXPLAINED<br>EVERY DAY</div></div>`;
  return '';
 }
-ui.innerHTML=html+`<div class="cap" id="cap"></div>`;
+const CLEAN=Q.get('clean')==='1';
+ui.innerHTML=html+(TL.source?`<div class="src" id="src">${TL.source}</div>`:'')+`<div class="cap" id="cap"></div><div class="sweep" id="sweep"></div>`;
+// split headline lines into chars for staggered kinetic entry
+document.querySelectorAll('.head>div').forEach(d=>{if(d.querySelector('span'))return;d.innerHTML=[...d.textContent].map(c=>c===' '?' ':`<span class="ch">${c}</span>`).join('')});
 const $=id=>document.getElementById(id);
 
 // captions
@@ -147,7 +168,8 @@ function anim(t){
       const badge=e.querySelector('s'); if(badge){const on=t>at+.4;badge.style.opacity=on?1:0;e.style.borderColor=on?col(it[3]||'red'):'rgba(120,220,215,.35)';e.style.boxShadow=on?`0 0 60px ${col(it[3]||'red')}66,0 30px 90px rgba(0,0,0,.65)`:'0 30px 90px rgba(0,0,0,.65)'}});return}
    const e=$(id); if(!vis){e.style.opacity=0;return}
    const k=U.spring(U.seg(t,a,a+.5));
-   if(o.t==='head'){const slam=o.slam?U.lerp(1.5,1,U.spring(U.seg(t,a,a+.45))):1; setEl(e,U.clamp(U.seg(t,a,a+.12))*fo,`translateY(${o.slam?0:(1-k)*60}px) scale(${slam})`)}
+   if(o.t==='head'){const slam=o.slam?U.lerp(1.5,1,U.spring(U.seg(t,a,a+.45))):1; setEl(e,U.clamp(U.seg(t,a,a+.08))*fo,`translateY(${o.slam?0:(1-k)*30}px) scale(${slam})`);
+      if(!o.slam){e.querySelectorAll('.ch').forEach((c,j)=>{const q=U.spring(U.seg(t,a+j*.018,a+j*.018+.42));c.style.transform=`translateY(${(1-q)*70}px) rotateX(${(1-q)*-70}deg) skewX(${(1-q)*-12}deg)`;c.style.opacity=U.clamp(q*1.6)})}}
    else if(o.t==='count'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`translateY(${(1-k)*50}px)`);const v=Math.round(o.to*U.ease(U.seg(t,a,a+(o.dur||1.4))));$(id+'n').textContent=(o.fmt||'{}').replace('{}',v.toLocaleString('en-US'))}
    else if(o.t==='tag'){setEl(e,U.clamp(U.seg(t,a,a+.1))*fo,`translateX(-50%) scale(${U.lerp(1.4,1,U.spring(U.seg(t,a,a+.4)))}) rotate(${o.rot||0}deg)`)}
    else if(o.t==='list'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`rotateX(${U.lerp(24,6,k)}deg) rotateY(${U.lerp(-14,-4,k)}deg) translateY(${(1-k)*110}px) scale(${U.lerp(.82,1,k)})`);
@@ -159,7 +181,13 @@ function anim(t){
 window.renderAt=function(t){
  const si=Math.max(0,segs.findIndex(s=>t<s.start+s.dur)); const s=segs[si>=0?si:segs.length-1]; const lt=t-s.start;
  SET.update(t,si,lt,s.dur,s.beat||'',s);
+ const imp=s.impact!=null?Math.exp(-Math.pow((lt-s.impact*s.dur)*5,2)):0, tr=si>0&&!s.outro?Math.exp(-Math.pow(lt*6,2)):0, kick=Math.max(imp,tr*.7);
+ if(kick>.01){const n=(a,b)=>Math.sin(t*a+b)*Math.sin(t*a*.37+b*2.1);cam.position.x+=n(61,1)*.55*kick;cam.position.y+=n(53,4)*.45*kick;cam.rotation.z+=n(47,2)*.025*kick}
+ FX.uniforms.amt.value=.004+.028*kick; FX.uniforms.flash.value=.32*imp*imp+.12*tr; FX.uniforms.warp.value=.06+.25*kick;
  comp.render();
+ const sw=$('sweep'); if(sw){const x=U.seg(lt,0,.5); sw.style.opacity=si>0&&x<1?1:0; sw.style.transform=`rotate(18deg) translateX(${U.lerp(-1600,1800,U.easeIO(x))}px)`}
+ const sr=$('src'); if(sr){const out=segs.find(x=>x.outro); sr.style.opacity=U.clamp(U.seg(t,1.2,1.6))*(out&&t>out.start?0:1)}
+ if(CLEAN){ui.style.display='none';comp.render();return true}
  // pill and progress
  const out=segs.find(x=>x.outro); const ofade=out?U.seg(t,out.start,out.start+.3):0;
  setEl($('pill'),U.clamp(U.seg(t,.1,.4))*(1-ofade),`translateX(-50%) translateY(${(1-U.ease(U.seg(t,.1,.5)))*-30}px)`);

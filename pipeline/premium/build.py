@@ -50,7 +50,7 @@ if __name__ == "__main__":
     tls = {}
     for p in ("ig", "yt"):
         oseg, oa, total = outro(p, B)
-        tl = dict(set=st["set"], target=st.get("target"), pill=st["pill"], keywords=st.get("keywords", ""), segments=body + [oseg], total=round(total, 3))
+        tl = dict(set=st["set"], target=st.get("target"), pill=st["pill"], keywords=st.get("keywords", ""), source=st.get("source"), segments=body + [oseg], total=round(total, 3))
         path = os.path.join(TMP, f"{slug}_{p}.json"); json.dump(tl, open(path, "w"))
         tls[p] = (f"tl/{slug}_{p}.json", oseg, oa, total)
     print("plan", slug, "body", round(B, 1), "s", flush=True)
