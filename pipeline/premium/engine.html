@@ -69,7 +69,7 @@ const FX=new ShaderPass({uniforms:{tDiffuse:{value:null},amt:{value:0},flash:{va
  fragmentShader:`uniform sampler2D tDiffuse;uniform float amt,flash,warp;varying vec2 vUv;
  void main(){vec2 c=vUv-.5;float r=dot(c,c);vec2 uv=.5+c*(1.-warp*r);vec2 d=c*amt*(.4+r*2.);
   vec3 col=vec3(texture2D(tDiffuse,uv+d).r,texture2D(tDiffuse,uv).g,texture2D(tDiffuse,uv-d).b);
-  col+=flash*vec3(1.,.96,.92)*(1.-r*1.2);gl_FragColor=vec4(col,1.);}`});
+  col+=flash*vec3(1.,.96,.92)*max(0.,1.-r*3.);gl_FragColor=vec4(col,1.);}`});
 comp.addPass(FX); comp.addPass(new OutputPass());
 let s0=11; const rnd=()=>{s0=(s0*16807)%2147483647;return (s0-1)/2147483646};
 const U={
@@ -86,6 +86,7 @@ const U={
 };
 const mod=await import('./sets/'+TL.set+'.js');
 const SET=mod.default(THREE,scene,cam,U,TL);
+scene.traverse(o=>{if(o.isInstancedMesh||o.isPoints)o.frustumCulled=false});
 
 // ---------- icons ----------
 const I={
@@ -141,6 +142,7 @@ ui.innerHTML=html+(TL.source?`<div class="src" id="src">${TL.source}</div>`:'')+
 // split headline lines into chars for staggered kinetic entry
 document.querySelectorAll('.head>div').forEach(d=>{if(d.querySelector('span'))return;d.innerHTML=[...d.textContent].map(c=>c===' '?' ':`<span class="ch">${c}</span>`).join('')});
 const $=id=>document.getElementById(id);
+{const sr=$('src'); if(sr){let fs=24; while(sr.offsetWidth>1010&&fs>15){fs--; sr.style.fontSize=fs+'px'; sr.style.letterSpacing=(fs>19?1.2:.6)+'px'}}}
 
 // captions
 const KEY=new RegExp(TL.keywords||'$^','i');
@@ -183,7 +185,7 @@ window.renderAt=function(t){
  SET.update(t,si,lt,s.dur,s.beat||'',s);
  const imp=s.impact!=null?Math.exp(-Math.pow((lt-s.impact*s.dur)*5,2)):0, tr=si>0&&!s.outro?Math.exp(-Math.pow(lt*6,2)):0, kick=Math.max(imp,tr*.7);
  if(kick>.01){const n=(a,b)=>Math.sin(t*a+b)*Math.sin(t*a*.37+b*2.1);cam.position.x+=n(61,1)*.55*kick;cam.position.y+=n(53,4)*.45*kick;cam.rotation.z+=n(47,2)*.025*kick}
- FX.uniforms.amt.value=.004+.028*kick; FX.uniforms.flash.value=.32*imp*imp+.12*tr; FX.uniforms.warp.value=.06+.25*kick;
+ FX.uniforms.amt.value=.004+.028*kick; FX.uniforms.flash.value=.07*imp*imp+.03*tr; FX.uniforms.warp.value=.06+.25*kick;
  comp.render();
  const sw=$('sweep'); if(sw){const x=U.seg(lt,0,.5); sw.style.opacity=si>0&&x<1?1:0; sw.style.transform=`rotate(18deg) translateX(${U.lerp(-1600,1800,U.easeIO(x))}px)`}
  const sr=$('src'); if(sr){const out=segs.find(x=>x.outro); sr.style.opacity=U.clamp(U.seg(t,1.2,1.6))*(out&&t>out.start?0:1)}

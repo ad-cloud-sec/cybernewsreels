@@ -14,7 +14,7 @@ async def main(mode, tl, args):
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         pg = await b.new_page(viewport={"width": 1080, "height": 1920})
         pg.on("pageerror", lambda e: print("pageerror:", e, flush=True))
-        await pg.goto(f"http://127.0.0.1:{port}/engine.html?tl={tl}")
+        await pg.goto(f"http://127.0.0.1:{port}/engine.html?tl={tl}" + ("&clean=1" if os.environ.get("CLEAN") else ""))
         await pg.wait_for_function("window.READY===true", timeout=120000)
         if mode == "stills":
             for t in args:
