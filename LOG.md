@@ -28,6 +28,10 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD: "Upgrade the animation and graphics as if you are running your channel and post next 6 reels now" (go-ahead to post).
 Engine upgrade: impact FX pass (chromatic split, flash, lens warp), camera shake on impacts and cuts, light-sweep transitions, per-letter kinetic headlines, source line burned in by the engine, clean mode (?clean=1) for covers.
 Stories (6 new sets): 43 Akira takedown (server_raid), 44 SSA cuts state links (network_cut), 45 Microsoft 365 SoftSeal spoofing (mail_storm), 46 CBI AI-enabled fintech attack (money_trail), 47 Apple 347 fixes (patch_scan), 48 Zotero MCP server hijack (supply_chain).
+Captions, fact-check and legal check (PASS all 6): captions/2026-12-15-batch2.md. Covers from clean 3D frames: pipeline/covers_dec15b.py. Hosting: raw.githubusercontent.com at commit SHA (Pages still over limit). Render speed with the upgraded engine: about 13 min per reel on 2 CPUs.
+Instagram POSTED (cover_url, question comments posted, AD to pin, AD to turn on the AI label):
+- 43 Akira takedown: https://www.instagram.com/reel/Dg-bpzkhQZj/ (Dec 15 16:15 UTC)
+- 44 SSA cuts state links: https://www.instagram.com/reel/Dg-bqsqPKih/ (Dec 15 16:15 UTC)
 
 ## 2026-12-15 IST batch (chat, Dec 14 ~19:40 UTC) FIRST PREMIUM 3D BATCH (captions: captions/2026-12-15.md, code: pipeline/premium/stories_dec15.py, sets/, covers: pipeline/covers_dec15.py)
 
