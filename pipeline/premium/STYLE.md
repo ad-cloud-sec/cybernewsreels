@@ -1,0 +1,62 @@
+# @ad.cybernews house style: premium 3D (LOCKED)
+
+AD approved this look on Dec 15, 2026 ("This is great", then "This new 3d animations looks good. Improve it if needed and keep it different and relevant for each topic and video. Add it to our theme or style so that every new chat follows same style").
+Every reel from now on (news, Cyber 101, Shorts versions) uses this. Claude Code and Claude chat both follow this file. Do not go back to the PIL renderer (render4) or the flat 2D look.
+
+## 1. The rule in one line
+
+**A new 3D scene built for each story, inside the same brand frame every time.** The scene changes, the frame never does.
+
+## 2. Brand frame (identical on every reel)
+
+- Header bar: "AD · CYBER NEWS" with segment progress ticks.
+- Status pill at the top: `CONFIRMED`, `REPORTED`, the official source (e.g. `EUROPOL · EUROJUST`, `AP REPORT · USA`), or `CYBER 101 · #n` in yellow for lessons. Unconfirmed stories must say REPORTED or use "?".
+- Headlines: Anton, uppercase, per-letter kinetic entry. Slams (`slam=True`) for the one shock word per reel (TAKEN DOWN, STILL FAKE, LEAKED).
+- Karaoke captions at y 1420: Inter 900, current word pops, keywords in yellow (set `keywords` regex per story).
+- Glass panels for cards, lists, counters, quotes, tags.
+- Palette: teal `#38d6cc` (brand, safe), red `#ff3b4a` (attack, danger), yellow `#ffd23f` (keywords, money, warnings), green `#3ee08f` (fixed, safe, do this), dark `#04070c` background.
+- Film grain, vignette, bloom. Source line burned in above the captions (`source=` in the story, auto-fits to one line).
+- Same outro: @AD.CYBERNEWS end card with + FOLLOW, Kokoro `am_liam` voice ("Follow AD Cyber News for cyber news, explained every day"). YouTube version via PLATFORM=yt.
+
+## 3. Motion language (engine.html, automatic)
+
+- Impact FX on `impact` moments: colour split, small radial flash, lens warp, camera shake. One or two impacts per reel, on the shock beats only.
+- Light-sweep transition at every segment cut, with a small shake.
+- Springy entries for cards and tags, count-up numbers, staggered list rows.
+- Camera always moves (dolly, orbit or push). No static frames.
+
+## 4. The 3D scene (unique per story)
+
+Build or remix a set in `sets/<name>.js` that **shows the story's mechanism** so a non-technical viewer gets it without reading:
+- Takedown: the criminals' server hall goes dark under police strobes (`server_raid`).
+- Government links cut: hub and state nodes, links snap and retract (`network_cut`).
+- Email spoofing: envelopes with green seals that flip red, barrier closes (`mail_storm`).
+- Fraud and money laundering: coins flowing through mule nodes, wallet freezes (`money_trail`).
+- Patch / update now: devices swarmed by bugs, scan ring wipes them (`patch_scan`).
+- Supply chain: poisoned package on a conveyor into an AI core (`supply_chain`).
+- Consumer scam: giant phone with the scam message (`phone_scam`).
+- 2FA / logins: vault door with two locks, stolen key bounces off lock 2 (`double_lock`).
+- Also: `globe_travel` (travel and passports), `cargo_halt` (logistics and ports).
+
+Set rules:
+1. One beat per segment (`beat` in the story), each beat changes something visible in the scene: a state change, a colour flip (teal to red to green), an object entering or leaving. Story arc is normal → attack (red) → response → safe (green).
+2. Never reuse the same set two reels in a row. Remixing a set for a new story is fine if its look changes (layout, colour, objects).
+3. No logos, no real brand shapes (generic laptop and phone), no real people, no maps with borders, no real IPs/URLs or payloads.
+4. Keep it legible on a phone: big shapes, strong contrast, objects in the upper half or behind glass panels, not under captions. Bloom threshold 0.45 to 0.7 so nothing washes out to white.
+5. Performance (SwiftShader, 2 CPUs): instanced meshes for anything repeated, at most 4 point lights, no transmission materials. About 12 to 14 minutes per reel for both platforms.
+6. State that spans beats is computed from `TL.segments` start times (`bStart('beat')`), never from per-frame accumulation, so any frame renders the same on its own.
+
+## 5. Workflow (per reel)
+
+1. Story module `stories_<date>.py` (copy `stories_dec15b.py` or `stories_c101_05.py`): slug, set, pill, source, keywords, segments of `S(say, show, beat, ov, impact)`. `say` is for TTS (A.I., V.P.N., M.C.P., numbers in words), `show` is what's captioned.
+2. `KOKORO_VOICE=am_liam python3 build.py <module> <key> stills`, then make a contact sheet and LOOK at it. Fix washed-out bloom, objects hidden behind panels, empty frames, overflowing text.
+3. `... render` (IG and YT, both platforms) to `pipeline/out4/`.
+4. Transcribe with faster-whisper base.en and compare with the script.
+5. Cover: `pipeline/covers_<date>.py` (copy `covers_dec15b.py`): clean 3D frame (`CLEAN=1`, no captions), max 6 words, kicker tag, 1080x1920 and 1280x720.
+6. Caption, fact-check table and legal check, then post (see the repo CLAUDE.md).
+
+## 6. Improvement backlog
+
+- Speed: render still ~13 min per reel. Try lower internal FX resolution or fewer instances if more than 6 reels a day are needed.
+- Sound design: add whoosh and impact hits synced to `impact` and cuts.
+- More sets: bank vault (bank fraud), power grid (energy attacks), hospital ward (health data), school (student data), car (connected cars), router (home Wi-Fi), cloud bucket (data leaks), deepfake face (AI voice/video scams, no real faces).

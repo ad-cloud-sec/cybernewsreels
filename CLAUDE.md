@@ -55,14 +55,17 @@ AD found a viral story we never covered (Eaton Zveare's immigration-system hacks
 3. **Write the result in LOG.md** under the batch: stories picked, and stories seen but skipped with a one-line reason. A big story that is neither posted nor listed as skipped means the sweep wasn't done.
 4. If a big story breaks after the day's batch, flag it to AD straight away with a one-line pitch instead of waiting for the next day.
 
-## Visual style: premium 3D (AD, Dec 15, 2026: "This is great. Let's try to use such unique graphics for each reel from now onwards")
+## Visual style: premium 3D, LOCKED as the house style (AD, Dec 15, 2026)
 
-Locked as the channel style from the next batch, news reels and Cyber 101 alike. Engine: `pipeline/premium/` (three.js in headless Chrome plus an HTML overlay, see its README). The old PIL renderer (`render4`) is retired for new reels.
+AD: "This is great. Let's try to use such unique graphics for each reel from now onwards" and later "This new 3d animations looks good. Improve it if needed and keep it different and relevant for each topic and video. Add it to our theme or style so that every new chat follows same style".
 
-- **Unique per reel:** every story gets its own 3D set built for it (for example a data city for mass government hacks, a giant phone for consumer scams, a power grid for energy attacks, a bank vault for fraud). Never reuse the same set two reels in a row.
-- **Same brand frame every time,** so viewers recognise the channel: REPORTED/CONFIRMED pill at the top, Anton headlines, karaoke captions with yellow keywords, teal and red palette, film grain, the same outro.
-- **Build a set library** in `pipeline/premium/sets/` and reuse or remix sets so each reel stays quick to make.
-- Accuracy and legal rules are unchanged: no logos, no real people, labels like "REPORTED" or "?" when unconfirmed.
+**Read `pipeline/premium/STYLE.md` before making any reel.** It is the full style guide. Summary:
+
+- Every reel (news, Cyber 101, Shorts) is made with the premium 3D engine `pipeline/premium/` (three.js in headless Chrome plus an HTML overlay). The PIL renderers (render4 and older) are retired for new reels.
+- **A new 3D scene for each story that shows how the attack or fix works** (server hall raided, envelopes with forged seals, money trail freezing, vault door with two locks, and so on). Never reuse the same set two reels in a row. Build new sets or remix ones in `pipeline/premium/sets/`.
+- **Same brand frame every time:** status pill (CONFIRMED / REPORTED / official source / CYBER 101 · #n), Anton kinetic headlines, karaoke captions with yellow keywords, glass panels, teal/red/yellow/green palette, film grain, impact FX and light-sweep cuts, burned-in source line, the same @AD.CYBERNEWS outro.
+- Covers come from clean 3D frames (pattern: `pipeline/covers_dec15b.py`), max 6 words.
+- Accuracy and legal rules are unchanged: no logos, no real people, no maps with borders, "REPORTED" or "?" when unconfirmed.
 
 ## Daily workflow
 
@@ -70,18 +73,12 @@ Locked as the channel style from the next batch, news reels and Cyber 101 alike.
    - 3 stories from the last 24 to 48 hours, verified across 2+ sources.
    - Mix them, e.g. one for businesses or admins, one consumer or privacy story, one crime or law-enforcement story.
    - Check LOG.md for repeats.
-2. **Script:**
-   - Copy `pipeline/render_dec8.py` to `pipeline/render_<mmmdd>.py`.
-   - Write the scenes (PIL primitives from render4, render_pqc and render_today) and segments `{scene, say, show, impact}`.
-   - Open with a "you" hook in the first 2 seconds and end with one clear action before the outro.
-   - Aim for about 40 seconds.
-3. **Contact sheet:** render every scene at a few times (lt = 0, 0.05, 0.2, mid, end) into one image and look at it. Fix overlaps and zero-size shapes, since a size of 0 crashes PIL fonts and rectangles.
-4. **Render both platforms:**
-   ```
-   PLATFORM=ig python3 render_<mmmdd>.py <key>
-   PLATFORM=yt python3 render_<mmmdd>.py <key>
-   ```
-   This takes about 3 to 4 minutes per video. Output goes to `pipeline/out4/<slug>.mp4` and `<slug>_yt.mp4`.
+2. **Script and scene** (premium 3D, see `pipeline/premium/STYLE.md`):
+   - Story module `pipeline/premium/stories_<date>.py` (copy `stories_dec15b.py`): slug, set, pill, source, keywords, segments with `say`, `show`, `beat`, overlays and `impact`.
+   - Open with a "you" hook in the first 2 seconds and end with one clear action before the outro. Aim for 30 to 40 seconds.
+   - Pick or build a set in `pipeline/premium/sets/` that fits THIS story. Not the same set as the previous reel.
+3. **Contact sheet:** `KOKORO_VOICE=am_liam python3 build.py <module> <key> stills` (in `pipeline/premium/`), tile the stills from /tmp/st_* into one image and look at it. Fix washed-out bloom, hidden objects, overflowing text.
+4. **Render both platforms:** `KOKORO_VOICE=am_liam python3 build.py <module> <key> render` writes `pipeline/out4/<slug>.mp4` and `<slug>_yt.mp4`. About 13 minutes per reel on 2 CPUs, so run batches in the background and post each reel as it finishes.
 5. **Verify:**
    - Transcribe with faster-whisper (base.en). Pass a numpy array from a 16 kHz wav, because a file path crashes the installed PyAV.
    - Compare against the script.
@@ -144,7 +141,7 @@ Use Mixkit (mixkit.co) stock video, music and sound effects **wherever they fit*
 Both surfaces need the Composio connector, with Instagram and YouTube connected.
 
 **Instagram:** IG user id `29662802483354635`, Composio account `instagram_belion-suist`, graph.instagram.com v21.0, via Composio proxy.
-1. POST `/{ig-user}/media` with `media_type=REELS`, `video_url`, `caption`, `share_to_feed=true` and `thumb_offset=2500`. This returns a container id.
+1. POST `/{ig-user}/media` with `media_type=REELS`, `video_url`, `cover_url`, `caption` and `share_to_feed=true`. This returns a container id. Use raw.githubusercontent.com URLs pinned to the commit SHA (`https://raw.githubusercontent.com/ad-cloud-sec/cybernewsreels/<sha>/reels/<date>/<slug>.mp4`), since Pages lags or is over its size limit.
 2. Poll GET `/{container}?fields=status_code` until it shows `FINISHED`. This takes under a minute.
 3. POST `/{ig-user}/media_publish` with `creation_id`.
 4. POST `/{media}/comments` with the pinned-comment question.
@@ -163,6 +160,7 @@ Both surfaces need the Composio connector, with Instagram and YouTube connected.
 
 ## Pipeline map (`pipeline/`)
 
+- `premium/`: CURRENT house engine (premium 3D). `engine.html`, `build.py`, `shoot.py`, `sets/*.js`, `stories_*.py`, style guide `STYLE.md`. Everything below is the older pipeline, kept for reference.
 - `setup.sh`: installs dependencies and downloads the Kokoro models into `tts/`. `setup.sh 3d` also sets up three.js and Chromium.
 - `platform_cfg.py`: `PLATFORM=ig|yt` sets the handle, CTA, outro voice/text and filename suffix.
 - `render.py`: TTS, music bed, whoosh and easing.
