@@ -33,6 +33,7 @@ Instagram POSTED (cover_url, question comments posted, AD to pin, AD to turn on 
 - 43 Akira takedown: https://www.instagram.com/reel/Dg-bpzkhQZj/ (Dec 15 16:15 UTC)
 - 44 SSA cuts state links: https://www.instagram.com/reel/Dg-bqsqPKih/ (Dec 15 16:15 UTC)
 - 45 Microsoft 365 SoftSeal: https://www.instagram.com/reel/Dg-b9dJARgX/ (Dec 15 16:17 UTC)
+- 46 CBI AI fintech attack: https://www.instagram.com/reel/Dg-cvjWtwKB/ (Dec 15 16:25 UTC)
 
 ## 2026-12-15 IST batch (chat, Dec 14 ~19:40 UTC) FIRST PREMIUM 3D BATCH (captions: captions/2026-12-15.md, code: pipeline/premium/stories_dec15.py, sets/, covers: pipeline/covers_dec15.py)
 
