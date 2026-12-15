@@ -35,6 +35,9 @@ Instagram POSTED (cover_url, question comments posted, AD to pin, AD to turn on 
 - 45 Microsoft 365 SoftSeal: https://www.instagram.com/reel/Dg-b9dJARgX/ (Dec 15 16:17 UTC)
 - 46 CBI AI fintech attack: https://www.instagram.com/reel/Dg-cvjWtwKB/ (Dec 15 16:25 UTC)
 - 47 Apple 347 fixes: https://www.instagram.com/reel/Dg-dhPRx87q/ (Dec 15 16:31 UTC)
+- 48 Zotero MCP hijack: https://www.instagram.com/reel/Dg-edKQvW-A/ (Dec 15 16:40 UTC)
+  [ ] YouTube: add 43 to 48 to the Shorts backlog (titles and comments in the captions file, thumbnails covers/<slug>_yt.jpg, _yt.mp4 in reels/2026-12-15/).
+  [ ] Engine to-dos: canvas screen text in patch_scan falls back to a serif font (load Inter before drawing canvas textures); render takes ~13 min per reel, consider lighter FX or fewer instances for speed.
 
 ## 2026-12-15 IST batch (chat, Dec 14 ~19:40 UTC) FIRST PREMIUM 3D BATCH (captions: captions/2026-12-15.md, code: pipeline/premium/stories_dec15.py, sets/, covers: pipeline/covers_dec15.py)
 
