@@ -23,6 +23,12 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-15, second batch, 6 reels, upgraded 3D engine (chat, Dec 15 UTC) IN PROGRESS (code: pipeline/premium/stories_dec15b.py, new sets in pipeline/premium/sets/)
+
+AD: "Upgrade the animation and graphics as if you are running your channel and post next 6 reels now" (go-ahead to post).
+Engine upgrade: impact FX pass (chromatic split, flash, lens warp), camera shake on impacts and cuts, light-sweep transitions, per-letter kinetic headlines, source line burned in by the engine, clean mode (?clean=1) for covers.
+Stories (6 new sets): 43 Akira takedown (server_raid), 44 SSA cuts state links (network_cut), 45 Microsoft 365 SoftSeal spoofing (mail_storm), 46 CBI AI-enabled fintech attack (money_trail), 47 Apple 347 fixes (patch_scan), 48 Zotero MCP server hijack (supply_chain).
+
 ## 2026-12-15 IST batch (chat, Dec 14 ~19:40 UTC) FIRST PREMIUM 3D BATCH (captions: captions/2026-12-15.md, code: pipeline/premium/stories_dec15.py, sets/, covers: pipeline/covers_dec15.py)
 
 AD: "Yeah You decide for now. Do what is best. Post next 3 reels right now" (go-ahead). Sweep picked/skipped at the end of the captions file.
