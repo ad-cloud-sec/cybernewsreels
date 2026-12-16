@@ -31,7 +31,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 ## 2026-12-16 (chat) BATCH 2, 3 news reels 51 to 53 (captions: captions/2026-12-16-batch2.md, code: pipeline/premium/stories_dec16c.py, new sets shield_gate, tower_blackout, coin_record, covers: pipeline/covers_dec16d.py)
 
 AD: "Let's post next 3 reels right now" (go-ahead). Numbers 51 to 53 RESERVED by this batch (50 is Fact Check #2). Sweep picked/skipped at the end of the captions file.
-- 53_trend_micro_partner_portal_breach (shield_gate): RENDERED 28.6 s, transcript checked. Posting now.
+- 53_trend_micro_partner_portal_breach (shield_gate): 28.6 s, transcript checked. Instagram POSTED https://www.instagram.com/reel/DhAv1c1B8CA/ . YouTube POSTED https://youtube.com/shorts/l-XnoKgzPWU (AI label, comment, thumbnail). AD to pin both comments and turn on the Instagram AI label.
 - 51_us_insurers_hit_one_after_another (tower_blackout): rendering.
 - 52_record_9_billion_crypto_stolen (coin_record): rendering.
 
