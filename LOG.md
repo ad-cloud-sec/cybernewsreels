@@ -32,7 +32,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 AD: "Let's post next 3 reels right now" (go-ahead). Numbers 51 to 53 RESERVED by this batch (50 is Fact Check #2). Sweep picked/skipped at the end of the captions file.
 - 53_trend_micro_partner_portal_breach (shield_gate): 28.6 s, transcript checked. Instagram POSTED https://www.instagram.com/reel/DhAv1c1B8CA/ . YouTube POSTED https://youtube.com/shorts/l-XnoKgzPWU (AI label, comment, thumbnail). AD to pin both comments and turn on the Instagram AI label.
-- 51_us_insurers_hit_one_after_another (tower_blackout): rendering.
+- 51_us_insurers_hit_one_after_another (tower_blackout): 34.2 s, transcript checked. Instagram POSTED https://www.instagram.com/reel/DhAww6QBCGS/ . YouTube POSTED https://youtube.com/shorts/g3-taL4qNFE (AI label, comment, thumbnail). AD to pin both and turn on the Instagram AI label.
 - 52_record_9_billion_crypto_stolen (coin_record): rendering.
 
 ## 2026-12-16 (chat) FACT CHECK #2 (captions: captions/2026-12-16.md second section, code: pipeline/premium/stories_dec16b.py, new set sets/sim_bind.js, cover: pipeline/covers_dec16c.py)
