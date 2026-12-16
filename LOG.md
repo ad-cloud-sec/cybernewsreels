@@ -4,6 +4,9 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
+- [x] Dec 16: AD said the Dec 15 3D reels look "a bit out of focus and unaligned" on the phone. Measured: premium reels have about half the edge sharpness of the older ones. Fixed in the engine (see STYLE.md 3b): no constant colour split or lens warp, no camera roll, capped bloom, grain 0.03, crf 17 + light unsharp, headlines clear of the pill, two cameras reframed. Applies to all new reels.
+- [ ] AD to decide: re-render and re-post the 7 Dec 15 reels (43 to 48, Cyber 101 #5) with the fix. He would delete the old ones in the app, since the API can't delete.
+
 - [x] Dec 15: AD approved the premium 3D sample ("This is great") and wants unique graphics for each reel from now on. Locked in CLAUDE.md (Visual style section).
 - [x] Premium reel pipeline built Dec 14 (UTC): pipeline/premium/build.py <stories module> <key> [plan|stills|render]. Renders body once (2 parallel Chrome processes), outro per platform, audio per platform. ~5 min per reel. Sets so far: phone_scam, cargo_halt, globe_travel (+ data city in index.html sample).
 - [ ] Premium engine to-dos: burn the source line in (engine overlay), make covers from a clean 3D frame (renderAt with captions hidden) instead of a blurred frame.
