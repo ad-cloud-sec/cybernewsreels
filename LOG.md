@@ -34,6 +34,7 @@ AD: "Go ahead post it. Make sure it is the most trending." (approval to post Fac
 Viral-claims pass: picked "WhatsApp SIM binding rule scrapped" (verdict MISLEADING, primary PIB release 2348812 of Dec 12). Skipped: AI fake new banknotes video (RBI/PIB Dec 10-11, candidate for Fact Check #3), Piyush Goyal F-35 deepfake (politics), Jammu helicopter crash claim (national security), iPhone WhatsApp hijacks in NL (real, news candidate).
 - 50_whatsapp_sim_rule_scrapped: 30.2 s IG / 30.7 s YT, verdict on screen at 1.9 s, transcript checked, "sim" spoken as a word (write "sim" lowercase in say, uppercase SIM is spelled out). Legal check PASS.
 RENDERED and pushed. Next fact check is #3.
+Instagram POSTED Dec 16 13:45 UTC (cover covers/50_whatsapp_sim_rule_scrapped.jpg): https://www.instagram.com/reel/DhAvSaihFTA/ . YouTube POSTED: https://youtube.com/shorts/q4pd6khP3sw (containsSyntheticMedia true, thumbnail set). Question comments posted on both, AD to pin and to switch on the Instagram AI label.
 
 ## 2026-12-16 (chat) FACT CHECK reel, on request (captions: captions/2026-12-16.md, code: pipeline/premium/stories_dec16.py, new set sets/kill_switch.js, cover: pipeline/covers_dec16.py)
 
