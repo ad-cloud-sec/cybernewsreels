@@ -35,7 +35,7 @@ AD may ask from Claude Code (laptop) or Claude chat (phone). Both work from THIS
 
 ## Legal check, every topic (AD, Dec 11, 2026: "Always make sure that we are legally safe for posting the topic for each reel or post or video")
 
-Before sending AD anything for approval (reels, Shorts, long videos, Cyber 101 posts), run this check per item and write the result as a **Legal check** line under that item's fact-check in the captions file. Tell AD in one line per item when sending for approval. If any point fails, fix it or drop the topic. Claude is not a lawyer: flag anything uncertain to AD instead of guessing.
+Before sending AD anything for approval (reels, Shorts, long videos, Cyber 101 posts, Fact Checks), run this check per item and write the result as a **Legal check** line under that item's fact-check in the captions file. Tell AD in one line per item when sending for approval. If any point fails, fix it or drop the topic. Claude is not a lawyer: flag anything uncertain to AD instead of guessing.
 
 1. **Defamation:** every claim about a named company or person is either confirmed by them, an official body, or court record, or is clearly labelled ("reportedly", "claims", "alleged"). No "X was hacked" unless X confirmed it. Headlines and covers count too: use "?" or "REPORTED" when unconfirmed.
 2. **Ongoing cases:** for lawsuits or arrests, say "alleged" and "allegations, not a court finding". Don't name private individuals who aren't public figures.
@@ -55,15 +55,42 @@ AD found a viral story we never covered (Eaton Zveare's immigration-system hacks
 3. **Write the result in LOG.md** under the batch: stories picked, and stories seen but skipped with a one-line reason. A big story that is neither posted nor listed as skipped means the sweep wasn't done.
 4. If a big story breaks after the day's batch, flag it to AD straight away with a one-line pitch instead of waiting for the next day.
 
+## Fact Check series (AD, Dec 16, 2026: "This subject picked up well. We need to involve such fact check stories as well, probably another series like Cyber 101")
+
+Reel 49 (the "internet shuts down in 42 hours" debunk) is **Fact Check #1**: about 10x the views of a typical reel in its first 2 hours (153 views vs ~15), with a low skip rate. Weak spots to fix in the next ones: average watch only ~10 s of 43 s, 0 shares, 0 follows.
+
+**What qualifies:** a viral claim about tech, cyber, AI, scams, phones, banking or the internet that people are actually sharing right now (trending on X, Instagram, WhatsApp forwards, YouTube). Fake outage or "shutdown" warnings, fake hacker or leak claims, scary forwards ("don't answer this number"), AI deepfake claims, fake government or bank notices. Not politics, elections, religion or health claims (out of scope, see Legal check 8).
+
+**Finding them:** add a "viral claims" pass to every catch-up sweep: what tech or cyber claim is trending, and has a fact-checker (BOOM, Alt News, PIB Fact Check, AFP, Reuters Fact Check, Snopes, Full Fact) or the named company already answered it? List picked and skipped claims in LOG.md like any other story.
+
+**Verdicts (pick exactly one, it goes on the stamp):** FALSE, MISLEADING, NO EVIDENCE, TRUE, PARTLY TRUE. FALSE only when primary sources contradict the claim (the company, a regulator, CERT, measurable fact such as a passed deadline). If it simply can't be shown either way, use NO EVIDENCE. TRUE debunks count too ("yes, this one is real, here's what to do").
+
+**Sourcing:** the claim itself (link the post, never screenshot it into the video), plus 2+ independent sources for the verdict, at least one primary. Describe the poster only with facts reported by outlets (e.g. "anonymous account", "promotes a token"). Never guess motives, never call a person a scammer unless an official body did, never name or hunt down a private individual behind an account.
+
+**Reel format (premium 3D, same brand frame):**
+- Pill: `FACT CHECK · #n` in yellow (counter in LOG.md, next is #2).
+- 0 to 1.5 s: the claim in quotes, then the verdict slams in. The verdict must be on screen before 2 s.
+- Then: who posted it and how far it spread, why people believed it, the real facts, one "how to check" action.
+- 25 to 35 s (shorter than news, to lift average watch time). One fact per segment, no lists longer than 3.
+- End with a share prompt in the action line, e.g. "Send this to the friend who forwarded it".
+- Pinned comment invites the next claim: "Seen a viral tech claim you want checked? Drop it below 👇"
+- A new 3D set per claim, as with news reels.
+
+**Cover (locked from reel 49, AD picked it Dec 16):** `pipeline/covers_dec16b.py` option A. A recreated post card (no platform logos, no real avatars, "?" avatar) carrying the exact claim, a big rotated verdict stamp in the verdict's colour (FALSE / NO EVIDENCE red, MISLEADING / PARTLY TRUE yellow, TRUE green) that does not cover the claim text, "THIS WENT VIRAL" above and "HERE'S THE TRUTH" below, AD | CYBER NEWS at the bottom. YouTube 16:9 version from the same script.
+
+**Caption:** starts with the claim in quotes and the verdict, then "What actually happened" bullets, a "Before you share" checklist, sources, AI line. Hashtags include #factcheck.
+
+**Cadence:** whenever a qualifying viral claim exists, up to one a day, in addition to the news batch. Never invent or stretch a claim to fill the slot.
+
 ## Visual style: premium 3D, LOCKED as the house style (AD, Dec 15, 2026)
 
 AD: "This is great. Let's try to use such unique graphics for each reel from now onwards" and later "This new 3d animations looks good. Improve it if needed and keep it different and relevant for each topic and video. Add it to our theme or style so that every new chat follows same style".
 
 **Read `pipeline/premium/STYLE.md` before making any reel.** It is the full style guide. Summary:
 
-- Every reel (news, Cyber 101, Shorts) is made with the premium 3D engine `pipeline/premium/` (three.js in headless Chrome plus an HTML overlay). The PIL renderers (render4 and older) are retired for new reels.
+- Every reel (news, Cyber 101, Fact Check, Shorts) is made with the premium 3D engine `pipeline/premium/` (three.js in headless Chrome plus an HTML overlay). The PIL renderers (render4 and older) are retired for new reels.
 - **A new 3D scene for each story that shows how the attack or fix works** (server hall raided, envelopes with forged seals, money trail freezing, vault door with two locks, and so on). Never reuse the same set two reels in a row. Build new sets or remix ones in `pipeline/premium/sets/`.
-- **Same brand frame every time:** status pill (CONFIRMED / REPORTED / official source / CYBER 101 · #n), Anton kinetic headlines, karaoke captions with yellow keywords, glass panels, teal/red/yellow/green palette, film grain, impact FX and light-sweep cuts, burned-in source line, the same @AD.CYBERNEWS outro.
+- **Same brand frame every time:** status pill (CONFIRMED / REPORTED / official source / CYBER 101 · #n / FACT CHECK · #n), Anton kinetic headlines, karaoke captions with yellow keywords, glass panels, teal/red/yellow/green palette, film grain, impact FX and light-sweep cuts, burned-in source line, the same @AD.CYBERNEWS outro.
 - Covers come from clean 3D frames (pattern: `pipeline/covers_dec15b.py`), max 6 words.
 - Accuracy and legal rules are unchanged: no logos, no real people, no maps with borders, "REPORTED" or "?" when unconfirmed.
 

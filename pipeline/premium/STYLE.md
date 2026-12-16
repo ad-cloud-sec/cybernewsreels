@@ -1,7 +1,7 @@
 # @ad.cybernews house style: premium 3D (LOCKED)
 
 AD approved this look on Dec 15, 2026 ("This is great", then "This new 3d animations looks good. Improve it if needed and keep it different and relevant for each topic and video. Add it to our theme or style so that every new chat follows same style").
-Every reel from now on (news, Cyber 101, Shorts versions) uses this. Claude Code and Claude chat both follow this file. Do not go back to the PIL renderer (render4) or the flat 2D look.
+Every reel from now on (news, Cyber 101, Fact Check, Shorts versions) uses this. Claude Code and Claude chat both follow this file. Do not go back to the PIL renderer (render4) or the flat 2D look.
 
 ## 1. The rule in one line
 
@@ -10,7 +10,7 @@ Every reel from now on (news, Cyber 101, Shorts versions) uses this. Claude Code
 ## 2. Brand frame (identical on every reel)
 
 - Header bar: "AD · CYBER NEWS" with segment progress ticks.
-- Status pill at the top: `CONFIRMED`, `REPORTED`, the official source (e.g. `EUROPOL · EUROJUST`, `AP REPORT · USA`), or `CYBER 101 · #n` in yellow for lessons. Unconfirmed stories must say REPORTED or use "?".
+- Status pill at the top: `CONFIRMED`, `REPORTED`, the official source (e.g. `EUROPOL · EUROJUST`, `AP REPORT · USA`), or `CYBER 101 · #n` in yellow for lessons, or `FACT CHECK · #n` in yellow for the Fact Check series (verdict slam FALSE / MISLEADING / NO EVIDENCE / TRUE before 2 s, see the repo CLAUDE.md). Unconfirmed stories must say REPORTED or use "?".
 - Headlines: Anton, uppercase, per-letter kinetic entry. Slams (`slam=True`) for the one shock word per reel (TAKEN DOWN, STILL FAKE, LEAKED).
 - Karaoke captions at y 1420: Inter 900, current word pops, keywords in yellow (set `keywords` regex per story).
 - Glass panels for cards, lists, counters, quotes, tags.
@@ -50,6 +50,7 @@ Build or remix a set in `sets/<name>.js` that **shows the story's mechanism** so
 - Supply chain: poisoned package on a conveyor into an AI core (`supply_chain`).
 - Consumer scam: giant phone with the scam message (`phone_scam`).
 - 2FA / logins: vault door with two locks, stolen key bounces off lock 2 (`double_lock`).
+- Viral claim / fake shutdown: giant OFF lever in front of a decentralized mesh that never goes dark (`kill_switch`, Fact Check #1).
 - Also: `globe_travel` (travel and passports), `cargo_halt` (logistics and ports).
 
 Set rules:

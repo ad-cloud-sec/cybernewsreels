@@ -4,6 +4,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
+- [x] Dec 16: AD started a **Fact Check** series (rules in CLAUDE.md). Reel 49 = Fact Check #1 (153 views / 136 viewers in ~2 h vs ~15 typical, skip 35.7% lower than usual; weak: ~10 s avg watch of 43 s, 0 shares, 0 follows). Next is **Fact Check #2**: add a viral-claims pass to every sweep.
+
 - [x] Dec 16: AD said the Dec 15 3D reels look "a bit out of focus and unaligned" on the phone. Measured: premium reels have about half the edge sharpness of the older ones. Fixed in the engine (see STYLE.md 3b): no constant colour split or lens warp, no camera roll, capped bloom, grain 0.03, crf 17 + light unsharp, headlines clear of the pill, two cameras reframed. Applies to all new reels.
 - [x] Dec 16: AD decided "Fix it from today for all reels": no re-posting of the Dec 15 reels. The sharpness and framing fix (STYLE.md 3b) applies to every reel from Dec 16 on.
 
