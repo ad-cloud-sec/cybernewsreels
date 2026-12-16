@@ -1,0 +1,35 @@
+# Dec 16 (IST): fact check of the viral "In 42 hours, the Internet will shut down" post by @Skynetonsol. New set: kill_switch.
+S = lambda say, show=None, beat="", ov=None, impact=None: dict(say=say, show=(show or say), beat=beat, ov=ov or [], impact=impact)
+
+STORIES = {
+ "skynet": dict(slug="49_internet_shutdown_hoax", set="kill_switch", pill=["FACT CHECK", "yel"],
+  source="SOURCES: SHIFTDELETE.NET · CNBC · ANI · ROOT-SERVERS.ORG · ICANN",
+  keywords=r"42|SHUT|FALSE|DIDN'T|SKYNET|CRYPTO|19|MILLION|AZURE|INDIGO|META|NOT|CYBERATTACK|SWITCH|2,000\+|12|STILL|SOURCE",
+  segments=[
+   S("You saw the post. The internet will shut down in forty two hours. It didn't.",
+     "You saw the post: the Internet will shut down in 42 hours. It didn't.", beat="post", impact=.8,
+     ov=[dict(t="head", lines=[["\"INTERNET SHUTS DOWN", "white", 104], ["IN 42 HOURS\"", "white", 104]], y=250, at=.02),
+         dict(t="head", lines=[["FALSE", "red", 230]], y=500, at=.76, slam=True)]),
+   S("It came from an anonymous X account called Skynet, a meme and crypto account whose profile promotes a token. It passed nineteen million views.",
+     "It came from an anonymous X account called Skynet, a meme and crypto account whose profile promotes a token. It passed 19 million views.", beat="viral",
+     ov=[dict(t="tag", text="ANONYMOUS MEME + CRYPTO ACCOUNT", bg="#1d2b38", fg="yel", y=300, at=.05),
+         dict(t="count", to=19, fmt="{}M+", label="VIEWS", y=820, at=.6, dur=1.2)]),
+   S("It spread because real outages hit that same Sunday and Monday. An Azure storage failure disrupted Indigo flights, and Meta's apps went down for hours.",
+     "It spread because real outages hit that same Sunday and Monday. An Azure storage failure disrupted IndiGo flights, and Meta's apps went down for hours.", beat="outages", impact=.35,
+     ov=[dict(t="head", lines=[["REAL OUTAGES", "red", 140]], y=250, at=.02),
+         dict(t="cards", items=[["server", "AZURE<br>STORAGE", "SUN DEC 13", "red"], ["otp", "META<br>APPS", "MON DEC 14", "red"]], y=640, at=.3, step=.9)]),
+   S("Both companies said these were internal technical failures, not cyberattacks. Nothing links either one to the post.",
+     "Both companies said these were internal technical failures, not cyberattacks. Nothing links either one to the post.", beat="notattack",
+     ov=[dict(t="tag", text="NOT A CYBERATTACK", bg="green", fg="#04070c", y=300, at=.05),
+         dict(t="tag", text="NO LINK TO THE POST", bg="#1d2b38", fg="yel", y=1200, at=.6)]),
+   S("And there's no off switch. Even the internet's address book, the root servers, runs on over two thousand copies, managed by twelve separate operators.",
+     "And there's no off switch. Even the Internet's address book, the root servers, runs on 2,000+ copies, managed by 12 separate operators.", beat="mesh", impact=.22,
+     ov=[dict(t="head", lines=[["NO OFF SWITCH", "white", 150]], y=250, at=.02),
+         dict(t="count", to=2000, fmt="{}+", label="ROOT SERVER COPIES", y=700, at=.5, dur=1.4, size=200),
+         dict(t="tag", text="12 OPERATORS · 13 ROOT NAMES", bg="teal", fg="#04070c", y=1200, at=.7)]),
+   S("The deadline passed on Tuesday, and the internet is still here. Before you share a countdown post, check who posted it, and look for a real source.",
+     "The deadline passed on Tuesday, and the Internet is still here. Before you share a countdown post, check who posted it, and look for a real source.", beat="safe",
+     ov=[dict(t="tag", text="STILL ONLINE", bg="green", fg="#04070c", y=300, at=.02),
+         dict(t="list", title="BEFORE YOU SHARE", rows=["Who posted it?", "Is there a real source?", "Search for a fact check"], color="teal", y=620, at=.35, step=.8)]),
+  ]),
+}

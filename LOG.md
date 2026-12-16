@@ -26,6 +26,13 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-16 (chat) FACT CHECK reel, on request (captions: captions/2026-12-16.md, code: pipeline/premium/stories_dec16.py, new set sets/kill_switch.js, cover: pipeline/covers_dec16.py)
+
+AD shared a screenshot of the viral @Skynetonsol post ("In 42 hours, the Internet will shut down") and asked for a debunk reel "with evidences and accuracies". NOT yet approved to post.
+- 49_internet_shutdown_hoax (set kill_switch, pill FACT CHECK): anonymous meme/crypto account, 19M+ views, real Azure (Dec 13) and Meta (Dec 14) outages made it look real, both said not cyberattacks, no off switch (13 root names, 12 operators, 2,000+ copies), deadline passed Tue Dec 15 14:25 UTC.
+Legal check PASS, transcript checked (42.7 s IG / 43.3 s YT). Single on-request reel, no full sweep.
+RENDERED and pushed: reels/2026-12-16/49_internet_shutdown_hoax.mp4 and _yt.mp4, covers in reels/2026-12-16/covers/. Waiting for AD's approval to post.
+
 ## 2026-12-15, second batch, 6 reels, upgraded 3D engine (chat, Dec 15 UTC) ALL 6 POSTED (code: pipeline/premium/stories_dec15b.py, new sets in pipeline/premium/sets/)
 
 AD: "Upgrade the animation and graphics as if you are running your channel and post next 6 reels now" (go-ahead to post).
