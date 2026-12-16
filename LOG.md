@@ -33,6 +33,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD asked for a reel on Gemini Titanium (announced today) and said "Post it now. Do your best yet" (go-ahead). Single on-request reel, no full sweep.
 - 54_google_gemini_titanium_locked_ai (code_hunter: titanium AI core scans a city of code, red zero-day markers, patched green, cage of bars = vetted access only): 42.3 s IG / 42.8 s YT, transcript checked. Head-to-head benchmark scores left out (outlets disagree on rival model versions). Legal check PASS.
 RENDERED and pushed.
+Instagram POSTED Dec 16 17:50 UTC (cover_url): https://www.instagram.com/reel/DhBLb2NH8A7/ . YouTube POSTED: https://youtube.com/shorts/WtBg6339bmA (containsSyntheticMedia true, thumbnail set). Question comments posted on both, AD to pin and to switch on the Instagram AI label.
 
 ## 2026-12-16 (chat) BATCH 2, 3 news reels 51 to 53 (captions: captions/2026-12-16-batch2.md, code: pipeline/premium/stories_dec16c.py, new sets shield_gate, tower_blackout, coin_record, covers: pipeline/covers_dec16d.py)
 
