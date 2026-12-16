@@ -4,7 +4,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
-- [x] Dec 16: AD started a **Fact Check** series (rules in CLAUDE.md). Reel 49 = Fact Check #1 (153 views / 136 viewers in ~2 h vs ~15 typical, skip 35.7% lower than usual; weak: ~10 s avg watch of 43 s, 0 shares, 0 follows). Next is **Fact Check #2**: add a viral-claims pass to every sweep.
+- [x] Dec 16: AD started a **Fact Check** series (rules in CLAUDE.md). Reel 49 = Fact Check #1 (153 views / 136 viewers in ~2 h vs ~15 typical, skip 35.7% lower than usual; weak: ~10 s avg watch of 43 s, 0 shares, 0 follows). Fact Check #2 done (reel 50). Next is **Fact Check #3**: add a viral-claims pass to every sweep.
 
 - [x] Dec 16: AD said the Dec 15 3D reels look "a bit out of focus and unaligned" on the phone. Measured: premium reels have about half the edge sharpness of the older ones. Fixed in the engine (see STYLE.md 3b): no constant colour split or lens warp, no camera roll, capped bloom, grain 0.03, crf 17 + light unsharp, headlines clear of the pill, two cameras reframed. Applies to all new reels.
 - [x] Dec 16: AD decided "Fix it from today for all reels": no re-posting of the Dec 15 reels. The sharpness and framing fix (STYLE.md 3b) applies to every reel from Dec 16 on.
@@ -27,6 +27,13 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After Dec 8 Patch Tuesday (about 11:30 PM IST): check for an Exchange patch. If one shipped, update both captions and comment on both posts
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
+
+## 2026-12-16 (chat) FACT CHECK #2 (captions: captions/2026-12-16.md second section, code: pipeline/premium/stories_dec16b.py, new set sets/sim_bind.js, cover: pipeline/covers_dec16c.py)
+
+AD: "Go ahead post it. Make sure it is the most trending." (approval to post Fact Check #2).
+Viral-claims pass: picked "WhatsApp SIM binding rule scrapped" (verdict MISLEADING, primary PIB release 2348812 of Dec 12). Skipped: AI fake new banknotes video (RBI/PIB Dec 10-11, candidate for Fact Check #3), Piyush Goyal F-35 deepfake (politics), Jammu helicopter crash claim (national security), iPhone WhatsApp hijacks in NL (real, news candidate).
+- 50_whatsapp_sim_rule_scrapped: 30.2 s IG / 30.7 s YT, verdict on screen at 1.9 s, transcript checked, "sim" spoken as a word (write "sim" lowercase in say, uppercase SIM is spelled out). Legal check PASS.
+RENDERED and pushed. Next fact check is #3.
 
 ## 2026-12-16 (chat) FACT CHECK reel, on request (captions: captions/2026-12-16.md, code: pipeline/premium/stories_dec16.py, new set sets/kill_switch.js, cover: pipeline/covers_dec16.py)
 
