@@ -9,7 +9,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#04070c
 #gl{position:absolute;inset:0}
 #ui{position:absolute;inset:0;perspective:1400px;font-family:Inter,sans-serif;color:#eef3f5}
 .vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 100%)}
-#grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay}
+#grain{position:absolute;inset:0;opacity:.03;mix-blend-mode:overlay}
 .abs{position:absolute}
 .brand{position:absolute;left:54px;top:70px;font:700 30px SG;letter-spacing:3px;color:#eef3f5;opacity:.9}
 .brand b{color:#38d6cc}
@@ -126,7 +126,7 @@ const EL=[];  // {id, seg, ov}
 segs.forEach((s,si)=>{(s.ov||[]).forEach((o,oi)=>{const id=`o${si}_${oi}`;EL.push({id,si,o});html+=build(id,o)})});
 function build(id,o){
  const y=o.y??400;
- if(o.t==='head') return `<div class="head" id="${id}" style="top:${y}px">${o.lines.map(l=>`<div style="font-size:${l[2]||140}px;color:${col(l[1]||'white')}">${l[0]}</div>`).join('')}</div>`;
+ if(o.t==='head') return `<div class="head" id="${id}" style="top:${Math.max(y,275)}px">${o.lines.map(l=>`<div style="font-size:${l[2]||140}px;color:${col(l[1]||'white')}">${l[0]}</div>`).join('')}</div>`;
  if(o.t==='count') return `<div class="head" id="${id}" style="top:${y}px"><div style="font-size:${o.size||230}px;color:${col(o.color||'yel')}"><span id="${id}n">0</span></div><div style="font-size:64px;margin-top:10px">${o.label}</div></div>`;
  if(o.t==='tag') return `<div class="tag" id="${id}" style="top:${y}px;background:${col(o.bg||'red')};color:${col(o.fg||'white')}">${o.text}</div>`;
  if(o.t==='cards'){const n=o.items.length, w=n===2?340:300, gap=30, x0=(W-(n*w+(n-1)*gap))/2;
@@ -171,7 +171,7 @@ function anim(t){
       const badge=e.querySelector('s'); if(badge){const on=t>at+.4;badge.style.opacity=on?1:0;e.style.borderColor=on?col(it[3]||'red'):'rgba(120,220,215,.35)';e.style.boxShadow=on?`0 0 60px ${col(it[3]||'red')}66,0 30px 90px rgba(0,0,0,.65)`:'0 30px 90px rgba(0,0,0,.65)'}});return}
    const e=$(id); if(!vis){e.style.opacity=0;return}
    const k=U.spring(U.seg(t,a,a+.5));
-   if(o.t==='head'){const slam=o.slam?U.lerp(1.5,1,U.spring(U.seg(t,a,a+.45))):1; setEl(e,U.clamp(U.seg(t,a,a+.08))*fo,`translateY(${o.slam?0:(1-k)*30}px) scale(${slam})`);
+   if(o.t==='head'){const slam=o.slam?U.lerp(1.22,1,U.spring(U.seg(t,a,a+.45))):1; setEl(e,U.clamp(U.seg(t,a,a+.08))*fo,`translateY(${o.slam?0:(1-k)*30}px) scale(${slam})`);
       if(!o.slam){e.querySelectorAll('.ch').forEach((c,j)=>{const q=U.spring(U.seg(t,a+j*.018,a+j*.018+.42));c.style.transform=`translateY(${(1-q)*70}px) rotateX(${(1-q)*-70}deg) skewX(${(1-q)*-12}deg)`;c.style.opacity=U.clamp(q*1.6)})}}
    else if(o.t==='count'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`translateY(${(1-k)*50}px)`);const v=Math.round(o.to*U.ease(U.seg(t,a,a+(o.dur||1.4))));$(id+'n').textContent=(o.fmt||'{}').replace('{}',v.toLocaleString('en-US'))}
    else if(o.t==='tag'){setEl(e,U.clamp(U.seg(t,a,a+.1))*fo,`translateX(-50%) scale(${U.lerp(1.4,1,U.spring(U.seg(t,a,a+.4)))}) rotate(${o.rot||0}deg)`)}
@@ -184,9 +184,10 @@ function anim(t){
 window.renderAt=function(t){
  const si=Math.max(0,segs.findIndex(s=>t<s.start+s.dur)); const s=segs[si>=0?si:segs.length-1]; const lt=t-s.start;
  SET.update(t,si,lt,s.dur,s.beat||'',s);
+ bloom.strength=Math.min(bloom.strength,.6); bloom.threshold=Math.max(bloom.threshold,.55); bloom.radius=.35;
  const imp=s.impact!=null?Math.exp(-Math.pow((lt-s.impact*s.dur)*5,2)):0, tr=si>0&&!s.outro?Math.exp(-Math.pow(lt*6,2)):0, kick=Math.max(imp,tr*.7);
- if(kick>.01){const n=(a,b)=>Math.sin(t*a+b)*Math.sin(t*a*.37+b*2.1);cam.position.x+=n(61,1)*.55*kick;cam.position.y+=n(53,4)*.45*kick;cam.rotation.z+=n(47,2)*.025*kick}
- FX.uniforms.amt.value=.004+.028*kick; FX.uniforms.flash.value=.07*imp*imp+.03*tr; FX.uniforms.warp.value=.06+.25*kick;
+ if(kick>.01){const n=(a,b)=>Math.sin(t*a+b)*Math.sin(t*a*.37+b*2.1);cam.position.x+=n(61,1)*.22*kick;cam.position.y+=n(53,4)*.18*kick}
+ FX.uniforms.amt.value=.010*imp*imp; FX.uniforms.flash.value=.06*imp*imp+.02*tr; FX.uniforms.warp.value=0.;
  comp.render();
  const sw=$('sweep'); if(sw){const x=U.seg(lt,0,.5); sw.style.opacity=si>0&&x<1?1:0; sw.style.transform=`rotate(18deg) translateX(${U.lerp(-1600,1800,U.easeIO(x))}px)`}
  const sr=$('src'); if(sr){const out=segs.find(x=>x.outro); sr.style.opacity=U.clamp(U.seg(t,1.2,1.6))*(out&&t>out.start?0:1)}

@@ -25,6 +25,20 @@ Every reel from now on (news, Cyber 101, Shorts versions) uses this. Claude Code
 - Springy entries for cards and tags, count-up numbers, staggered list rows.
 - Camera always moves (dolly, orbit or push). No static frames.
 
+## 3b. Sharpness and framing (AD, Dec 16, 2026: the Dec 15 reels felt "a bit out of focus and unaligned" on the phone)
+
+Root causes found and fixed in engine.html and shoot.py:
+- A constant colour-split and lens-warp pass blurred and bent every frame. Now colour split only on impact moments (max 0.010) and no lens warp at all.
+- Camera shake with a roll tilted the horizon. Now small position shake only, no roll.
+- Bloom haze washed bright scenes out. The engine now caps bloom (strength 0.6 max, threshold 0.55 min, radius 0.35), whatever a set asks for.
+- Grain at 0.07 turned to mush after Instagram's compression. Now 0.03.
+- Headlines could touch the status pill. Head overlays now start at y 275 or lower, slam scale starts at 1.22.
+- Encode: JPEG frames at quality 97, x264 crf 17, light unsharp (0.45) for phone screens.
+
+Framing rules for every set:
+- The main object of each beat sits fully inside the centre 900 px width. Nothing important cut by the frame edge.
+- Check the contact sheet at phone size (360 px wide) and at full size for one crop per reel: text edges and object outlines must be crisp, no colour fringes.
+
 ## 4. The 3D scene (unique per story)
 
 Build or remix a set in `sets/<name>.js` that **shows the story's mechanism** so a non-technical viewer gets it without reading:

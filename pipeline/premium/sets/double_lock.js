@@ -112,7 +112,7 @@ export default function (THREE, scene, cam, U, TL) {
       let p = new THREE.Vector3(Math.sin(t * .2) * 3, 1.5, 30), look = new THREE.Vector3(0, 0, 0);
       if (beat === 'leak') { p.set(-1 + Math.sin(t * .4) * 1.5, 4, 16); look.set(-2, 3.4, 4); }
       if (beat === 'two') { p.set(1.5, -1.5, 30); look.set(1.5, -1.5, 1); }
-      if (beat === 'blocked') { p.set(-2, 1, 20); look.set(-.5, -.5, 1); }
+      if (beat === 'blocked') { p.set(0, 1, 26); look.set(0, -.4, 1); }
       if (beat === 'stat') { p.set(Math.sin(t * .3) * 10, 8, 30); look.set(0, 0, 0); }
       if (beat === 'types') { p.set(9, -1, 20); look.set(10.5, 3.2, 1); }
       cam.position.copy(p); cam.lookAt(look);

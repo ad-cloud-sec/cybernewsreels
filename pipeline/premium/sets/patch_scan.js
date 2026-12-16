@@ -71,7 +71,7 @@ export default function (THREE, scene, cam, U, TL) {
       // camera
       const a = t * .1 - .2;
       let r = U.lerp(30, 22, U.easeIO(U.seg(t, 0, 4))), y = 9, tgt = new THREE.Vector3(0, 3, 0);
-      if (beat === 'macro') { r = 14; y = 6; tgt.set(-3, 3, -1); }
+      if (beat === 'macro') { r = 19; y = 6; tgt.set(-1, 3, 0); }
       if (beat === 'clean') { r = 19; }
       cam.position.set(Math.sin(a) * r, y + Math.sin(t * .4), Math.cos(a) * r); cam.lookAt(tgt);
       U.bloom.threshold = .45; U.bloom.strength = .85;

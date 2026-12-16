@@ -22,11 +22,11 @@ async def main(mode, tl, args):
         else:
             a, e, out = float(args[0]), float(args[1]), args[2]
             ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", "30", "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
-                                   "-crf", "19", "-pix_fmt", "yuv420p", "-r", "30", out + ".tmp.mp4"], stdin=subprocess.PIPE)
+                                   "-crf", "17", "-vf", "unsharp=5:5:0.45:5:5:0", "-pix_fmt", "yuv420p", "-r", "30", out + ".tmp.mp4"], stdin=subprocess.PIPE)
             n = int(round((e - a) * 30))
             for i in range(n):
                 await pg.evaluate(f"renderAt({a + i / 30})")
-                ff.stdin.write(await pg.screenshot(type="jpeg", quality=92))
+                ff.stdin.write(await pg.screenshot(type="jpeg", quality=97))
             ff.stdin.close(); ff.wait()
             if ff.returncode == 0: os.replace(out + ".tmp.mp4", out)
         await b.close()
