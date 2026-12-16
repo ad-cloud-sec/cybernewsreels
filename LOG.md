@@ -31,7 +31,10 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD shared a screenshot of the viral @Skynetonsol post ("In 42 hours, the Internet will shut down") and asked for a debunk reel "with evidences and accuracies". NOT yet approved to post.
 - 49_internet_shutdown_hoax (set kill_switch, pill FACT CHECK): anonymous meme/crypto account, 19M+ views, real Azure (Dec 13) and Meta (Dec 14) outages made it look real, both said not cyberattacks, no off switch (13 root names, 12 operators, 2,000+ copies), deadline passed Tue Dec 15 14:25 UTC.
 Legal check PASS, transcript checked (42.7 s IG / 43.3 s YT). Single on-request reel, no full sweep.
-RENDERED and pushed: reels/2026-12-16/49_internet_shutdown_hoax.mp4 and _yt.mp4, covers in reels/2026-12-16/covers/. Waiting for AD's approval to post.
+RENDERED and pushed: reels/2026-12-16/49_internet_shutdown_hoax.mp4 and _yt.mp4, covers in reels/2026-12-16/covers/. 
+AD: "Post it" plus "We need to fix our cover as well, I don't think people are attracted". New covers made (pipeline/covers_dec16b.py): A = recreated post card (no X branding) with a big red FALSE stamp, "THIS WENT VIRAL / HERE'S THE TRUTH"; B = red 00:00:00 countdown, "NOTHING HAPPENED". AD picked A. Use this post-card-plus-verdict-stamp pattern for future viral-claim fact checks.
+Instagram POSTED Dec 16 ~04:37 UTC with cover A: https://www.instagram.com/reel/Dg_wq6Fzxb6/ (question comment posted, AD to pin, AD to turn on the AI label).
+  [ ] YouTube upload FAILED: 429 'Video Uploads per day' quota exhausted (window from Dec 15 08:00 UTC). Retry after 08:00 UTC Dec 16 (1:30 PM IST): title '"Internet shuts down in 42 hours"? Fact check #Shorts', thumbnail covers/49_internet_shutdown_hoax_A_yt.jpg, containsSyntheticMedia true, comment from the captions file.
 
 ## 2026-12-15, second batch, 6 reels, upgraded 3D engine (chat, Dec 15 UTC) ALL 6 POSTED (code: pipeline/premium/stories_dec15b.py, new sets in pipeline/premium/sets/)
 
