@@ -36,7 +36,7 @@ Legal check PASS, transcript checked (42.7 s IG / 43.3 s YT). Single on-request 
 RENDERED and pushed: reels/2026-12-16/49_internet_shutdown_hoax.mp4 and _yt.mp4, covers in reels/2026-12-16/covers/. 
 AD: "Post it" plus "We need to fix our cover as well, I don't think people are attracted". New covers made (pipeline/covers_dec16b.py): A = recreated post card (no X branding) with a big red FALSE stamp, "THIS WENT VIRAL / HERE'S THE TRUTH"; B = red 00:00:00 countdown, "NOTHING HAPPENED". AD picked A. Use this post-card-plus-verdict-stamp pattern for future viral-claim fact checks.
 Instagram POSTED Dec 16 ~04:37 UTC with cover A: https://www.instagram.com/reel/Dg_wq6Fzxb6/ (question comment posted, AD to pin, AD to turn on the AI label).
-  [ ] YouTube upload FAILED: 429 'Video Uploads per day' quota exhausted (window from Dec 15 08:00 UTC). Retry after 08:00 UTC Dec 16 (1:30 PM IST): title '"Internet shuts down in 42 hours"? Fact check #Shorts', thumbnail covers/49_internet_shutdown_hoax_A_yt.jpg, containsSyntheticMedia true, comment from the captions file.
+  [x] YouTube POSTED Dec 16 08:11 UTC after quota reset: https://youtube.com/shorts/vfW6UcIzj3I (status PUT with containsSyntheticMedia true, thumbnail A_yt set, question comment posted, AD to pin).
 
 ## 2026-12-15, second batch, 6 reels, upgraded 3D engine (chat, Dec 15 UTC) ALL 6 POSTED (code: pipeline/premium/stories_dec15b.py, new sets in pipeline/premium/sets/)
 
