@@ -51,6 +51,9 @@ Build or remix a set in `sets/<name>.js` that **shows the story's mechanism** so
 - Consumer scam: giant phone with the scam message (`phone_scam`).
 - 2FA / logins: vault door with two locks, stolen key bounces off lock 2 (`double_lock`).
 - Viral claim / fake shutdown: giant OFF lever in front of a decentralized mesh that never goes dark (`kill_switch`, Fact Check #1).
+- Security company breached: hex-shield dome cracks red, login cards stream out, keys reset it green (`shield_gate`).
+- Several companies hit in a row: skyline of towers going dark one by one, "?" beacon for unconfirmed causes (`tower_blackout`).
+- Record money stolen: coin columns by year, one heist flushes red and spirals into a vortex, vault locks green (`coin_record`).
 - Also: `globe_travel` (travel and passports), `cargo_halt` (logistics and ports).
 
 Set rules:

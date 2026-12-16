@@ -33,7 +33,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD: "Let's post next 3 reels right now" (go-ahead). Numbers 51 to 53 RESERVED by this batch (50 is Fact Check #2). Sweep picked/skipped at the end of the captions file.
 - 53_trend_micro_partner_portal_breach (shield_gate): 28.6 s, transcript checked. Instagram POSTED https://www.instagram.com/reel/DhAv1c1B8CA/ . YouTube POSTED https://youtube.com/shorts/l-XnoKgzPWU (AI label, comment, thumbnail). AD to pin both comments and turn on the Instagram AI label.
 - 51_us_insurers_hit_one_after_another (tower_blackout): 34.2 s, transcript checked. Instagram POSTED https://www.instagram.com/reel/DhAww6QBCGS/ . YouTube POSTED https://youtube.com/shorts/g3-taL4qNFE (AI label, comment, thumbnail). AD to pin both and turn on the Instagram AI label.
-- 52_record_9_billion_crypto_stolen (coin_record): rendering.
+- 52_record_9_billion_crypto_stolen (coin_record): 32.9 s, transcript checked. Instagram POSTED https://www.instagram.com/reel/DhAxtEDB-g0/ . YouTube POSTED https://youtube.com/shorts/R0IgSDVSoKI (AI label, comment, thumbnail). AD to pin both and turn on the Instagram AI label.
+ALL 3 POSTED. New sets added to the catalogue: shield_gate (security firm breached), tower_blackout (companies going dark one by one), coin_record (record money stolen). Note: two chat sessions both used stories_dec16b.py and reel 50 today; this batch moved to stories_dec16c.py / covers_dec16d.py. Always check LOG.md and the latest reel number right before naming files.
 
 ## 2026-12-16 (chat) FACT CHECK #2 (captions: captions/2026-12-16.md second section, code: pipeline/premium/stories_dec16b.py, new set sets/sim_bind.js, cover: pipeline/covers_dec16c.py)
 
