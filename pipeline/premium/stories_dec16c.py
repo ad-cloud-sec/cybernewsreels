@@ -1,10 +1,10 @@
-# Dec 16 (IST) batch, three premium 3D reels: Trend Micro partner portal breach via NemesIIS,
+# Dec 16 (IST) batch 2 (reels 51 to 53; 50 is Fact Check #2 in stories_dec16b.py), three premium 3D reels: Trend Micro partner portal breach via NemesIIS,
 # US insurers hit one after another (Principal, Athene, Allstate), record year for crypto theft (TRM Labs).
 # Each story has its own new set: shield_gate, tower_blackout, coin_record.
 S = lambda say, show=None, beat="", ov=None, impact=None: dict(say=say, show=(show or say), beat=beat, ov=ov or [], impact=impact)
 
 STORIES = {
- "trend": dict(slug="50_trend_micro_partner_portal_breach", set="shield_gate", pill=["CONFIRMED · TREND MICRO", "teal"],
+ "trend": dict(slug="53_trend_micro_partner_portal_breach", set="shield_gate", pill=["CONFIRMED · TREND MICRO", "teal"],
   source="SOURCES: TREND MICRO STATEMENT (VIA SECURITYWEEK) · SECURITY AFFAIRS · HEALTH-ISAC",
   keywords=r"TREND|MICRO|NEMESIIS|PASSWORDS|USERNAMES|PARTNER|RESET|NOT|PATCH|IIS|SECURITY",
   segments=[

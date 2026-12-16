@@ -1,4 +1,4 @@
-# Covers for the Dec 16 batch (reels 50 to 52) (1080x1920 IG, 1280x720 YT) from clean 3D frames (engine ?clean=1, no captions or UI).
+# Covers for the Dec 16 batch (reels 51 to 53) (1080x1920 IG, 1280x720 YT) from clean 3D frames (engine ?clean=1, no captions or UI).
 import os, sys, subprocess, types, shutil
 os.environ.setdefault("PLATFORM", "ig")
 from PIL import Image, ImageDraw, ImageEnhance
@@ -40,7 +40,7 @@ def clean_frame(slug, t):
 
 W_, Y_, R_, T_ = C.WHITE, C.YEL, C.RED, C.TEAL
 JOBS = [
- ("50_trend_micro_partner_portal_breach", 7.0, [("SECURITY FIRM", W_, False), ("HACKED", R_, True), ("PASSWORDS TAKEN", Y_, False)], "TREND MICRO CONFIRMS"),
+ ("53_trend_micro_partner_portal_breach", 7.0, [("SECURITY FIRM", W_, False), ("HACKED", R_, True), ("PASSWORDS TAKEN", Y_, False)], "TREND MICRO CONFIRMS"),
  ("51_us_insurers_hit_one_after_another", 10.0, [("US INSURERS", W_, False), ("HIT ONE", R_, True), ("AFTER ANOTHER", R_, True)], "PRINCIPAL · ATHENE CONFIRM"),
  ("52_record_9_billion_crypto_stolen", 4.0, [("$9 BILLION", Y_, True), ("CRYPTO", W_, False), ("STOLEN", R_, True)], "RECORD YEAR · TRM LABS"),
 ]
