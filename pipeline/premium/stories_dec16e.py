@@ -1,0 +1,36 @@
+# Dec 16 (IST) reel 54: Google's Gemini Titanium cyber model (announced Dec 16, 2026). New set: code_hunter.
+S = lambda say, show=None, beat="", ov=None, impact=None: dict(say=say, show=(show or say), beat=beat, ov=ov or [], impact=impact)
+
+STORIES = {
+ "titanium": dict(slug="54_google_gemini_titanium_locked_ai", set="code_hunter", pill=["CONFIRMED · GOOGLE", "teal"],
+  source="SOURCES: GOOGLE ANNOUNCEMENT · CNBC · 9TO5GOOGLE · STREETINSIDER · AI WEEKLY",
+  keywords=r"TITANIUM|GEMINI|HACKING|ALLOWED|BUGS|FIX|100|ZERO-DAY|140|5X|VETTED|NOT|PUBLIC|ATTACKERS|AUTO-UPDATES|UPDATES",
+  segments=[
+   S("Google just built an A.I. so good at hacking, you're not allowed to use it.",
+     "Google just built an AI so good at hacking, you're not allowed to use it.", beat="hook", impact=.62,
+     ov=[dict(t="head", lines=[["GOOGLE'S HACKER AI", "white", 112]], y=280, at=.02),
+         dict(t="head", lines=[["LOCKED AWAY", "red", 190]], y=410, at=.58, slam=True)]),
+   S("It's called Gemini Titanium. It finds software bugs, tests if they can be exploited, then writes the fix.",
+     "It's called Gemini Titanium. It finds software bugs, tests if they can be exploited, then writes the fix.", beat="what",
+     ov=[dict(t="head", lines=[["GEMINI TITANIUM", "white", 130]], y=280, at=.02),
+         dict(t="cards", items=[["warn", "FINDS<br>BUGS", "STEP 1", "red"], ["bolt", "TESTS<br>EXPLOITS", "STEP 2", "yel"], ["shield", "WRITES<br>THE FIX", "STEP 3", "green"]], y=560, at=.3, step=.5)]),
+   S("In an early two day test, five research teams used it to report over one hundred zero day bugs in critical internet systems.",
+     "In an early 2-day test, 5 research teams used it to report 100+ zero-day bugs in critical internet systems.", beat="found", impact=.5,
+     ov=[dict(t="count", to=100, fmt="{}+", label="ZERO-DAYS IN 48 HOURS", y=260, at=.35, dur=1.4, color="red"),
+         dict(t="tag", text="PER GOOGLE", bg="#1d2b38", fg="teal", y=1210, at=.6)]),
+   S("Google says its Chrome team found one hundred forty bugs nobody knew about with it. Five times more than rival models.",
+     "Google says its Chrome team found 140 bugs nobody knew about with it. 5x more than rival models.", beat="chrome",
+     ov=[dict(t="head", lines=[["140 UNKNOWN BUGS", "yel", 120], ["FOUND IN CHROME", "white", 100]], y=280, at=.05),
+         dict(t="tag", text="5X RIVAL MODELS, GOOGLE SAYS", bg="#1d2b38", fg="yel", y=1210, at=.55, rot=-2)]),
+   S("The catch? Only vetted defenders get it, like critical infrastructure and allied governments. It's not in the public Gemini app.",
+     "The catch? Only vetted defenders get it, like critical infrastructure and allied governments. It's not in the public Gemini app.", beat="locked", impact=.12,
+     ov=[dict(t="head", lines=[["VETTED ACCESS ONLY", "yel", 118]], y=280, at=.02),
+         dict(t="list", title="WHO GETS IT", rows=["Critical infrastructure", "Allied governments", "Approved security firms"], color="yel", y=520, at=.3, step=.6)]),
+   S("Google says attackers already automate attacks with A.I. agents. In the wrong hands, a tool this strong could help them too.",
+     "Google says attackers already automate attacks with AI agents. In the wrong hands, a tool this strong could help them too.", beat="why", impact=.3,
+     ov=[dict(t="head", lines=[["AI VS AI", "red", 200]], y=280, at=.05, slam=True)]),
+   S("Bugs now get found faster than ever. Turn on auto updates for your browser, phone and apps.",
+     "Bugs now get found faster than ever. Turn on auto-updates for your browser, phone and apps.", beat="safe",
+     ov=[dict(t="list", title="DO THIS NOW", rows=["Turn on auto-updates", "Restart Chrome when asked", "Update your phone apps"], color="green", y=520, at=.05, step=.75)]),
+  ]),
+}
