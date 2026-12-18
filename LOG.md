@@ -4,7 +4,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
-- [x] Dec 16: AD started a **Fact Check** series (rules in CLAUDE.md). Reel 49 = Fact Check #1 (153 views / 136 viewers in ~2 h vs ~15 typical, skip 35.7% lower than usual; weak: ~10 s avg watch of 43 s, 0 shares, 0 follows). Fact Check #2 done (reel 50). Next is **Fact Check #3**: add a viral-claims pass to every sweep.
+- [x] Dec 16: AD started a **Fact Check** series (rules in CLAUDE.md). Reel 49 = Fact Check #1 (153 views / 136 viewers in ~2 h vs ~15 typical, skip 35.7% lower than usual; weak: ~10 s avg watch of 43 s, 0 shares, 0 follows). Fact Check #2 done (reel 50). Fact Check #3 done (reel 57). Next is **Fact Check #4**: add a viral-claims pass to every sweep.
 
 - [x] Dec 16: AD said the Dec 15 3D reels look "a bit out of focus and unaligned" on the phone. Measured: premium reels have about half the edge sharpness of the older ones. Fixed in the engine (see STYLE.md 3b): no constant colour split or lens warp, no camera roll, capped bloom, grain 0.03, crf 17 + light unsharp, headlines clear of the pill, two cameras reframed. Applies to all new reels.
 - [x] Dec 16: AD decided "Fix it from today for all reels": no re-posting of the Dec 15 reels. The sharpness and framing fix (STYLE.md 3b) applies to every reel from Dec 16 on.
@@ -27,6 +27,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After Dec 8 Patch Tuesday (about 11:30 PM IST): check for an Exchange patch. If one shipped, update both captions and comment on both posts
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
+
+## 2026-12-18 (chat) reels 55 to 57 + Cyber 101 #6 (captions: captions/2026-12-18.md, code: pipeline/premium/stories_dec18.py, new sets id_vault, kyc_mask, leak_board, ransom_grid, covers: pipeline/covers_dec18.py)
+
+AD: "Post 2 of the best reel for cyber news, 1 for fact check and reel for cyber 101" (go-ahead). Numbers 55 to 57 RESERVED by this batch. Sweep picked/skipped at the end of the captions file.
+- 55_booking_id_checker_breach (id_vault): Booking.com notice, outside ID verification provider breached (ID details, uploaded images, check results). Provider not named (unconfirmed).
+- 56_ai_selfie_loan_fraud_delhi (kyc_mask): Delhi Police via PTI/ANI, 3 arrested (alleged), forged Aadhaar + AI selfies beat KYC, 11 loans over Rs 22 lakh. Accused not named.
+- 57_amazon_102m_leak_claim (leak_board): FACT CHECK #3, verdict NO EVIDENCE. n0n claims 102M records, no sample, Amazon says no evidence of a security event. Next fact check is #4. Recheck after the claimed Dec 22 deadline and update the caption if anything changes.
+- c101_06_what_is_ransomware (ransom_grid): Cyber 101 #6.
+Legal check PASS on all 4. Status: RENDERING.
 
 ## 2026-12-16 (chat) reel 54, on request: Google Gemini Titanium (captions: captions/2026-12-16-titanium.md, code: pipeline/premium/stories_dec16e.py, new set sets/code_hunter.js, cover: pipeline/covers_dec16e.py)
 
