@@ -36,6 +36,7 @@ AD: "Post 2 of the best reel for cyber news, 1 for fact check and reel for cyber
 - 57_amazon_102m_leak_claim (leak_board): FACT CHECK #3, verdict NO EVIDENCE. n0n claims 102M records, no sample, Amazon says no evidence of a security event. Next fact check is #4. Recheck after the claimed Dec 22 deadline and update the caption if anything changes.
 - c101_06_what_is_ransomware (ransom_grid): Cyber 101 #6.
 Legal check PASS on all 4. Status: RENDERING.
+- 57 POSTED Dec 18 ~17:01 UTC. Instagram https://www.instagram.com/reel/DhGPWSizRvV/ . YouTube https://youtube.com/shorts/stPR7XsyoE8 (containsSyntheticMedia true, thumbnail, comment). AD to pin both and turn on the Instagram AI label.
 
 ## 2026-12-16 (chat) reel 54, on request: Google Gemini Titanium (captions: captions/2026-12-16-titanium.md, code: pipeline/premium/stories_dec16e.py, new set sets/code_hunter.js, cover: pipeline/covers_dec16e.py)
 
