@@ -35,10 +35,12 @@ AD: "Post 2 of the best reel for cyber news, 1 for fact check and reel for cyber
 - 56_ai_selfie_loan_fraud_delhi (kyc_mask): Delhi Police via PTI/ANI, 3 arrested (alleged), forged Aadhaar + AI selfies beat KYC, 11 loans over Rs 22 lakh. Accused not named.
 - 57_amazon_102m_leak_claim (leak_board): FACT CHECK #3, verdict NO EVIDENCE. n0n claims 102M records, no sample, Amazon says no evidence of a security event. Next fact check is #4. Recheck after the claimed Dec 22 deadline and update the caption if anything changes.
 - c101_06_what_is_ransomware (ransom_grid): Cyber 101 #6.
-Legal check PASS on all 4. Status: RENDERING.
+Legal check PASS on all 4. Status: ALL POSTED.
 - 57 POSTED Dec 18 ~17:01 UTC. Instagram https://www.instagram.com/reel/DhGPWSizRvV/ . YouTube https://youtube.com/shorts/stPR7XsyoE8 (containsSyntheticMedia true, thumbnail, comment). AD to pin both and turn on the Instagram AI label.
 - 55 POSTED Dec 18 ~17:10 UTC. Instagram https://www.instagram.com/reel/DhGP8OphN6v/ . YouTube https://youtube.com/shorts/hOHCOAtIo_k (AI label, thumbnail, comment). AD to pin both and turn on the Instagram AI label.
 - 56 POSTED Dec 18 ~17:12 UTC. Instagram https://www.instagram.com/reel/DhGQnncQTWR/ . YouTube https://youtube.com/shorts/PF3_v3lZjUE (AI label, thumbnail, comment). AD to pin both and turn on the Instagram AI label.
+- Cyber 101 #6 POSTED Dec 18 ~17:16 UTC. Instagram https://www.instagram.com/reel/DhGRL8oIHWl/ . YouTube https://youtube.com/shorts/f43yP08oZH4 (AI label, thumbnail, comment). AD to pin both and turn on the Instagram AI label.
+ALL 4 POSTED. Render time on this run was about 4 min per reel (both platforms). New sets added: id_vault (ID checker breached), kyc_mask (AI selfie beats KYC), leak_board (gang leak claim, no proof), ransom_grid (files locked then restored from backup).
 
 ## 2026-12-16 (chat) reel 54, on request: Google Gemini Titanium (captions: captions/2026-12-16-titanium.md, code: pipeline/premium/stories_dec16e.py, new set sets/code_hunter.js, cover: pipeline/covers_dec16e.py)
 
