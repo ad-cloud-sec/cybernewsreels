@@ -37,6 +37,7 @@ AD: "Post 2 of the best reel for cyber news, 1 for fact check and reel for cyber
 - c101_06_what_is_ransomware (ransom_grid): Cyber 101 #6.
 Legal check PASS on all 4. Status: RENDERING.
 - 57 POSTED Dec 18 ~17:01 UTC. Instagram https://www.instagram.com/reel/DhGPWSizRvV/ . YouTube https://youtube.com/shorts/stPR7XsyoE8 (containsSyntheticMedia true, thumbnail, comment). AD to pin both and turn on the Instagram AI label.
+- 55 POSTED Dec 18 ~17:10 UTC. Instagram https://www.instagram.com/reel/DhGP8OphN6v/ . YouTube https://youtube.com/shorts/hOHCOAtIo_k (AI label, thumbnail, comment). AD to pin both and turn on the Instagram AI label.
 
 ## 2026-12-16 (chat) reel 54, on request: Google Gemini Titanium (captions: captions/2026-12-16-titanium.md, code: pipeline/premium/stories_dec16e.py, new set sets/code_hunter.js, cover: pipeline/covers_dec16e.py)
 
