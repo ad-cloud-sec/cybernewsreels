@@ -28,6 +28,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-20 (chat) reels 58 to 60 + Cyber 101 #7 (captions: captions/2026-12-20.md, code: pipeline/premium/stories_dec20.py, new sets fuel_halt, review_leak, scroll_stack, key_domino, covers: pipeline/covers_dec20.py)
+
+AD: "Post today's reels" (go-ahead). Numbers 58 to 60 RESERVED by this batch. Sweep picked/skipped at the end of the captions file. No Fact Check today (no qualifying viral claim), next is still #4.
+- 58_orlen_cyberattack_fuel_cards (fuel_halt): Orlen confirmed cyberattack Dec 17, card payments failed at some stations, refinery cut off from IT, gas trading halted, 30 Lithuanian stations shut. Attacker not named. Hook reworded after whisper heard "card" as "car".
+- 59_yotpo_breach_real_order_scams (review_leak): Yotpo breach, names/emails/phones/order details, B&N and Liverpool FC store warned, IKEA investigating.
+- 60_eu_fines_tiktok_addictive_design (scroll_stack): EC record EUR 1.91B DSA fine Dec 17, TikTok will appeal.
+- c101_07_why_password_reuse_is_dangerous (key_domino): Cyber 101 #7.
+Legal check PASS on all 4. Engine: count overlay supports decimals (dec=). Status: RENDERING.
+
 ## 2026-12-18 (chat) reels 55 to 57 + Cyber 101 #6 (captions: captions/2026-12-18.md, code: pipeline/premium/stories_dec18.py, new sets id_vault, kyc_mask, leak_board, ransom_grid, covers: pipeline/covers_dec18.py)
 
 AD: "Post 2 of the best reel for cyber news, 1 for fact check and reel for cyber 101" (go-ahead). Numbers 55 to 57 RESERVED by this batch. Sweep picked/skipped at the end of the captions file.

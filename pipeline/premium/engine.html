@@ -173,7 +173,7 @@ function anim(t){
    const k=U.spring(U.seg(t,a,a+.5));
    if(o.t==='head'){const slam=o.slam?U.lerp(1.22,1,U.spring(U.seg(t,a,a+.45))):1; setEl(e,U.clamp(U.seg(t,a,a+.08))*fo,`translateY(${o.slam?0:(1-k)*30}px) scale(${slam})`);
       if(!o.slam){e.querySelectorAll('.ch').forEach((c,j)=>{const q=U.spring(U.seg(t,a+j*.018,a+j*.018+.42));c.style.transform=`translateY(${(1-q)*70}px) rotateX(${(1-q)*-70}deg) skewX(${(1-q)*-12}deg)`;c.style.opacity=U.clamp(q*1.6)})}}
-   else if(o.t==='count'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`translateY(${(1-k)*50}px)`);const v=Math.round(o.to*U.ease(U.seg(t,a,a+(o.dur||1.4))));$(id+'n').textContent=(o.fmt||'{}').replace('{}',v.toLocaleString('en-US'))}
+   else if(o.t==='count'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`translateY(${(1-k)*50}px)`);const raw=o.to*U.ease(U.seg(t,a,a+(o.dur||1.4))), v=o.dec?raw.toFixed(o.dec):Math.round(raw).toLocaleString('en-US');$(id+'n').textContent=(o.fmt||'{}').replace('{}',v)}
    else if(o.t==='tag'){setEl(e,U.clamp(U.seg(t,a,a+.1))*fo,`translateX(-50%) scale(${U.lerp(1.4,1,U.spring(U.seg(t,a,a+.4)))}) rotate(${o.rot||0}deg)`)}
    else if(o.t==='list'){setEl(e,U.clamp(U.seg(t,a,a+.15))*fo,`rotateX(${U.lerp(24,6,k)}deg) rotateY(${U.lerp(-14,-4,k)}deg) translateY(${(1-k)*110}px) scale(${U.lerp(.82,1,k)})`);
       o.rows.forEach((r,j)=>{const at=a+.35+j*(o.step??0.6), rk=U.spring(U.seg(t,at,at+.4)); setEl($(id+'r'+j),U.clamp(U.seg(t,at,at+.1)),`translateX(${(1-rk)*-80}px)`)})}
