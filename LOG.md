@@ -38,6 +38,8 @@ AD: "Post today's reels" (go-ahead). Numbers 58 to 60 RESERVED by this batch. Sw
 Legal check PASS on all 4. Engine: count overlay supports decimals (dec=). Status: RENDERING.
 - 59 Instagram POSTED Dec 19 ~20:44 UTC: https://www.instagram.com/reel/DhJNyPDhd5q/ (cover_url, question comment posted). AD to pin and turn on the Instagram AI label.
 - 59 YouTube UPLOADED public https://youtube.com/shorts/mISr2IUL260 , then the YouTube quota ran out (20:45 UTC). PENDING after reset 08:00 UTC Dec 20: status PUT with containsSyntheticMedia true (full body), thumbnail covers/59_..._yt.jpg, question comment. Then upload 58, 60, c101_07 Shorts.
+- 60 Instagram POSTED Dec 19 ~20:52 UTC: https://www.instagram.com/reel/DhJOksoh0Aj/ (comment posted). AD to pin, AI label.
+- Cyber 101 #7 Instagram POSTED Dec 19 ~20:53 UTC: https://www.instagram.com/reel/DhJOq0xiJIv/ (comment posted). AD to pin, AI label.
 
 ## 2026-12-18 (chat) reels 55 to 57 + Cyber 101 #6 (captions: captions/2026-12-18.md, code: pipeline/premium/stories_dec18.py, new sets id_vault, kyc_mask, leak_board, ransom_grid, covers: pipeline/covers_dec18.py)
 
