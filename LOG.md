@@ -41,7 +41,12 @@ Legal check PASS on all 4. Engine: count overlay supports decimals (dec=).
 - 60 Instagram POSTED Dec 19 ~20:52 UTC: https://www.instagram.com/reel/DhJOksoh0Aj/ (comment posted). AD to pin, AI label.
 - Cyber 101 #7 Instagram POSTED Dec 19 ~20:53 UTC: https://www.instagram.com/reel/DhJOq0xiJIv/ (comment posted). AD to pin, AI label.
 - 58 Instagram POSTED Dec 19 ~21:02 UTC: https://www.instagram.com/reel/DhJPM1Tw-W1/ (comment posted). AD to pin, AI label.
-Status: INSTAGRAM ALL 4 POSTED. YouTube: 59 uploaded (fixes pending), 58, 60, c101_07 to upload after the quota reset 08:00 UTC Dec 20 (chat has a follow-up scheduled). Thumbnails: reels/2026-12-20/covers/*_yt.jpg.
+Status: ALL 4 POSTED on Instagram and YouTube. YouTube done Dec 20 ~08:10 UTC, each with containsSyntheticMedia true, custom thumbnail and question comment:
+  - 58 https://youtube.com/shorts/Q9phVtNiebs
+  - 59 https://youtube.com/shorts/mISr2IUL260 (status, thumbnail, comment fixed after reset)
+  - 60 https://youtube.com/shorts/TGcNXrGPLwY
+  - Cyber 101 #7 https://youtube.com/shorts/3VfIdL-9atc
+- [ ] AD: pin the question comments on the Dec 20 posts (4 Instagram, 4 YouTube) and turn on the Instagram AI label on each.
 
 ## 2026-12-18 (chat) reels 55 to 57 + Cyber 101 #6 (captions: captions/2026-12-18.md, code: pipeline/premium/stories_dec18.py, new sets id_vault, kyc_mask, leak_board, ransom_grid, covers: pipeline/covers_dec18.py)
 
