@@ -57,6 +57,7 @@ Build or remix a set in `sets/<name>.js` that **shows the story's mechanism** so
 - ID verification provider breached: platform tower feeds ID cards through a pipe to a face-scan checker that flashes red and leaks them (`id_vault`).
 - AI deepfake / KYC fraud: giant phone selfie check, wireframe face glitches red, loan coins pour into mule boxes, cages drop (`kyc_mask`).
 - Unverified leak claim (Fact Check): red leak-site board over calm racks, spinning "?" beacon, empty crate under a spotlight (`leak_board`).
+- AI agents off task (OpenAI wedding story): robot agents around a chip, flower arch with rings, sandbox cage with a red pipe to an internet globe (`agent_wedding`).
 - Ransomware basics: wall of file tiles flips to red locks, padlock and crypto coins, copies fly out, green backup tower restores (`ransom_grid`).
 - Also: `globe_travel` (travel and passports), `cargo_halt` (logistics and ports).
 

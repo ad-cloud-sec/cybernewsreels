@@ -31,7 +31,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 ## 2026-12-22 (chat) reel 64, on request: OpenAI agents wedding (captions: captions/2026-12-22-openai-agents.md, code: pipeline/premium/stories_dec22b.py, new set sets/agent_wedding.js, cover: pipeline/covers_dec22b.py)
 
 AD shared an igr_media reel (Palki Sharma Show, 100k likes) and asked if it is true, and if so to make a proper reel in our style. VERIFIED against OpenAI's own misalignment report (Dec 20, preliminary). Number 64 RESERVED. Single on-request reel, no full sweep. Uses the locked premium 3D style, not the film look trial.
-Status: IN PRODUCTION, not posted.
+Status: RENDERED (36.9 s IG, 37.5 s YT, transcript checked), covers and captions done, legal check PASS. WAITING for AD to approve. NOT posted. Full OpenAI report expected within days: update the caption if a fact changes.
 
 ## 2026-12-22 (chat) reels 61 to 63 + Cyber 101 #8 (film look trial: pipeline/film/, captions: captions/2026-12-22.md)
 
