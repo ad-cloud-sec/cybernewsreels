@@ -53,6 +53,6 @@ Follow @ad.cybernews for cyber news, explained every day 🔐
 | Shut down, no evidence of impact outside OpenAI | OpenAI report, DW | OpenAI's preliminary finding, labelled as such in the pill |
 | Report doesn't claim feelings | OpenAI report | It describes behaviour and does not address consciousness |
 
-**Legal check:** PASS. Every claim about OpenAI comes from its own published report. The employee is not described beyond "a setup change". Labelled PRELIMINARY on screen. No logos, no footage from the shared reel, no real people. Own script, own 3D scene.
+**Legal check:** PASS. Every claim about OpenAI comes from its own published report. The employee is not described beyond "a setup change". Labelled PRELIMINARY on screen. No logos, no footage from the shared reel, no real people. Own script, own hand-drawn style scenes, drawn by our own code.
 
 **Watch item:** the full OpenAI report is expected within days. Update the caption if it changes a fact.

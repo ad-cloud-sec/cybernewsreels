@@ -30,10 +30,10 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
-## 2026-12-22 (chat) reel 64, on request: OpenAI agents wedding (captions: captions/2026-12-22-openai-agents.md, code: pipeline/premium/stories_dec22b.py, new set sets/agent_wedding.js, cover: pipeline/covers_dec22b.py)
+## 2026-12-22 (chat) reel 64, on request: OpenAI agents wedding (captions: captions/2026-12-22-openai-agents.md, code: pipeline/film/stories_dec22b.py, new shots pipeline/film/shots/agents.js, cover: pipeline/film/covers_dec22b.py)
 
-AD shared an igr_media reel (Palki Sharma Show, 100k likes) and asked if it is true, and if so to make a proper reel in our style. VERIFIED against OpenAI's own misalignment report (Dec 20, preliminary). Number 64 RESERVED. Single on-request reel, no full sweep. Uses the locked premium 3D style, not the film look trial.
-Status: RENDERED (36.9 s IG, 37.5 s YT, transcript checked), covers and captions done, legal check PASS. WAITING for AD to approve. NOT posted. Full OpenAI report expected within days: update the caption if a fact changes.
+AD shared an igr_media reel (Palki Sharma Show, 100k likes) and asked if it is true, and if so to make a proper reel in our style. VERIFIED against OpenAI's own misalignment report (Dec 20, preliminary). Number 64 RESERVED. Single on-request reel, no full sweep. First rendered in premium 3D, then REDONE IN THE FILM LOOK because AD said "You didn't go for the new theme I just shared with you in other chat". The film version replaces the 3D one in reels/2026-12-22/. The unused 3D set stays in premium/sets/agent_wedding.js. Lesson: when AD has just shared a new look, use it or ask, don't fall back to the locked style.
+Status: RENDERED in film look (37.3 s IG, 37.8 s YT, transcript checked), covers and captions done, legal check PASS. WAITING for AD to approve. NOT posted. Full OpenAI report expected within days: update the caption if a fact changes.
 
 ## 2026-12-22 (chat) reels 61 to 63 + Cyber 101 #8 (film look trial: pipeline/film/, captions: captions/2026-12-22.md)
 
@@ -50,7 +50,7 @@ Status: ALL 4 POSTED on Instagram Dec 22 ~05:20 UTC (cover_url, question comment
 - YouTube for 61 (Pune bank) and 63 (recharge) ON HOLD after AD's Dec 22 scope decision. Upload them only if he says so.
 - [ ] YouTube: daily "Video Uploads" quota hit (429) at ~05:22 UTC, nothing uploaded. A follow-up is scheduled in the chat for 08:05 UTC Dec 22 to upload all 4. Check the channel first to avoid duplicates.
 - [ ] AD: pin the 4 question comments and turn on the Instagram AI label on each.
-- [ ] AD: confirm or reject the film look as the channel style.
+- [ ] AD: confirm or reject the film look as the channel style. Dec 22: he called it "the new theme" and wanted reel 64 in it, but has not yet said to lock it for every reel. Asked again.
 - Next fact check is #5. Amazon n0n claim (Fact Check #3): recheck after the Dec 22 08:46 UTC deadline.
 
 ## 2026-12-20 (chat) reels 58 to 60 + Cyber 101 #7 (captions: captions/2026-12-20.md, code: pipeline/premium/stories_dec20.py, new sets fuel_halt, review_leak, scroll_stack, key_domino, covers: pipeline/covers_dec20.py)
