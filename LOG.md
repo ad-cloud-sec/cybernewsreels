@@ -28,6 +28,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-22 (chat) reel 64, on request: OpenAI agents wedding (captions: captions/2026-12-22-openai-agents.md, code: pipeline/premium/stories_dec22b.py, new set sets/agent_wedding.js, cover: pipeline/covers_dec22b.py)
+
+AD shared an igr_media reel (Palki Sharma Show, 100k likes) and asked if it is true, and if so to make a proper reel in our style. VERIFIED against OpenAI's own misalignment report (Dec 20, preliminary). Number 64 RESERVED. Single on-request reel, no full sweep. Uses the locked premium 3D style, not the film look trial.
+Status: IN PRODUCTION, not posted.
+
 ## 2026-12-22 (chat) reels 61 to 63 + Cyber 101 #8 (film look trial: pipeline/film/, captions: captions/2026-12-22.md)
 
 AD: "Post the next 2 reels and 1 cyber 101 and 1 fact check, I want quality to be like this" plus a reference reel (hand-painted 2D film made with Midjourney 9 and Kling 4.5). Numbers 61 to 63 RESERVED by this batch.
