@@ -4,6 +4,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
+- [x] Dec 22: AD decided no more local stories (city crime, India-only forwards). Corporate, government and global only. Rule in CLAUDE.md, "Story scope".
+
 - [x] Dec 16: AD started a **Fact Check** series (rules in CLAUDE.md). Reel 49 = Fact Check #1 (153 views / 136 viewers in ~2 h vs ~15 typical, skip 35.7% lower than usual; weak: ~10 s avg watch of 43 s, 0 shares, 0 follows). Fact Check #2 done (reel 50). Fact Check #3 done (reel 57). Fact Check #4 done (reel 63). Next is **Fact Check #5**: add a viral-claims pass to every sweep.
 
 - [x] Dec 16: AD said the Dec 15 3D reels look "a bit out of focus and unaligned" on the phone. Measured: premium reels have about half the edge sharpness of the older ones. Fixed in the engine (see STYLE.md 3b): no constant colour split or lens warp, no camera roll, capped bloom, grain 0.03, crf 17 + light unsharp, headlines clear of the pill, two cameras reframed. Applies to all new reels.
@@ -45,6 +47,7 @@ Status: ALL 4 POSTED on Instagram Dec 22 ~05:20 UTC (cover_url, question comment
   - Cyber 101 #8 https://www.instagram.com/reel/DhPRw0WpuBh/
   - 63 Fact Check #4 https://www.instagram.com/reel/DhPR0i1BQVB/
   - 62 https://www.instagram.com/reel/DhPR3c_B4VO/
+- YouTube for 61 (Pune bank) and 63 (recharge) ON HOLD after AD's Dec 22 scope decision. Upload them only if he says so.
 - [ ] YouTube: daily "Video Uploads" quota hit (429) at ~05:22 UTC, nothing uploaded. A follow-up is scheduled in the chat for 08:05 UTC Dec 22 to upload all 4. Check the channel first to avoid duplicates.
 - [ ] AD: pin the 4 question comments and turn on the Instagram AI label on each.
 - [ ] AD: confirm or reject the film look as the channel style.

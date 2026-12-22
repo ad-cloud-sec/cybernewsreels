@@ -46,6 +46,14 @@ Before sending AD anything for approval (reels, Shorts, long videos, Cyber 101 p
 7. **Platform rules:** AI disclosure line in the caption, Instagram AI label, YouTube `containsSyntheticMedia: true`. Not financial or legal advice (crypto/scam stories give safety steps, not investment calls).
 8. **Politics and national security:** neutral, facts and official statements only, no opinions on parties or officials, no speculation on attribution.
 
+## Story scope: corporate, government, global (AD, Dec 22, 2026)
+
+AD: "Going forward we will not cover any local issues like something from Pune crime. It should be corporate or government etc. The Pune news or that WhatsApp news make our channel local."
+
+- **Cover:** companies, governments, agencies, major platforms, and threats that matter to viewers in any country.
+- **Skip:** city or state police cases, local arrests, local fraud busts, and India-only WhatsApp forwards or scheme hoaxes. This applies to news, Fact Checks and the examples used in Cyber 101.
+- This overrides the India-specific items in the sweep below and the older "India focus" suggestion. Still scan them, but only pick one that passes the scope above.
+
 ## Don't miss big stories (AD, Dec 12, 2026)
 
 AD found a viral story we never covered (Eaton Zveare's immigration-system hacks, Black Hat Europe, Firstpost reel at 555k views). It broke after our last batch and nobody looked again. So, before every batch AND at the start of every session that touches the reels:
