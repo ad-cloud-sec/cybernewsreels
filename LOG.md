@@ -48,7 +48,7 @@ Status: ALL 4 POSTED on Instagram Dec 22 ~05:20 UTC (cover_url, question comment
   - 63 Fact Check #4 https://www.instagram.com/reel/DhPR0i1BQVB/
   - 62 https://www.instagram.com/reel/DhPR3c_B4VO/
 - YouTube for 61 (Pune bank) and 63 (recharge) ON HOLD after AD's Dec 22 scope decision. Upload them only if he says so.
-- [ ] YouTube: daily "Video Uploads" quota hit (429) at ~05:22 UTC, nothing uploaded. A follow-up is scheduled in the chat for 08:05 UTC Dec 22 to upload all 4. Check the channel first to avoid duplicates.
+- [x] YouTube, posted Dec 22 ~08:07 UTC (AI label, thumbnail, comment): 62 https://youtube.com/shorts/LLcUG0JxrYM and Cyber 101 #8 https://youtube.com/shorts/HZ5CaAwEaa8 . 61 and 63 not uploaded (on hold, see above).
 - [ ] AD: pin the 4 question comments and turn on the Instagram AI label on each.
 - [ ] AD: confirm or reject the film look as the channel style. Dec 22: he called it "the new theme" and wanted reel 64 in it, but has not yet said to lock it for every reel. Asked again.
 - Next fact check is #5. Amazon n0n claim (Fact Check #3): recheck after the Dec 22 08:46 UTC deadline.
