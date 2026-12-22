@@ -28,6 +28,12 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-22 (chat) reels 61 to 63 + Cyber 101 #8 (film look trial: pipeline/film/, captions: captions/2026-12-22.md)
+
+AD: "Post the next 2 reels and 1 cyber 101 and 1 fact check, I want quality to be like this" plus a reference reel (hand-painted 2D film made with Midjourney 9 and Kling 4.5). Numbers 61 to 63 RESERVED by this batch.
+- 61_bank_of_maharashtra_92_crore, 62_eurostar_trip_details, 63_free_recharge_fact_check (FACT CHECK #4, verdict FALSE), c101_08_what_is_a_trojan.
+Status: IN PRODUCTION, not posted.
+
 ## 2026-12-20 (chat) reels 58 to 60 + Cyber 101 #7 (captions: captions/2026-12-20.md, code: pipeline/premium/stories_dec20.py, new sets fuel_halt, review_leak, scroll_stack, key_domino, covers: pipeline/covers_dec20.py)
 
 AD: "Post today's reels" (go-ahead). Numbers 58 to 60 RESERVED by this batch. Sweep picked/skipped at the end of the captions file. No Fact Check today (no qualifying viral claim), next is still #4.
