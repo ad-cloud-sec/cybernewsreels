@@ -37,7 +37,10 @@ Status: IN PRODUCTION, not posted.
 
 AD: "Post the next 2 reels and 1 cyber 101 and 1 fact check, I want quality to be like this" plus a reference reel (hand-painted 2D film made with Midjourney 9 and Kling 4.5). Numbers 61 to 63 RESERVED by this batch.
 - 61_bank_of_maharashtra_92_crore, 62_eurostar_trip_details, 63_free_recharge_fact_check (FACT CHECK #4, verdict FALSE), c101_08_what_is_a_trojan.
-Status: IN PRODUCTION, not posted.
+New sets in pipeline/film/shots/: bank, eurostar, recharge, trojan. Legal check PASS on all 4 (captions file). Transcripts checked.
+FILM LOOK IS A TRIAL: AD asked for the reference's quality, he has NOT yet confirmed this as the channel style. Premium 3D stays the locked style until he does. Generators checked: Kling 0 credits, Gemini API free tier has 0 image quota, so everything is drawn by our own code.
+Render: about 5 min per reel for both platforms. Usage: KOKORO_VOICE=am_liam python3 build.py stories_dec22 <key> stills|render|mix, covers: covers_dec22.py.
+Status: RENDERED, posting.
 
 ## 2026-12-20 (chat) reels 58 to 60 + Cyber 101 #7 (captions: captions/2026-12-20.md, code: pipeline/premium/stories_dec20.py, new sets fuel_halt, review_leak, scroll_stack, key_domino, covers: pipeline/covers_dec20.py)
 
