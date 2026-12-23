@@ -99,7 +99,9 @@ AD, about reel 64: "I need such a nice for each and every reel it should come wi
 - **Quality bar: reel 64** (OpenAI agents wedding, reels/2026-12-22/). Story told in scenes with characters and a visual metaphor, a new shot every 2 to 4 seconds, very little text on screen. Never ship below it.
 - **Engine: `pipeline/film/`** for every reel (news, Cyber 101, Fact Check, Shorts). Premium 3D (`pipeline/premium/`) is kept as an occasional extra theme, not the default.
 - **A different theme every reel.** Set `theme="..."` in the story: film, comic, blueprint, noir, riso, neon, pixel, woodblock. Never the same theme as any of the last 4 reels (check the theme line in LOG.md). Pick the one that suits the story.
-- **New scenes every reel too.** A theme on recycled shots is not a new reel.
+- **NO robed or Egyptian-looking figures, in any reel (AD, Dec 23, 2026: "I don't want the pharaoh theme everywhere as I said I want different relevant theme for each type of video we create").** That means no cloaked hero, no robed crowds, no carved glyph walls, no stone guardians, no golden-field outro. They came from one reference reel and only suited that one.
+- **The theme must be relevant to the story, and so must the world:** characters, clothes, place and ending come from the story itself (a courier for a postal story, a teen with a phone for an iPhone story, office staff for a government story). Use `human`, `person`, `thief` and `outfit` from `kit2.js`.
+- **New scenes every reel too, including a new outro scene.** A theme on recycled shots is not a new reel.
 - **Constant on every reel, so people still recognise the channel:** "AD · CYBER NEWS" top left, status pill top right, captions in the same place, the source line, the am_liam voice, the spoken outro and the @ad.cybernews end card.
 - Fact Check verdict stamps and all accuracy and legal rules are unchanged: no logos, no real people, "REPORTED" or "?" when unconfirmed.
 - Keep adding themes. Show AD a sample of any new one before its first use. If he rejects a theme, delete it from the list.

@@ -17,6 +17,16 @@ Set `theme="<name>"` in the story. Scene code stays the same, the engine redraws
 | pixel | retro game, dithered pixels | gaming, passwords, Cyber 101 |
 | woodblock | flat inks, wood grain, indigo lines | government, nations, legends and history |
 
+## Characters and places
+
+**NO robed or Egyptian-looking figures, in any reel (AD, Dec 23, 2026: "I don't want the pharaoh theme everywhere as I said I want different relevant theme for each type of video we create").** That means no cloaked hero, no robed crowds, no carved glyph walls, no stone guardians, no golden-field outro. They came from one reference reel and only suited that one.
+
+- Import from `kit2.js`, not `kit.js`. In `kit.js`, `hero`, `mask`, `guardian` and `glyph` are the retired robed set, kept only so old reels still build. Do not import `dawnField` from bank.js.
+- Call `outfit({...})` once at the top of the shots file to dress the lead character for the story: `cloth`, `legs`, `style` (short, curly, long, bun, bald), `hat` (cap, beanie), `hood`, `pack`, `bag`, `scarf`, `badge`, `skirt`.
+- `person()` gives varied modern bystanders, `thief()` a striped-jumper burglar.
+- Write an `outro()` shot in the story's own world. Keep the space behind the end card text plain.
+- Worked examples: `shots/iphone.js`, `shots/postal.js`, `shots/kansas.js`.
+
 ## Rules
 
 1. Theme differs from the last 4 reels. Log it: `Theme: <name>` under the reel in LOG.md.
