@@ -52,7 +52,14 @@ AD: "On post next reels". Numbers 65 to 67 RESERVED. First batch with a differen
 - 67_us_postal_service_cyberattack. Theme: woodblock. Shots: postal.js
 Sweep picked/skipped at the end of the captions file. No Fact Check (nothing strong enough), next is still #5. New shared props in pipeline/film/kit2.js (person, thief, phone, letters, lock, check, cam helper).
 AD, mid-batch: no "pharaoh theme" (robed hero, robed crowds, golden-field outro). All three were rebuilt with modern, story-relevant characters and their own endings. Rule added to CLAUDE.md and STYLE.md.
-Status: RENDERED (65: 37 s, 66: 29 s, 67: 26 s), transcripts checked, themed covers done, legal check PASS on all 3. WAITING for AD's approval, not posted.
+Status: RENDERED (65: 37 s, 66: 29 s, 67: 26 s), transcripts checked, themed covers done, legal check PASS on all 3. AD approved Dec 23 ("Post them").
+- [x] POSTED Dec 23 ~08:38 UTC, Instagram and YouTube (covers, question comments, YouTube AI disclosure done):
+  - 65 https://www.instagram.com/reel/DhSNuiKnJ2Q/ and https://youtube.com/shorts/1mqTQK3xDww
+  - 66 https://www.instagram.com/reel/DhSNusOtWc5/ and https://youtube.com/shorts/UoBWktB1TsQ
+  - 67 https://www.instagram.com/reel/DhSNuvblUvA/ and https://youtube.com/shorts/v0qt-p83NhI
+- [ ] AD: pin the 6 question comments and turn on the Instagram AI label on all 3.
+- [ ] Compare views and watch time by theme (neon, comic, woodblock) after 24 h.
+- Kansas update after posting: benefit payments restarted Dec 21, new claims by phone planned for Dec 23 (KMBC, Fox4). Video wording is past tense, still correct.
 
 ## 2026-12-22 (chat) reel 64, on request: OpenAI agents wedding (captions: captions/2026-12-22-openai-agents.md, code: pipeline/film/stories_dec22b.py, new shots pipeline/film/shots/agents.js, cover: pipeline/film/covers_dec22b.py)
 
