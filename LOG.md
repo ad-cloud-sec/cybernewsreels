@@ -43,7 +43,7 @@ Status: RENDERED (36.6 s IG, 37.2 s YT), transcript checked, covers done. AD app
 - [ ] YouTube quota ran out right after the upload: containsSyntheticMedia, thumbnail and question comment still to do on K9Aqi9SH6wU. Chat has a follow-up scheduled for Dec 24 08:12 UTC. Do not re-upload.
 - [ ] AD: pin the question comment on Instagram (and on YouTube once it is posted).
 - The rival Short could not be watched (YouTube sign-in wall), only its title and like count were seen.
-- [ ] AD: say if the cinema look should stay in the theme list (he approved this reel in it).
+- [x] Cinema look kept in the theme list: AD said "perfect" about the final version (Dec 23).
 
 ## 2026-12-23 (chat) reel 68, on request: Claude drops DSA and Diffie-Hellman on Jan 4 (code: pipeline/film/stories_dec23b.py, new shots pipeline/film/shots/winter.js)
 
