@@ -33,6 +33,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-23 (chat) reels 65 to 67 (captions: captions/2026-12-23.md, code: pipeline/film/stories_dec23.py)
+
+AD: "On post next reels". Numbers 65 to 67 RESERVED. First batch with a different theme per reel. Picked: Kansas disaster emergency after AI-driven attack, iPhone zero-day fix (iOS 27.3.1), USPS confirms cyberattack.
+Status: IN PRODUCTION, not posted.
+
 ## 2026-12-22 (chat) reel 64, on request: OpenAI agents wedding (captions: captions/2026-12-22-openai-agents.md, code: pipeline/film/stories_dec22b.py, new shots pipeline/film/shots/agents.js, cover: pipeline/film/covers_dec22b.py)
 
 AD shared an igr_media reel (Palki Sharma Show, 100k likes) and asked if it is true, and if so to make a proper reel in our style. VERIFIED against OpenAI's own misalignment report (Dec 20, preliminary). Number 64 RESERVED. Single on-request reel, no full sweep. First rendered in premium 3D, then REDONE IN THE FILM LOOK because AD said "You didn't go for the new theme I just shared with you in other chat". The film version replaces the 3D one in reels/2026-12-22/. The unused 3D set stays in premium/sets/agent_wedding.js. Lesson: when AD has just shared a new look, use it or ask, don't fall back to the locked style.
