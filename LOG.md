@@ -33,6 +33,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-23 (chat) reel 69, on request: GPT-Ada, the AI you can't use (code: pipeline/film/stories_dec23c.py, new shots pipeline/film/shots/ada.js)
+
+AD: "Post gpt ada reel", then shared a rival Short on GPT-Ada (youtube.com/shorts/uMRolofMPEs, 13K likes) and said "We need better than this". Number 69 RESERVED. Theme: cinema (NEW: physically lit 3D, reflections, bloom, no ink lines).
+Status: BUILDING.
+
 ## 2026-12-23 (chat) reel 68, on request: Claude drops DSA and Diffie-Hellman on Jan 4 (code: pipeline/film/stories_dec23b.py, new shots pipeline/film/shots/winter.js)
 
 AD shared Anthropic's customer email and asked for a reel. Number 68 RESERVED (65 to 67 belong to the other chat). Theme: storybook
