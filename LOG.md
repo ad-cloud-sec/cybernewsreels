@@ -33,7 +33,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 ## 2026-12-22 (chat) reel 64, on request: OpenAI agents wedding (captions: captions/2026-12-22-openai-agents.md, code: pipeline/film/stories_dec22b.py, new shots pipeline/film/shots/agents.js, cover: pipeline/film/covers_dec22b.py)
 
 AD shared an igr_media reel (Palki Sharma Show, 100k likes) and asked if it is true, and if so to make a proper reel in our style. VERIFIED against OpenAI's own misalignment report (Dec 20, preliminary). Number 64 RESERVED. Single on-request reel, no full sweep. First rendered in premium 3D, then REDONE IN THE FILM LOOK because AD said "You didn't go for the new theme I just shared with you in other chat". The film version replaces the 3D one in reels/2026-12-22/. The unused 3D set stays in premium/sets/agent_wedding.js. Lesson: when AD has just shared a new look, use it or ask, don't fall back to the locked style.
-Status: RENDERED in film look (37.3 s IG, 37.8 s YT, transcript checked), covers and captions done, legal check PASS. WAITING for AD to approve. NOT posted. Full OpenAI report expected within days: update the caption if a fact changes.
+Status: RENDERED in film look (37.3 s IG, 37.8 s YT, transcript checked), covers and captions done, legal check PASS. AD approved Dec 23 ("Post it"). OpenAI page rechecked, still preliminary, facts unchanged.
+- Instagram POSTED Dec 23 01:18 UTC: https://www.instagram.com/reel/DhRbfqshR1c/ (cover_url, question comment posted)
+- [ ] YouTube PENDING: API quota exhausted. Follow-up scheduled in the chat for Dec 23 08:05 UTC. Check the channel first to avoid duplicates.
+- [ ] AD: pin the question comment and turn on the Instagram AI label.
+- [ ] When OpenAI's full report is out, recheck the claims and update the caption if a fact changes.
 
 ## 2026-12-22 (chat) reels 61 to 63 + Cyber 101 #8 (film look trial: pipeline/film/, captions: captions/2026-12-22.md)
 
