@@ -1,7 +1,7 @@
 # Reel 69 (Dec 23, 2026), cinema theme. GPT-Ada, invite-only. Facts: OpenAI Voyager post + GPT-Ada system card addendum, Dec 21, 2026.
 from stories_dec22 import S, H, Y, W, R_
 STORIES = {
- "ada": dict(slug="69_gpt_ada_ai_you_cant_use", set="ada", theme="cinema", pill=["CONFIRMED · OPENAI", Y],
+ "ada": dict(slug="69_gpt_ada_ai_you_cant_use", set="ada", theme="cinema", mood="serious", pill=["CONFIRMED · OPENAI", Y],
   source="SOURCES: OPENAI VOYAGER ANNOUNCEMENT · GPT-ADA SYSTEM CARD (DEC 21, 2026) · VENTUREBEAT",
   keywords=r"can't|Ada|invites|chips|five|Linux|simulation|Chrome|95|first|critical|misuse|public|Update|restart",
   segments=[

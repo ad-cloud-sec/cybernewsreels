@@ -23,8 +23,38 @@ async def shoot(tl, frames, out=None, clean=False):
         if ff: ff.stdin.close(); assert ff.wait() == 0
         await b.close()
 
+def serious(n, SR, cuts, hits):
+    """Documentary tension: low drone, cello pulse, clock tick, low brass swells and deep hits. No bells."""
+    t = np.arange(n) / SR; T = n / SR; rng = np.random.default_rng(8); lp = lambda x, f, o=2: sosfilt(butter(o, f, output="sos", fs=SR), x); out = np.zeros(n)
+    saw = lambda f, x, d=0: 2 * ((f * x + d) % 1) - 1
+    roots = [0, 0, -4, -2, 0, 0, -4, -5]; L = 60 / 84 * 8  # D minor, slow
+    pad = np.zeros(n); cel = np.zeros(n); beat = 60 / 84
+    for i in range(int(T / L) + 1):
+        a, b = int(i * L * SR), min(n, int((i * L + L + .8) * SR))
+        if a >= n: break
+        x = t[:b - a]; env = np.minimum(1, x / .8) * np.clip((L + .8 - x) / .8, 0, 1); r = 73.42 * 2 ** (roots[i % 8] / 12)
+        for m, g in ((.5, .8), (1, .6), (1.4983, .35), (2.3784 if roots[i % 8] in (0, -5) else 2.5198, .22)):
+            for d in (-.003, .004): pad[a:b] += env * g * saw(r * m * (1 + d), x, rng.random())
+        for k in range(16):
+            q = a + int(k * beat / 2 * SR); m = min(n - q, int(.34 * SR))
+            if m > 0: y = np.arange(m) / SR; cel[q:q + m] += (1 if k % 4 == 0 else .55) * np.minimum(1, y / .012) * np.exp(-y * 9) * (saw(r, y) + .6 * saw(r * 1.003, y, .3))
+    grow = .55 + .45 * np.clip(t / (T * .7), 0, 1); out += .10 * lp(pad, 420) * (.8 + .2 * np.sin(2 * np.pi * t / 7)) + .30 * lp(cel, 620) * grow
+    for k in range(int(T / beat) + 1):
+        q = int(k * beat * SR); m = min(n - q, int(.05 * SR))
+        if m > 0: y = np.arange(m) / SR; out[q:q + m] += .05 * np.sin(2 * np.pi * (1900 if k % 2 else 1500) * y) * np.exp(-y * 130)
+    def boom(at, g):
+        q = max(0, int(at * SR)); m = min(n - q, int(2.2 * SR))
+        if m > 0: y = np.arange(m) / SR; out[q:q + m] += g * (np.sin(2 * np.pi * (36.7 * y + 1.8 * (1 - np.exp(-y * 20)))) * np.exp(-y * 2.1) + .25 * lp(rng.standard_normal(m), 260) * np.exp(-y * 9))
+    def brass(at, g):
+        q = max(0, int((at - .12) * SR)); m = min(n - q, int(2 * SR))
+        if m > 0: y = np.arange(m) / SR; e = np.minimum(1, y / .12) * np.exp(-np.maximum(0, y - .25) * 2.2); out[q:q + m] += g * e * lp(sum(saw(f, y, d) for f, d in ((36.7, 0), (73.6, .2), (73.1, .6), (110.1, .4))), 520)
+    for c in cuts: boom(c, .26)
+    for h in hits: boom(h, .55); brass(h, .13)
+    return np.tanh(out * 1.5)
+
 def score(n, SR, cuts, hits, mood):
     """Own synth score: slow string pad, low drums on cuts, soft bell line. No beat bed."""
+    if mood == "serious": return serious(n, SR, cuts, hits)
     t = np.arange(n) / SR; out = np.zeros(n); rng = np.random.default_rng(4)
     prog = {"dark": [[0, 7, 12, 15], [-4, 3, 8, 12], [-7, 5, 8, 12], [-5, 2, 7, 11]], "sea": [[0, 7, 14, 15], [-2, 5, 10, 14], [-4, 3, 8, 15], [-5, 2, 7, 14]]}[mood]
     L = 4.0; i = 0

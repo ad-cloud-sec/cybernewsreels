@@ -37,7 +37,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 AD: "Post gpt ada reel", then shared a rival Short on GPT-Ada (youtube.com/shorts/uMRolofMPEs, 13K likes) and said "We need better than this". Number 69 RESERVED. Theme: cinema (NEW: physically lit 3D, reflections, bloom, no ink lines).
 Captions: captions/2026-12-23-gpt-ada.md. Verified against OpenAI's Voyager post and system card addendum. Legal check PASS.
-Status: RENDERED (36.6 s IG, 37.2 s YT), transcript checked, covers done. Sent to AD Dec 23, WAITING FOR HIS OK. NOT POSTED.
+Status: RENDERED (36.6 s IG, 37.2 s YT), transcript checked, covers done. AD approved Dec 23: "post it but with a more serious music". Remixed with the new "serious" score (mood="serious" in the story, build.py). POSTING NOW.
 - The rival Short could not be watched (YouTube sign-in wall), only its title and like count were seen.
 - [ ] AD: approve the reel, and say if the cinema look should stay in the theme list.
 
