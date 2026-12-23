@@ -1,5 +1,5 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
-<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
 <style>@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}@font-face{font-family:Inter;src:url(Inter.ttf)}@font-face{font-family:SG;src:url(SpaceGrotesk.ttf)}
 @font-face{font-family:Bangers;src:url(fonts/Bangers.ttf)}@font-face{font-family:ShareTechMono;src:url(fonts/ShareTechMono.ttf)}@font-face{font-family:BebasNeue;src:url(fonts/BebasNeue.ttf)}@font-face{font-family:ArchivoBlack;src:url(fonts/ArchivoBlack.ttf)}@font-face{font-family:Orbitron;src:url(fonts/Orbitron.ttf)}@font-face{font-family:PressStart2P;src:url(fonts/PressStart2P.ttf)}@font-face{font-family:DelaGothic;src:url(fonts/DelaGothic.ttf)}@font-face{font-family:CourierPrime;src:url(fonts/CourierPrime.ttf)}
 html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0b0813}#gl,#ui{position:absolute;inset:0}
@@ -14,7 +14,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0b0813
 <script type="module">
 import * as THREE from 'three';import {cl,lerp,sg,io,out} from './kit.js';import {THEMES} from './themes.js';
 const Q=new URLSearchParams(location.search),TL=await (await fetch(Q.get('tl'))).json(),CLEAN=Q.get('clean')==='1',W=1080,H=1920,TN=Q.get('theme')||TL.theme||'film',TH=THEMES[TN];if(!TH)throw new Error('unknown theme '+TN);
-const R=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),preserveDrawingBuffer:true});R.setSize(W,H,false);R.shadowMap.enabled=true;R.shadowMap.type=THREE.BasicShadowMap;R.toneMapping=THREE.NoToneMapping;
+const R=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),preserveDrawingBuffer:true});R.setSize(W,H,false);R.shadowMap.enabled=true;R.shadowMap.type=TH.m===9?THREE.PCFSoftShadowMap:THREE.BasicShadowMap;R.toneMapping=THREE.NoToneMapping;
 const rt=new THREE.WebGLRenderTarget(W,H,{samples:4,type:THREE.HalfFloatType});rt.depthTexture=new THREE.DepthTexture(W,H,THREE.FloatType);
 const post=new THREE.Scene(),oc=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
 const u={c:{value:rt.texture},d:{value:rt.depthTexture},ink:{value:new THREE.Color()},ia:{value:1},near:{value:.3},far:{value:400},sd:{value:0},fade:{value:0},ff:{value:60},m:{value:TH.m},ex:{value:1},kw:{value:null}};
@@ -42,7 +42,12 @@ vec3 theme(vec2 q){vec2 f=v*vec2(1080.,1920.);vec3 o;
  else if(m==8){vec3 k=texture2D(kw,q).rgb;o=mix(k,C(q),.22);vec3 g=vec3(0.);for(int i=0;i<12;i++){float t=float(i)*.5236;vec3 s=texture2D(c,q+vec2(cos(t)/1080.,sin(t)/1920.)*(i%2==0?18.:44.)).rgb;g+=max(s-.8,0.);}o+=pow(g/12.,vec3(.8))*.42;o=sat(o,1.22);float st=n(vec2(v.x*150.+v.y*60.,v.y*420.-v.x*90.))*.6+n(v*vec2(520.,900.))*.4;o*=.90+.2*st;o=mix(o,vec3(.10,.05,.16),ed(q,1.35)*.72);float r=length((v-.5)*vec2(.9,1.));o*=1.-smoothstep(.40,.80,r)*.5;}
  else{vec3 x=sat(C(q),1.2);x=mix(x,x*(.9+.2*n(v*vec2(12.,240.))),.8);vec3 P[8];P[0]=vec3(.09,.13,.29);P[1]=vec3(.20,.33,.52);P[2]=vec3(.48,.66,.70);P[3]=vec3(.96,.91,.79);P[4]=vec3(.94,.70,.30);P[5]=vec3(.88,.45,.28);P[6]=vec3(.75,.22,.18);P[7]=vec3(.42,.27,.36);float bd=9.;for(int i=0;i<8;i++){float e=length((x-P[i])*vec3(1.,1.1,.9));if(e<bd){bd=e;o=P[i];}}float gr=n(vec2(v.x*7.+2.*n(v*3.),v.y*190.));o*=.90+.16*gr;o=mix(o,vec3(.97,.92,.80),smoothstep(.80,.95,n(f*vec2(.02,.42)))*.22);o=mix(o,vec3(.07,.10,.24),ed(q,2.)*.95);}
  return o;}
-void main(){if(m>0){vec2 j=(vec2(n(v*vec2(38.,68.)+sd),n(v*vec2(38.,68.)+sd+40.))-.5)/vec2(1080.,1920.)*(m==1||m==7?4.:m==2||m==8?3.:0.);gl_FragColor=vec4(theme(v+j)*(m==4?1.:1.-.35*smoothstep(.32,.10,v.y))*(1.-fade),1.);return;}
+vec3 cine(vec2 q){vec2 px=vec2(1./1080.,1./1920.);vec3 x=texture2D(c,q).rgb;float a=iz(q),oc=0.;float R=clamp(520.*a,5.,70.);
+ for(int i=0;i<8;i++){float t=float(i)*.3927+.2;vec2 o=vec2(cos(t),sin(t))*px*R*(i%2==0?1.:.45);float p=iz(q+o),r=iz(q-o);float k=(p+r-2.*a)/a;oc+=clamp(k*9.,0.,1.)*(1.-smoothstep(.10,.32,max(p,r)/a-1.));}
+ float l=lu(x);x*=1.-min(oc/8.*1.5,.62)*(1.-smoothstep(.8,1.6,l));
+ x+=texture2D(kw,q).rgb*.62;x*=1.06;x=clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);x=pow(x,vec3(1./2.2));
+ x=mix(vec3(lu(x)),x,1.14);x=mix(x,x*x*(3.-2.*x),.22);float r=length((v-.5)*vec2(.9,1.));x*=1.-smoothstep(.42,.85,r)*.5;x+=(h(v*vec2(1080.,1920.)+sd)-.5)*.014;return x;}
+void main(){if(m==9){gl_FragColor=vec4(cine(v)*(1.-.35*smoothstep(.32,.10,v.y))*(1.-fade),1.);return;}if(m>0){vec2 j=(vec2(n(v*vec2(38.,68.)+sd),n(v*vec2(38.,68.)+sd+40.))-.5)/vec2(1080.,1920.)*(m==1||m==7?4.:m==2||m==8?3.:0.);gl_FragColor=vec4(theme(v+j)*(m==4?1.:1.-.35*smoothstep(.32,.10,v.y))*(1.-fade),1.);return;}
  vec2 px=vec2(1./1080.,1./1920.);vec2 q=v+(vec2(n(v*vec2(38.,68.)+sd),n(v*vec2(38.,68.)+sd+40.))-.5)*px*4.;
  float a=iz(q),w=1.15+.7*n(v*vec2(14.,25.)+7.),e=0.;vec2 X=vec2(px.x*w,0.),Y=vec2(0.,px.y*w);
  e+=abs(iz(q+X)+iz(q-X)-2.*a)+abs(iz(q+Y)+iz(q-Y)-2.*a);e/=a;
@@ -54,7 +59,10 @@ void main(){if(m>0){vec2 j=(vec2(n(v*vec2(38.,68.)+sd),n(v*vec2(38.,68.)+sd+40.)
  float br=n(v*vec2(9.,60.)+3.)*.5+n(v*vec2(120.,210.))*.3+n(v*vec2(540.,960.)+sd*3.)*.2;col*=.93+.14*br;
  float r=length((v-.5)*vec2(.9,1.));col*=1.-smoothstep(.36,.78,r)*.55;
  col*=1.-.55*smoothstep(.34,.12,v.y);col*=1.-fade;gl_FragColor=vec4(col,1.);}`})));
-await Promise.all(['800 40px Inter','600 40px Inter','700 40px SG','40px Anton'].map(f=>document.fonts.load(f)));if(TH.head)await Promise.all([TH.head,TH.cap,TH.ui].map(f=>document.fonts.load(`40px ${f}`)));
+const b1=new THREE.WebGLRenderTarget(270,480,{type:THREE.HalfFloatType}),b2=b1.clone(),bs=new THREE.Scene(),bu={c:{value:null},dir:{value:new THREE.Vector2()},th:{value:0}};
+bs.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMaterial({uniforms:bu,vertexShader:`varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}`,fragmentShader:`uniform sampler2D c;uniform vec2 dir;uniform float th;varying vec2 v;void main(){vec3 o=vec3(0.);float W=0.;for(int i=-30;i<=30;i++){float x=float(i),w=exp(-x*x/18.)*.55+exp(-x*x/320.)*.16;vec3 s=min(texture2D(c,v+dir*x).rgb,vec3(9.));if(th>0.){float l=max(s.r,max(s.g,s.b));s*=max(l-th,0.)/max(l,.001);}o+=s*w;W+=w;}gl_FragColor=vec4(o/W,1.);}`})));
+function bloom(){bu.c.value=rt.texture;bu.th.value=1.;bu.dir.value.set(1/270,0);R.setRenderTarget(b1);R.render(bs,oc);bu.c.value=b1.texture;bu.th.value=0;bu.dir.value.set(0,1/480);R.setRenderTarget(b2);R.render(bs,oc)}if(TH.m===9)u.kw.value=b2.texture;
+await Promise.all(['800 40px Inter','600 40px Inter','700 40px SG','40px Anton','40px ShareTechMono','40px ArchivoBlack'].map(f=>document.fonts.load(f)));if(TH.head)await Promise.all([TH.head,TH.cap,TH.ui].map(f=>document.fonts.load(`40px ${f}`)));
 const mod=await import('./shots/'+TL.set+'.js'),segs=TL.segments;
 const cuts=[];segs.forEach((s,i)=>{const ks=s.outro?['outro']:s.beat.split('+');ks.forEach((k,j)=>{const at=s.start+s.dur*j/ks.length;cuts.push({k,a:i==0&&j==0?0:at,d:s.dur/ks.length+(i==0&&j==0?s.start:0)})})});
 const made={};const get=k=>made[k]??=mod.default[k]();
@@ -79,7 +87,7 @@ const LIFT={1:.8,3:1,4:1,5:.6,6:.5,7:1}[TH.m]||0,sm=new THREE.WebGLRenderTarget(
 function lift(i,c,S){if(!LIFT)return 1;if(EXC[i]===undefined){S.tick(c.d*.6,c.d,c.a+c.d*.6);R.setRenderTarget(rt);R.render(S.s,S.cam);R.setRenderTarget(sm);R.render(ms,oc);const b=new Uint8Array(24*42*4);R.readRenderTargetPixels(sm,0,0,24,42,b);let a=0;for(let k=0;k<b.length;k+=4)a+=Math.pow((b[k]*.3+b[k+1]*.59+b[k+2]*.11)/255,1/2.2);a=Math.max(.03,a/(24*42));EXC[i]=lerp(1,cl(Math.log(TH.m===4?.66:.46)/Math.log(a),TH.m===4?.26:.42,1),LIFT)}return EXC[i]}
 window.renderAt=t=>{let i=0;cuts.forEach((c,j)=>{if(t>=c.a)i=j});const c=cuts[i],S=get(c.k),lt=t-c.a;u.ex.value=lift(i,c,S);S.tick(lt,c.d,t);
  u.ink.value.set(S.ink);u.ia.value=S.inkA;u.sd.value=Math.floor(t*8)%7*3.1;u.ff.value=S.inkFar||70;u.fade.value=Math.max(i==0?0:(1-sg(lt,0,.14))*(c.k==='outro'?1:.55),0);
- R.setRenderTarget(rt);R.render(S.s,S.cam);if(TH.m===8){R.setRenderTarget(krt);R.render(ks,oc)}R.setRenderTarget(null);R.render(post,oc);
+ R.setRenderTarget(rt);R.render(S.s,S.cam);if(TH.m===8){R.setRenderTarget(krt);R.render(ks,oc)}if(TH.m===9)bloom();R.setRenderTarget(null);R.render(post,oc);
  if(CLEAN){ui.style.display='none';return true}
  const o=segs.find(x=>x.outro),of=o?1-sg(t,o.start,o.start+.2):1;$('pill').style.opacity=of;$('br').style.opacity=of*.9;$('src').style.opacity=.8*of*sg(t,2.2,2.6);
  EL.forEach(({id,s,o})=>{const e=$(id),a=s.start+(o.at??.05)*s.dur,b=s.start+s.dur*(o.to??1);const v=t>=a&&t<b;if(!v){e.style.opacity=0;return}const k=out(sg(t,a,a+.35));e.style.opacity=cl((t-a)/.15)*(1-sg(t,b-.15,b));

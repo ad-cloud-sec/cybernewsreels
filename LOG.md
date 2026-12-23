@@ -36,7 +36,10 @@ Newest first. Update after every render, approval and post, and push straight aw
 ## 2026-12-23 (chat) reel 69, on request: GPT-Ada, the AI you can't use (code: pipeline/film/stories_dec23c.py, new shots pipeline/film/shots/ada.js)
 
 AD: "Post gpt ada reel", then shared a rival Short on GPT-Ada (youtube.com/shorts/uMRolofMPEs, 13K likes) and said "We need better than this". Number 69 RESERVED. Theme: cinema (NEW: physically lit 3D, reflections, bloom, no ink lines).
-Status: BUILDING.
+Captions: captions/2026-12-23-gpt-ada.md. Verified against OpenAI's Voyager post and system card addendum. Legal check PASS.
+Status: RENDERED (36.6 s IG, 37.2 s YT), transcript checked, covers done. Sent to AD Dec 23, WAITING FOR HIS OK. NOT POSTED.
+- The rival Short could not be watched (YouTube sign-in wall), only its title and like count were seen.
+- [ ] AD: approve the reel, and say if the cinema look should stay in the theme list.
 
 ## 2026-12-23 (chat) reel 68, on request: Claude drops DSA and Diffie-Hellman on Jan 4 (code: pipeline/film/stories_dec23b.py, new shots pipeline/film/shots/winter.js)
 

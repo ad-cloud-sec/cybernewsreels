@@ -17,5 +17,6 @@ if th == "riso": g["INK"] = (255, 246, 228)
 if th == "storybook": g["INK"] = (42, 20, 64)
 g["JOBS"] = [(slug, t, kick, [(l.rsplit(":", 1)[0], g[l.rsplit(":", 1)[1].upper()]) for l in lines], stp)]; g["sys"].argv = ["covers.py"]
 tail = tail.replace("}.get(slug[:2], 0)", "}.get(slug[:2], 330)").replace("base.crop((0, 0, 1080, 6)).resize(", "base.crop((0, 0, 1080, 6)).resize((1, 1)).resize(").replace("(d, 540, 1555,", "(d, 540, 1770,")
-if th == "storybook": tail = tail.replace("base.crop((0, 0, 1080, 6)).resize((1, 1)).resize((1080, off + 2))", "base.crop((0, 0, 1080, off or 6)).transpose(1)")  # mirror the top, a flat band shows a seam
+if th in ("storybook", "cinema"): tail = tail.replace("base.crop((0, 0, 1080, 6)).resize((1, 1)).resize((1080, off + 2))", "base.crop((0, 0, 1080, off or 6)).transpose(1)")  # mirror the top, a flat band shows a seam
+if th == "cinema": tail = tail.replace("(d, 540, 1770,", "(d, 540, 1838,")
 exec(compile(tail, __file__, "exec"), g)

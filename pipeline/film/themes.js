@@ -2,6 +2,7 @@
 // m = shader mode in film.html. head/cap/ui = fonts. c = colour map for white, yellow and red text. end = end card [text, button bg, button text].
 export const THEMES={
  film:{m:0},
+ cinema:{m:9,head:'ArchivoBlack',cap:'Inter',ui:'SG',capPx:60,c:['#ffffff','#ffc94a','#ff5a44'],end:['#ffffff','#ffc94a','#1a1208'],css:`.head{letter-spacing:-3px;line-height:1.0}.head,.lab{text-shadow:0 4px 30px #000c,0 2px 6px #000a!important}.end{text-shadow:0 3px 24px #000a}`},
  comic:{m:1,head:'Bangers',cap:'Bangers',ui:'Bangers',capPx:70,c:['#ffffff','#ffe62e','#ff3b30'],end:['#141018','#ff3b30','#ffffff'],css:`.head,.cap,.lab{-webkit-text-stroke:14px #141018;paint-order:stroke fill;text-shadow:7px 8px 0 #141018!important}.brand,.pill,.src{-webkit-text-stroke:5px #141018;paint-order:stroke fill;letter-spacing:2px}`},
  noir:{m:3,head:'BebasNeue',cap:'CourierPrime',ui:'CourierPrime',capPx:58,c:['#ffffff','#ff2a2a','#ff2a2a'],end:['#ffffff','#e01818','#ffffff'],css:`.end,.head,.cap,.lab{text-shadow:0 0 12px #000,0 0 26px #000,0 5px 0 #000!important}`},
  riso:{m:4,head:'ArchivoBlack',cap:'ArchivoBlack',ui:'SG',capPx:52,c:['#2438b8','#ff4b5c','#ff4b5c'],end:['#2438b8','#ff4b5c','#fff6e4'],css:`.head,.cap,.lab{-webkit-text-stroke:16px #fff6e4;paint-order:stroke fill;text-shadow:none!important}.brand,.pill,.src{-webkit-text-stroke:9px #fff6e4;paint-order:stroke fill;text-shadow:none!important;color:#2438b8!important;opacity:1}`},

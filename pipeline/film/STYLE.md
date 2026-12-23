@@ -8,6 +8,7 @@ Set `theme="<name>"` in the story. Scene code stays the same, the engine redraws
 
 | Theme | Look | Suits |
 |---|---|---|
+| cinema (NEW, waiting for AD's OK) | realistic 3D toys: brass, glass, porcelain, soft shadows, bloom, no ink lines. Use fin(), mk(), M() from shots/ada.js | AI, big tech, flagship stories |
 | film | hand-painted, ink outlines, sunset light | human stories, big hooks |
 | comic | pop comic, halftone dots, thick ink | scams, funny or absurd stories, Fact Check |
 | noir | black and white with one red accent, rain | breaches, spies, crime |
