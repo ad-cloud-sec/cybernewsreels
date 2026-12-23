@@ -1,0 +1,12 @@
+// Reel themes. One engine, one set of shots, a different art style per reel. Pick with "theme" in the story.
+// m = shader mode in film.html. head/cap/ui = fonts. c = colour map for white, yellow and red text. end = end card [text, button bg, button text].
+export const THEMES={
+ film:{m:0},
+ comic:{m:1,head:'Bangers',cap:'Bangers',ui:'Bangers',capPx:70,c:['#ffffff','#ffe62e','#ff3b30'],end:['#141018','#ff3b30','#ffffff'],css:`.head,.cap,.lab{-webkit-text-stroke:14px #141018;paint-order:stroke fill;text-shadow:7px 8px 0 #141018!important}.brand,.pill,.src{-webkit-text-stroke:5px #141018;paint-order:stroke fill;letter-spacing:2px}`},
+ blueprint:{m:2,head:'ShareTechMono',cap:'ShareTechMono',ui:'ShareTechMono',capPx:56,c:['#ffffff','#9fe8ff','#ffb3a0'],end:['#ffffff','#ffffff','#0f3f94'],css:`.head{letter-spacing:-2px}.head,.lab,.cap,.cap b{font-weight:700!important}.head,.lab,.cap,.src{-webkit-text-stroke:16px #0f3a85;paint-order:stroke fill;text-shadow:none!important}.src{-webkit-text-stroke-width:8px}`},
+ noir:{m:3,head:'BebasNeue',cap:'CourierPrime',ui:'CourierPrime',capPx:58,c:['#ffffff','#ff2a2a','#ff2a2a'],end:['#ffffff','#e01818','#ffffff'],css:`.end,.head,.cap,.lab{text-shadow:0 0 12px #000,0 0 26px #000,0 5px 0 #000!important}`},
+ riso:{m:4,head:'ArchivoBlack',cap:'ArchivoBlack',ui:'SG',capPx:52,c:['#2438b8','#ff4b5c','#ff4b5c'],end:['#2438b8','#ff4b5c','#fff6e4'],css:`.head,.cap,.lab{-webkit-text-stroke:16px #fff6e4;paint-order:stroke fill;text-shadow:none!important}.brand,.pill,.src{-webkit-text-stroke:9px #fff6e4;paint-order:stroke fill;text-shadow:none!important;color:#2438b8!important;opacity:1}`},
+ neon:{m:5,head:'Orbitron',cap:'Inter',ui:'SG',capPx:58,c:['#eafcff','#ff4fd8','#ff3b6a'],end:['#eafcff','#ff4fd8','#12021f'],css:`.head,.lab{text-shadow:0 0 12px currentColor,0 0 40px currentColor,0 0 10px #000!important}`},
+ pixel:{m:6,head:'PressStart2P',cap:'PressStart2P',ui:'PressStart2P',capPx:36,uiPx:17,c:['#ffffff','#ffd83a','#ff5a5a'],end:['#ffffff','#ffd83a','#1a1030'],css:`.head{line-height:1.3}.cap{line-height:1.6}.head,.cap,.lab,.end,.brand,.pill,.src{text-shadow:6px 6px 0 #1a1030,-6px 0 0 #1a1030,0 -6px 0 #1a1030,6px 0 0 #1a1030,0 6px 0 #1a1030!important}.brand,.pill,.src{text-shadow:3px 3px 0 #1a1030!important;letter-spacing:0!important}`},
+ woodblock:{m:7,head:'DelaGothic',cap:'DelaGothic',ui:'SG',capPx:50,c:['#f7ead0','#f2b63c','#e8513a'],end:['#1d2c56','#c8392b','#f7ead0'],css:`.head,.cap,.lab{-webkit-text-stroke:14px #1d2c56;paint-order:stroke fill;text-shadow:none!important}`}
+};

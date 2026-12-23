@@ -4,6 +4,9 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
+- [x] Dec 23: AD wants every reel at reel 64's quality with a DIFFERENT THEME each time. Rule in CLAUDE.md (Visual style) and pipeline/film/STYLE.md. 8 themes built: film, comic, blueprint, noir, riso, neon, pixel, woodblock. Last themes used: 61, 62, 63, Cyber 101 #8 and 64 all film, so the next 4 reels must each use a different non-film theme.
+- [ ] AD: say which of the 8 themes to drop, if any (sampler video sent Dec 23, chat).
+
 - [x] Dec 22: AD decided no more local stories (city crime, India-only forwards). Corporate, government and global only. Rule in CLAUDE.md, "Story scope".
 
 - [x] Dec 16: AD started a **Fact Check** series (rules in CLAUDE.md). Reel 49 = Fact Check #1 (153 views / 136 viewers in ~2 h vs ~15 typical, skip 35.7% lower than usual; weak: ~10 s avg watch of 43 s, 0 shares, 0 follows). Fact Check #2 done (reel 50). Fact Check #3 done (reel 57). Fact Check #4 done (reel 63). Next is **Fact Check #5**: add a viral-claims pass to every sweep.
@@ -54,7 +57,7 @@ Status: ALL 4 POSTED on Instagram Dec 22 ~05:20 UTC (cover_url, question comment
 - YouTube for 61 (Pune bank) and 63 (recharge) ON HOLD after AD's Dec 22 scope decision. Upload them only if he says so.
 - [x] YouTube, posted Dec 22 ~08:07 UTC (AI label, thumbnail, comment): 62 https://youtube.com/shorts/LLcUG0JxrYM and Cyber 101 #8 https://youtube.com/shorts/HZ5CaAwEaa8 . 61 and 63 not uploaded (on hold, see above).
 - [ ] AD: pin the 4 question comments and turn on the Instagram AI label on each.
-- [ ] AD: confirm or reject the film look as the channel style. Dec 22: he called it "the new theme" and wanted reel 64 in it, but has not yet said to lock it for every reel. Asked again.
+- [x] (settled Dec 23, see Open items) AD: confirm or reject the film look as the channel style. Dec 22: he called it "the new theme" and wanted reel 64 in it, but has not yet said to lock it for every reel. Asked again.
 - Next fact check is #5. Amazon n0n claim (Fact Check #3): recheck after the Dec 22 08:46 UTC deadline.
 
 ## 2026-12-20 (chat) reels 58 to 60 + Cyber 101 #7 (captions: captions/2026-12-20.md, code: pipeline/premium/stories_dec20.py, new sets fuel_halt, review_leak, scroll_stack, key_domino, covers: pipeline/covers_dec20.py)

@@ -1,4 +1,6 @@
-# @ad.cybernews house style: premium 3D (LOCKED)
+> **SUPERSEDED Dec 23, 2026:** AD now wants a different theme for every reel. Use `pipeline/film/STYLE.md`. This engine is only an occasional extra theme.
+
+# @ad.cybernews house style: premium 3D (Dec 15 to 20)
 
 AD approved this look on Dec 15, 2026 ("This is great", then "This new 3d animations looks good. Improve it if needed and keep it different and relevant for each topic and video. Add it to our theme or style so that every new chat follows same style").
 Every reel from now on (news, Cyber 101, Fact Check, Shorts versions) uses this. Claude Code and Claude chat both follow this file. Do not go back to the PIL renderer (render4) or the flat 2D look.

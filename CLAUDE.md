@@ -75,14 +75,14 @@ Reel 49 (the "internet shuts down in 42 hours" debunk) is **Fact Check #1**: abo
 
 **Sourcing:** the claim itself (link the post, never screenshot it into the video), plus 2+ independent sources for the verdict, at least one primary. Describe the poster only with facts reported by outlets (e.g. "anonymous account", "promotes a token"). Never guess motives, never call a person a scammer unless an official body did, never name or hunt down a private individual behind an account.
 
-**Reel format (premium 3D, same brand frame):**
+**Reel format (film engine, theme rotates like every other reel):**
 - Pill: `FACT CHECK · #n` in yellow (counter in LOG.md, next is #2).
 - 0 to 1.5 s: the claim in quotes, then the verdict slams in. The verdict must be on screen before 2 s.
 - Then: who posted it and how far it spread, why people believed it, the real facts, one "how to check" action.
 - 25 to 35 s (shorter than news, to lift average watch time). One fact per segment, no lists longer than 3.
 - End with a share prompt in the action line, e.g. "Send this to the friend who forwarded it".
 - Pinned comment invites the next claim: "Seen a viral tech claim you want checked? Drop it below 👇"
-- A new 3D set per claim, as with news reels.
+- New shots per claim, as with news reels.
 
 **Cover (locked from reel 49, AD picked it Dec 16):** `pipeline/covers_dec16b.py` option A. A recreated post card (no platform logos, no real avatars, "?" avatar) carrying the exact claim, a big rotated verdict stamp in the verdict's colour (FALSE / NO EVIDENCE red, MISLEADING / PARTLY TRUE yellow, TRUE green) that does not cover the claim text, "THIS WENT VIRAL" above and "HERE'S THE TRUTH" below, AD | CYBER NEWS at the bottom. YouTube 16:9 version from the same script.
 
@@ -90,17 +90,19 @@ Reel 49 (the "internet shuts down in 42 hours" debunk) is **Fact Check #1**: abo
 
 **Cadence:** whenever a qualifying viral claim exists, up to one a day, in addition to the news batch. Never invent or stretch a claim to fill the slot.
 
-## Visual style: premium 3D, LOCKED as the house style (AD, Dec 15, 2026)
+## Visual style: a different theme for every reel (AD, Dec 23, 2026)
 
-AD: "This is great. Let's try to use such unique graphics for each reel from now onwards" and later "This new 3d animations looks good. Improve it if needed and keep it different and relevant for each topic and video. Add it to our theme or style so that every new chat follows same style".
+AD, about reel 64: "I need such a nice for each and every reel it should come with a different theme so that insta users will find it cool". This replaces the Dec 15 "premium 3D for every reel" rule.
 
-**Read `pipeline/premium/STYLE.md` before making any reel.** It is the full style guide. Summary:
+**Read `pipeline/film/STYLE.md` before making any reel.** Summary:
 
-- Every reel (news, Cyber 101, Fact Check, Shorts) is made with the premium 3D engine `pipeline/premium/` (three.js in headless Chrome plus an HTML overlay). The PIL renderers (render4 and older) are retired for new reels.
-- **A new 3D scene for each story that shows how the attack or fix works** (server hall raided, envelopes with forged seals, money trail freezing, vault door with two locks, and so on). Never reuse the same set two reels in a row. Build new sets or remix ones in `pipeline/premium/sets/`.
-- **Same brand frame every time:** status pill (CONFIRMED / REPORTED / official source / CYBER 101 · #n / FACT CHECK · #n), Anton kinetic headlines, karaoke captions with yellow keywords, glass panels, teal/red/yellow/green palette, film grain, impact FX and light-sweep cuts, burned-in source line, the same @AD.CYBERNEWS outro.
-- Covers come from clean 3D frames (pattern: `pipeline/covers_dec15b.py`), max 6 words.
-- Accuracy and legal rules are unchanged: no logos, no real people, no maps with borders, "REPORTED" or "?" when unconfirmed.
+- **Quality bar: reel 64** (OpenAI agents wedding, reels/2026-12-22/). Story told in scenes with characters and a visual metaphor, a new shot every 2 to 4 seconds, very little text on screen. Never ship below it.
+- **Engine: `pipeline/film/`** for every reel (news, Cyber 101, Fact Check, Shorts). Premium 3D (`pipeline/premium/`) is kept as an occasional extra theme, not the default.
+- **A different theme every reel.** Set `theme="..."` in the story: film, comic, blueprint, noir, riso, neon, pixel, woodblock. Never the same theme as any of the last 4 reels (check the theme line in LOG.md). Pick the one that suits the story.
+- **New scenes every reel too.** A theme on recycled shots is not a new reel.
+- **Constant on every reel, so people still recognise the channel:** "AD · CYBER NEWS" top left, status pill top right, captions in the same place, the source line, the am_liam voice, the spoken outro and the @ad.cybernews end card.
+- Fact Check verdict stamps and all accuracy and legal rules are unchanged: no logos, no real people, "REPORTED" or "?" when unconfirmed.
+- Keep adding themes. Show AD a sample of any new one before its first use. If he rejects a theme, delete it from the list.
 
 ## Daily workflow
 
@@ -108,12 +110,12 @@ AD: "This is great. Let's try to use such unique graphics for each reel from now
    - 3 stories from the last 24 to 48 hours, verified across 2+ sources.
    - Mix them, e.g. one for businesses or admins, one consumer or privacy story, one crime or law-enforcement story.
    - Check LOG.md for repeats.
-2. **Script and scene** (premium 3D, see `pipeline/premium/STYLE.md`):
-   - Story module `pipeline/premium/stories_<date>.py` (copy `stories_dec15b.py`): slug, set, pill, source, keywords, segments with `say`, `show`, `beat`, overlays and `impact`.
+2. **Script, theme and shots** (see `pipeline/film/STYLE.md`):
+   - Story module `pipeline/film/stories_<date>.py` (copy `stories_dec22b.py`): slug, set, theme, pill, source, keywords, segments with `say`, `show`, `beat`, overlays and `impact`.
    - Open with a "you" hook in the first 2 seconds and end with one clear action before the outro. Aim for 30 to 40 seconds.
-   - Pick or build a set in `pipeline/premium/sets/` that fits THIS story. Not the same set as the previous reel.
-3. **Contact sheet:** `KOKORO_VOICE=am_liam python3 build.py <module> <key> stills` (in `pipeline/premium/`), tile the stills from /tmp/st_* into one image and look at it. Fix washed-out bloom, hidden objects, overflowing text.
-4. **Render both platforms:** `KOKORO_VOICE=am_liam python3 build.py <module> <key> render` writes `pipeline/out4/<slug>.mp4` and `<slug>_yt.mp4`. About 13 minutes per reel on 2 CPUs, so run batches in the background and post each reel as it finishes.
+   - Write new shots in `pipeline/film/shots/<set>.js` for THIS story. Theme must differ from the last 4 reels.
+3. **Contact sheet:** `KOKORO_VOICE=am_liam python3 build.py <module> <key> stills` (in `pipeline/film/`), tile /tmp/fs_* into one image and look at it. Check faces and props are clear of the captions (y 1350) and headline (y 240 to 620).
+4. **Render both platforms:** `KOKORO_VOICE=am_liam python3 build.py <module> <key> render` writes `pipeline/out4/<slug>.mp4` and `<slug>_yt.mp4`, about 10 minutes per reel. Covers: `python3 covers.py <slug> <date> <t> "KICKER" "LINE:w" "LINE:y"` follows the theme.
 5. **Verify:**
    - Transcribe with faster-whisper (base.en). Pass a numpy array from a 16 kHz wav, because a file path crashes the installed PyAV.
    - Compare against the script.
@@ -195,7 +197,8 @@ Both surfaces need the Composio connector, with Instagram and YouTube connected.
 
 ## Pipeline map (`pipeline/`)
 
-- `premium/`: CURRENT house engine (premium 3D). `engine.html`, `build.py`, `shoot.py`, `sets/*.js`, `stories_*.py`, style guide `STYLE.md`. Everything below is the older pipeline, kept for reference.
+- `film/`: CURRENT engine with 8 themes. `film.html`, `themes.js`, `build.py`, `covers.py`, `sample_themes.py`, `kit.js`, `shots/*.js`, `STYLE.md`. Setup: `setup.sh 3d`, then link `r3d/node_modules` to `film/node_modules`.
+- `premium/`: the Dec 15 to 20 engine (premium 3D), now an occasional extra theme. `engine.html`, `build.py`, `shoot.py`, `sets/*.js`, `stories_*.py`, style guide `STYLE.md`. Everything below is older, kept for reference.
 - `setup.sh`: installs dependencies and downloads the Kokoro models into `tts/`. `setup.sh 3d` also sets up three.js and Chromium.
 - `platform_cfg.py`: `PLATFORM=ig|yt` sets the handle, CTA, outro voice/text and filename suffix.
 - `render.py`: TTS, music bed, whoosh and easing.

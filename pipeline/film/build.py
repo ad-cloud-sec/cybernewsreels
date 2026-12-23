@@ -14,7 +14,7 @@ async def shoot(tl, frames, out=None, clean=False):
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         pg = await b.new_page(viewport=dict(width=1080, height=1920)); pg.on("pageerror", lambda e: print("pageerror", e, flush=True)); pg.on("console", lambda m: print(m.text[:600], flush=True) if m.type == "error" else None)
-        await pg.goto(f"http://127.0.0.1:{srv.server_port}/film.html?tl={tl}" + ("&clean=1" if clean else "")); await pg.wait_for_function("window.READY===true", timeout=120000)
+        await pg.goto(f"http://127.0.0.1:{srv.server_port}/film.html?tl={tl}" + ("&clean=1" if clean else "") + (f"&theme={os.environ['THEME']}" if os.environ.get("THEME") else "")); await pg.wait_for_function("window.READY===true", timeout=120000)
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE) if out else None
         for t in frames:
             await pg.evaluate(f"renderAt({t})")
@@ -60,7 +60,7 @@ def main():
     for p in ("ig", "yt"):
         os.environ["PLATFORM"] = p; PF = importlib.reload(platform_cfg); oa = R.tts(PF.OUTRO_SAY); total = B + len(oa) / SR + .7
         o = dict(start=round(B, 4), dur=round(total - B, 4), words=[], outro=True, beat="outro", ov=[dict(t="end", cta=PF.CTA, handle=PF.HANDLE, at=0)])
-        json.dump(dict(set=st["set"], pill=st["pill"], keywords=st["keywords"], source=st["source"], segments=body + [o]), open(f"{TMP}/{slug}_{p}.json", "w")); tl[p] = (oa, total)
+        json.dump(dict(set=st["set"], theme=st.get("theme", "film"), pill=st["pill"], keywords=st["keywords"], source=st["source"], segments=body + [o]), open(f"{TMP}/{slug}_{p}.json", "w")); tl[p] = (oa, total)
     print("plan", slug, round(B, 1), "s, ig", round(tl["ig"][1], 1), flush=True)
     if mode == "plan": return
     if mode == "stills":
