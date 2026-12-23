@@ -37,9 +37,13 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 AD: "Post gpt ada reel", then shared a rival Short on GPT-Ada (youtube.com/shorts/uMRolofMPEs, 13K likes) and said "We need better than this". Number 69 RESERVED. Theme: cinema (NEW: physically lit 3D, reflections, bloom, no ink lines).
 Captions: captions/2026-12-23-gpt-ada.md. Verified against OpenAI's Voyager post and system card addendum. Legal check PASS.
-Status: RENDERED (36.6 s IG, 37.2 s YT), transcript checked, covers done. AD approved Dec 23: "post it but with a more serious music". Remixed with the new "serious" score (mood="serious" in the story, build.py). POSTING NOW.
+Status: RENDERED (36.6 s IG, 37.2 s YT), transcript checked, covers done. AD approved Dec 23: "post it but with a more serious music". Remixed with the new "serious" score (mood="serious" in the story, build.py).
+- Instagram POSTED Dec 23 14:06 UTC: https://www.instagram.com/reel/DhSzXoGi9Pz/ (cover, question comment, AI label set through the API with is_ai_generated)
+- YouTube POSTED Dec 23 ~14:08 UTC: https://youtube.com/shorts/K9Aqi9SH6wU (public)
+- [ ] YouTube quota ran out right after the upload: containsSyntheticMedia, thumbnail and question comment still to do on K9Aqi9SH6wU. Chat has a follow-up scheduled for Dec 24 08:12 UTC. Do not re-upload.
+- [ ] AD: pin the question comment on Instagram (and on YouTube once it is posted).
 - The rival Short could not be watched (YouTube sign-in wall), only its title and like count were seen.
-- [ ] AD: approve the reel, and say if the cinema look should stay in the theme list.
+- [ ] AD: say if the cinema look should stay in the theme list (he approved this reel in it).
 
 ## 2026-12-23 (chat) reel 68, on request: Claude drops DSA and Diffie-Hellman on Jan 4 (code: pipeline/film/stories_dec23b.py, new shots pipeline/film/shots/winter.js)
 

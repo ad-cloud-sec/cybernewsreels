@@ -181,7 +181,7 @@ Use Mixkit (mixkit.co) stock video, music and sound effects **wherever they fit*
 Both surfaces need the Composio connector, with Instagram and YouTube connected.
 
 **Instagram:** IG user id `29662802483354635`, Composio account `instagram_belion-suist`, graph.instagram.com v21.0, via Composio proxy.
-1. POST `/{ig-user}/media` with `media_type=REELS`, `video_url`, `cover_url`, `caption` and `share_to_feed=true`. This returns a container id. Use raw.githubusercontent.com URLs pinned to the commit SHA (`https://raw.githubusercontent.com/ad-cloud-sec/cybernewsreels/<sha>/reels/<date>/<slug>.mp4`), since Pages lags or is over its size limit.
+1. POST `/{ig-user}/media` with `media_type=REELS`, `video_url`, `cover_url`, `caption`, `share_to_feed=true` and `is_ai_generated=true` (graph v26.0, sets Instagram's AI label, worked Dec 23, so AD no longer needs to do it by hand). This returns a container id. Use raw.githubusercontent.com URLs pinned to the commit SHA (`https://raw.githubusercontent.com/ad-cloud-sec/cybernewsreels/<sha>/reels/<date>/<slug>.mp4`), since Pages lags or is over its size limit.
 2. Poll GET `/{container}?fields=status_code` until it shows `FINISHED`. This takes under a minute.
 3. POST `/{ig-user}/media_publish` with `creation_id`.
 4. POST `/{media}/comments` with the pinned-comment question.
