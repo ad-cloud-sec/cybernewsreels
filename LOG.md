@@ -33,6 +33,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-23 (chat) reel 68, on request: Claude drops DSA and Diffie-Hellman on Jan 4 (code: pipeline/film/stories_dec23b.py, new shots pipeline/film/shots/courier.js)
+
+AD shared Anthropic's customer email and asked for a reel. Number 68 RESERVED (65 to 67 belong to the other chat). Theme: blueprint (65 to 67: please pick other themes).
+Status: IN PRODUCTION, not posted.
+
 ## 2026-12-23 (chat) reels 65 to 67 (captions: captions/2026-12-23.md, code: pipeline/film/stories_dec23.py)
 
 AD: "On post next reels". Numbers 65 to 67 RESERVED. First batch with a different theme per reel. Picked: Kansas disaster emergency after AI-driven attack, iPhone zero-day fix (iOS 27.3.1), USPS confirms cyberattack.
