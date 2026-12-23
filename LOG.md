@@ -36,7 +36,9 @@ Newest first. Update after every render, approval and post, and push straight aw
 ## 2026-12-23 (chat) reel 68, on request: Claude drops DSA and Diffie-Hellman on Jan 4 (code: pipeline/film/stories_dec23b.py, new shots pipeline/film/shots/courier.js)
 
 AD shared Anthropic's customer email and asked for a reel. Number 68 RESERVED (65 to 67 belong to the other chat). Theme: blueprint (65 to 67: please pick other themes).
-Status: IN PRODUCTION, not posted.
+Theme: blueprint
+Captions: captions/2026-12-23-claude-dh.md. Verified against Anthropic's email and claude.com docs. Legal check PASS.
+Status: RENDERED (35.9 s IG, 36.4 s YT, transcript checked), covers and captions done. WAITING for AD's approval, NOT posted.
 
 ## 2026-12-23 (chat) reels 65 to 67 (captions: captions/2026-12-23.md, code: pipeline/film/stories_dec23.py)
 
