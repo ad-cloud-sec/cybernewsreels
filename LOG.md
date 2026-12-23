@@ -39,6 +39,7 @@ AD shared Anthropic's customer email and asked for a reel. Number 68 RESERVED (6
 Theme: blueprint
 Captions: captions/2026-12-23-claude-dh.md. Verified against Anthropic's email and claude.com docs. Legal check PASS.
 Status: RENDERED (35.9 s IG, 36.4 s YT, transcript checked), covers and captions done. WAITING for AD's approval, NOT posted.
+Note (Dec 23, other chat): one shot in 68 uses the robed `hero` from kit.js. AD has since banned robed figures (CLAUDE.md). Swap it for `human` from kit2.js and re-render before posting, unless AD says it is fine.
 
 ## 2026-12-23 (chat) reels 65 to 67 (captions: captions/2026-12-23.md, code: pipeline/film/stories_dec23.py)
 
@@ -55,7 +56,7 @@ Status: RENDERED (65: 37 s, 66: 29 s, 67: 26 s), transcripts checked, themed cov
 AD shared an igr_media reel (Palki Sharma Show, 100k likes) and asked if it is true, and if so to make a proper reel in our style. VERIFIED against OpenAI's own misalignment report (Dec 20, preliminary). Number 64 RESERVED. Single on-request reel, no full sweep. First rendered in premium 3D, then REDONE IN THE FILM LOOK because AD said "You didn't go for the new theme I just shared with you in other chat". The film version replaces the 3D one in reels/2026-12-22/. The unused 3D set stays in premium/sets/agent_wedding.js. Lesson: when AD has just shared a new look, use it or ask, don't fall back to the locked style.
 Status: RENDERED in film look (37.3 s IG, 37.8 s YT, transcript checked), covers and captions done, legal check PASS. AD approved Dec 23 ("Post it"). OpenAI page rechecked, still preliminary, facts unchanged.
 - Instagram POSTED Dec 23 01:18 UTC: https://www.instagram.com/reel/DhRbfqshR1c/ (cover_url, question comment posted)
-- [ ] YouTube PENDING: API quota exhausted. Follow-up scheduled in the chat for Dec 23 08:05 UTC. Check the channel first to avoid duplicates.
+- [x] YouTube POSTED Dec 23 ~08:18 UTC: https://youtube.com/shorts/Y9s2gJk38vg (question comment, thumbnail, AI disclosure sent). AD to pin.
 - [ ] AD: pin the question comment and turn on the Instagram AI label.
 - [ ] When OpenAI's full report is out, recheck the claims and update the caption if a fact changes.
 
