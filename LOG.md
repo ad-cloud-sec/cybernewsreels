@@ -38,7 +38,10 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD shared Anthropic's customer email and asked for a reel. Number 68 RESERVED (65 to 67 belong to the other chat). Theme: storybook
 Captions: captions/2026-12-23-claude-dh.md. Verified against Anthropic's email and claude.com docs. Legal check PASS.
 AD on the first version (blueprint): "Graphics are too plane and boring follow my recent guidelines". REDONE with all new scenes in a new theme, storybook (shots/winter.js). Blueprint removed from the theme list.
-Status: storybook version RENDERED (35.9 s IG, 36.4 s YT, transcript checked), new covers done. WAITING for AD approval, NOT posted. Do not post the blueprint version.
+Status: storybook version RENDERED (35.9 s IG, 36.4 s YT, transcript checked), new covers done. AD approved Dec 23 ("Post it").
+- Instagram POSTED Dec 23 08:37 UTC: https://www.instagram.com/reel/DhSNqE6qvC7/ (cover_url, question comment posted)
+- [ ] YouTube: rendered, not uploaded. AD approved Instagram only, ask first.
+- [ ] AD: pin the question comment and turn on the Instagram AI label.
 Robed hero and carved walls removed per the Dec 23 rule: the engineer is now `human` from kit2.js, castle walls are server racks.
 
 ## 2026-12-23 (chat) reels 65 to 67 (captions: captions/2026-12-23.md, code: pipeline/film/stories_dec23.py)
