@@ -14,8 +14,8 @@ if font: g["F"] = lambda s, P=f"{HERE}/fonts/{font.group(1)}.ttf": g["ImageFont"
 if cols:
     w, ye, rd = [hx(c) for c in re.findall(r"#\w{6}", cols.group(1))]; g.update(W=w, Y=ye, R=rd)
 if th == "riso": g["INK"] = (255, 246, 228)
-if th == "blueprint": g["INK"] = (12, 48, 112)
+if th == "storybook": g["INK"] = (42, 20, 64)
 g["JOBS"] = [(slug, t, kick, [(l.rsplit(":", 1)[0], g[l.rsplit(":", 1)[1].upper()]) for l in lines], stp)]; g["sys"].argv = ["covers.py"]
 tail = tail.replace("}.get(slug[:2], 0)", "}.get(slug[:2], 330)").replace("base.crop((0, 0, 1080, 6)).resize(", "base.crop((0, 0, 1080, 6)).resize((1, 1)).resize(").replace("(d, 540, 1555,", "(d, 540, 1770,")
-if th == "blueprint": tail = tail.replace("base.crop((0, 0, 1080, 6)).resize((1, 1)).resize((1080, off + 2))", "base.crop((0, 0, 1080, off or 6)).transpose(1)")  # line art: mirror the top, a flat band shows a seam
+if th == "storybook": tail = tail.replace("base.crop((0, 0, 1080, 6)).resize((1, 1)).resize((1080, off + 2))", "base.crop((0, 0, 1080, off or 6)).transpose(1)")  # mirror the top, a flat band shows a seam
 exec(compile(tail, __file__, "exec"), g)

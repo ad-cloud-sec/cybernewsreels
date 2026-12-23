@@ -10,11 +10,11 @@ Set `theme="<name>"` in the story. Scene code stays the same, the engine redraws
 |---|---|---|
 | film | hand-painted, ink outlines, sunset light | human stories, big hooks |
 | comic | pop comic, halftone dots, thick ink | scams, funny or absurd stories, Fact Check |
-| blueprint | white lines on blue grid paper | how an attack works, Cyber 101 |
 | noir | black and white with one red accent, rain | breaches, spies, crime |
 | riso | two-ink coral and blue print on paper | big tech, privacy, policy |
 | neon | glowing outlines on black | AI, hacking tools, malware |
 | pixel | retro game, dithered pixels | gaming, passwords, Cyber 101 |
+| storybook | oil-painted winter storybook, warm light, brush strokes, chunky type | explainers, deadlines, year-end stories, hopeful news |
 | woodblock | flat inks, wood grain, indigo lines | government, nations, legends and history |
 
 ## Characters and places
@@ -36,6 +36,8 @@ Set `theme="<name>"` in the story. Scene code stays the same, the engine redraws
 5. Keep key faces and props between y 620 and y 1300.
 6. Dark shots are lifted automatically in comic, noir, riso, neon, pixel and woodblock. Still check the darkest shot in stills.
 7. Brand frame never changes: name top left, pill top right, captions, source line, voice, outro.
+
+8. Full colour, full worlds: a character, a lit setting with depth and something moving in every shot. blueprint was removed after AD called it too plain (Dec 23). Benchmarks: shots/agents.js and shots/winter.js.
 
 ## Commands
 

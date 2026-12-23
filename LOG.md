@@ -33,13 +33,13 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
-## 2026-12-23 (chat) reel 68, on request: Claude drops DSA and Diffie-Hellman on Jan 4 (code: pipeline/film/stories_dec23b.py, new shots pipeline/film/shots/courier.js)
+## 2026-12-23 (chat) reel 68, on request: Claude drops DSA and Diffie-Hellman on Jan 4 (code: pipeline/film/stories_dec23b.py, new shots pipeline/film/shots/winter.js)
 
-AD shared Anthropic's customer email and asked for a reel. Number 68 RESERVED (65 to 67 belong to the other chat). Theme: blueprint (65 to 67: please pick other themes).
-Theme: blueprint
+AD shared Anthropic's customer email and asked for a reel. Number 68 RESERVED (65 to 67 belong to the other chat). Theme: storybook
 Captions: captions/2026-12-23-claude-dh.md. Verified against Anthropic's email and claude.com docs. Legal check PASS.
-Status: RENDERED (35.9 s IG, 36.4 s YT, transcript checked), covers and captions done. WAITING for AD's approval, NOT posted.
-Note (Dec 23, other chat): one shot in 68 uses the robed `hero` from kit.js. AD has since banned robed figures (CLAUDE.md). Swap it for `human` from kit2.js and re-render before posting, unless AD says it is fine.
+AD on the first version (blueprint): "Graphics are too plane and boring follow my recent guidelines". REDONE with all new scenes in a new theme, storybook (shots/winter.js). Blueprint removed from the theme list.
+Status: storybook version RENDERED (35.9 s IG, 36.4 s YT, transcript checked), new covers done. WAITING for AD approval, NOT posted. Do not post the blueprint version.
+Robed hero and carved walls removed per the Dec 23 rule: the engineer is now `human` from kit2.js, castle walls are server racks.
 
 ## 2026-12-23 (chat) reels 65 to 67 (captions: captions/2026-12-23.md, code: pipeline/film/stories_dec23.py)
 
