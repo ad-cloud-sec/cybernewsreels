@@ -41,7 +41,11 @@ Status: IN PRODUCTION, not posted.
 ## 2026-12-23 (chat) reels 65 to 67 (captions: captions/2026-12-23.md, code: pipeline/film/stories_dec23.py)
 
 AD: "On post next reels". Numbers 65 to 67 RESERVED. First batch with a different theme per reel. Picked: Kansas disaster emergency after AI-driven attack, iPhone zero-day fix (iOS 27.3.1), USPS confirms cyberattack.
-Status: IN PRODUCTION, not posted.
+- 65_kansas_ai_attack_disaster_emergency. Theme: neon. Shots: kansas.js
+- 66_iphone_backup_zero_day_update. Theme: comic. Shots: iphone.js
+- 67_us_postal_service_cyberattack. Theme: woodblock. Shots: postal.js
+Sweep picked/skipped at the end of the captions file. No Fact Check (nothing strong enough), next is still #5. New shared props in pipeline/film/kit2.js (person, thief, phone, letters, lock, check, cam helper).
+Status: RENDERING, not posted.
 
 ## 2026-12-22 (chat) reel 64, on request: OpenAI agents wedding (captions: captions/2026-12-22-openai-agents.md, code: pipeline/film/stories_dec22b.py, new shots pipeline/film/shots/agents.js, cover: pipeline/film/covers_dec22b.py)
 
