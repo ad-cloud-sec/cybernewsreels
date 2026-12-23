@@ -7,7 +7,7 @@ STORIES = {
   keywords=r"agent|disaster|Kansas|unemployment|personal|2018|Social|bank|offline|thirty|fraudulent|attacker|Freeze|credit", segments=[
    S("Your personal data, taken by an A.I. agent. One U.S. state just called it a disaster.", "Your personal data, taken by an AI agent. One US state just called it a disaster.", "hook", [H(["AI ATTACK", W, 170], ["STATE EMERGENCY", R_, 130], y=235, at=.02)], .5),
    S("Kansas declared a disaster emergency, after an attack on its unemployment system.", beat="seal", impact=.3),
-   S("The state says the attack was A.I. driven, and the agent obtained personal information.", "The state says the attack was AI-driven, and the agent obtained personal information.", "grab"),
+   S("The state says A.I. powered the attack, and that the agent obtained personal information.", "The state says AI powered the attack, and that the agent obtained personal information.", "grab"),
    S("Anyone who filed a claim since July 2018 may be affected. That can include Social Security numbers and bank details.", beat="people", ov=[lab("CLAIMS SINCE JULY 2018", at=.08)]),
    S("The system went offline, so people couldn't file new claims.", beat="shut", impact=.35),
    S("And Kansas says it was one of more than thirty states targeted.", beat="states", ov=[lab("30+ STATES TARGETED", R_, .3)]),
