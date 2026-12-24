@@ -40,8 +40,8 @@ Captions: captions/2026-12-23-gpt-ada.md. Verified against OpenAI's Voyager post
 Status: RENDERED (36.6 s IG, 37.2 s YT), transcript checked, covers done. AD approved Dec 23: "post it but with a more serious music". Remixed with the new "serious" score (mood="serious" in the story, build.py).
 - Instagram POSTED Dec 23 14:06 UTC: https://www.instagram.com/reel/DhSzXoGi9Pz/ (cover, question comment, AI label set through the API with is_ai_generated)
 - YouTube POSTED Dec 23 ~14:08 UTC: https://youtube.com/shorts/K9Aqi9SH6wU (public)
-- [ ] YouTube quota ran out right after the upload: containsSyntheticMedia, thumbnail and question comment still to do on K9Aqi9SH6wU. Chat has a follow-up scheduled for Dec 24 08:12 UTC. Do not re-upload.
-- [ ] AD: pin the question comment on Instagram (and on YouTube once it is posted).
+- [x] YouTube finished Dec 24 08:13 UTC: containsSyntheticMedia set (PUT response confirmed true), thumbnail set, question comment posted. 582 views, 2 likes at that point (18 h).
+- [ ] AD: pin the question comment on Instagram and on YouTube (both are posted).
 - The rival Short could not be watched (YouTube sign-in wall), only its title and like count were seen.
 - [x] Cinema look kept in the theme list: AD said "perfect" about the final version (Dec 23).
 
