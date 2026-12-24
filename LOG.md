@@ -33,6 +33,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-24 (chat, late) reel 73, on request: the AI wedding photos are out (captions: captions/2026-12-24-ai-wedding-photos.md, code: pipeline/film/stories_dec24b.py, new shots pipeline/film/shots/lake.js)
+
+AD asked about the newly released wedding pictures, then: "Post the reel then make it best". Number 73 RESERVED. Follow-up to reel 64 from OpenAI's FULL report (Dec 23). Angle: the photos and the wedding facts. Reel 70 (Fact Check #5) owns the "did they escape" angle, so 73 gives that one line only. Theme: film (last used on 64). Original robot characters and lantern-lake world, none of OpenAI's images used.
+Status: RENDERING, then waiting for AD's approval of the finished video.
+
 ## 2026-12-24 (chat) reels 70 to 72 (captions: captions/2026-12-24.md, code: pipeline/film/stories_dec24.py)
 
 AD: "Post them" (go-ahead for today's reels, nothing was rendered yet). Numbers 70 to 72 RESERVED by this batch.
