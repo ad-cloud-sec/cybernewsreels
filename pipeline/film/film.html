@@ -71,7 +71,7 @@ let html=`<div class="brand" id="br">AD · CYBER NEWS</div><div class="pill" id=
 segs.forEach((s,i)=>(s.ov||[]).forEach((o,j)=>{const id=`o${i}_${j}`;EL.push({id,s,o});
  if(o.t==='head')html+=`<div class="head" id="${id}" style="top:${o.y||260}px">${o.lines.map(l=>`<div style="font-size:${l[2]}px;color:${l[1]}">${l[0]}</div>`).join('')}</div>`;
  if(o.t==='lab')html+=`<div class="lab" id="${id}" style="top:${o.y}px;left:${o.x??540}px;color:${o.c||'#fff4dc'}">${o.text}</div>`;
- if(o.t==='stamp')html+=`<div class="stamp" id="${id}" style="top:${o.y}px">${o.text}</div>`;
+ if(o.t==='stamp')html+=`<div class="stamp" id="${id}" style="top:${o.y}px${o.px?`;font-size:${o.px}px`:''}">${o.text}</div>`;
  if(o.t==='end')html+=`<div class="end" id="${id}"><div style="font:400 128px/1.1 Anton">${o.handle}</div><div style="font:700 36px SG;letter-spacing:6px;margin-top:18px;color:#5c1f34">CYBER NEWS, EXPLAINED EVERY DAY</div><div style="display:inline-block;margin-top:46px;padding:20px 52px;background:#2c1230;color:#ffe3a0;border-radius:60px;font:700 40px SG;letter-spacing:5px">${o.cta}</div></div>`}));
 ui.innerHTML=html+`<div class="cap" id="cap"></div><div class="src" id="src">${fit}</div>`;const $=i=>document.getElementById(i);
 {const sr=$('src');let f=21;}

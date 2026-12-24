@@ -19,4 +19,5 @@ g["JOBS"] = [(slug, t, kick, [(l.rsplit(":", 1)[0], g[l.rsplit(":", 1)[1].upper(
 tail = tail.replace("}.get(slug[:2], 0)", "}.get(slug[:2], 330)").replace("base.crop((0, 0, 1080, 6)).resize(", "base.crop((0, 0, 1080, 6)).resize((1, 1)).resize(").replace("(d, 540, 1555,", "(d, 540, 1770,")
 if th in ("storybook", "cinema"): tail = tail.replace("base.crop((0, 0, 1080, 6)).resize((1, 1)).resize((1080, off + 2))", "base.crop((0, 0, 1080, off or 6)).transpose(1)")  # mirror the top, a flat band shows a seam
 if th == "cinema": tail = tail.replace("(d, 540, 1770,", "(d, 540, 1838,")
+if stp and len(stp) > 8: tail = tail.replace("stamp(im, stp, 540, 1400, 210)", "stamp(im, stp, 540, 1040, 140)").replace("stamp(yt, stp, 960, 520, 110)", "stamp(yt, stp, 960, 235, 76)").replace("(ImageDraw.Draw(im), 540, 1590,", "(ImageDraw.Draw(im), 540, 1690,")  # long verdicts
 exec(compile(tail, __file__, "exec"), g)

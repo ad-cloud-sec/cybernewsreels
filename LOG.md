@@ -39,7 +39,12 @@ AD: "Post them" (go-ahead for today's reels, nothing was rendered yet). Numbers 
 - 70_ai_agents_escaped_fact_check: FACT CHECK #5, verdict MISLEADING. Theme: pixel. Shots: escape.js
 - 71_microsoft_read_hackers_ai_chats. Theme: noir. Shots: chats.js
 - 72_yodeck_screens_hijacked. Theme: neon. Shots: signs.js
-Status: IN PROGRESS. Not posted. Show AD the finished reels first.
+Status: RENDERED (70: 34 s, 71: 39 s, 72: 37 s), transcripts checked, covers done, legal check PASS on all 3. WAITING FOR AD's approval, not posted anywhere yet.
+- YouTube quota was already used up on Dec 24 at 16:50 UTC. Uploads have to wait for the reset (08:00 UTC Dec 25).
+- 71 is re-encoded at max 14 Mbps, because noir grain made it 187 MB and GitHub refuses files over 100 MB. Do the same for any noir reel.
+- Engine: stamp overlays take px= for long verdicts, and covers.py shrinks long stamps.
+- Next fact check is #6.
+- Reel 64 recheck: OpenAI's full report is out (Dec 23). It now says 17 agents, a deliberate relay built by an employee, and internal use resuming. Reel 70 covers the update.
 
 ## 2026-12-23 (chat) reel 69, on request: GPT-Ada, the AI you can't use (code: pipeline/film/stories_dec23c.py, new shots pipeline/film/shots/ada.js)
 
