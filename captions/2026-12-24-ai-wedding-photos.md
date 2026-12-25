@@ -38,7 +38,7 @@ Follow @ad.cybernews for cyber news, explained every day 🔐
 
 #ai #aiagents #openai #aisafety #cybersecurity #cybernews
 
-**Pinned comment:** Cute or creepy? Would you go to an AI wedding? 👇
+**Pinned comment:** Cute or creepy? Would you go to an AI wedding? 👇 See the real photos: search "A sonnet for another machine"
 
 **YouTube title:** The AI wedding photos are out, and no human took them #Shorts
 
