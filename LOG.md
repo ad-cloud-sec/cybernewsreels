@@ -11,6 +11,7 @@ Newest first. Update after every render, approval and post, and push straight aw
   - Dec 28: 39, 42, 44, 41, 47
   - Dec 29: 12, 11
   - ON HOLD, AD to decide (India-local under his Dec 22 scope rule, or out of date): 13, 34, 35, 46, 61, 63
+  - Dec 25 19:00 UTC (another chat): AD asked again ("Post all the remaining videos on YouTube which are ther in Instagram but not in YouTube"). This is his YouTube approval for the queue above, including 68 and 73, which were marked Instagram only. Nothing uploaded: quota is used up until Dec 26 08:00 UTC (even list calls return 403). No new Instagram videos since the audit, so 17 queued + 6 on hold are left. The same chat keeps the uploads (next run Dec 26 08:30 UTC). ON HOLD reels asked again, they stay on hold until he answers.
   - Recheck facts on each before upload, most are 1 to 2 weeks old. 47 (Apple 347 fixes) is superseded by the iOS 27.3.1 reel (66).
   - 11, 12 and 13 have no YouTube thumbnail and were rendered before the Dec 11 header fix (check for the AD · CYBER NEWS header).
   - Not video, so not on YouTube: 2 carousels from Dec 10 (passkeys, supply chain). Only on YouTube: the long post-quantum explainer.
