@@ -87,7 +87,11 @@ Status: RENDERED (70: 34 s, 71: 39 s, 72: 37 s), transcripts checked, covers don
   - 70 https://www.instagram.com/reel/DhV9GQPnse1/
   - 71 https://www.instagram.com/reel/DhV9GeXlPd7/
   - 72 https://www.instagram.com/reel/DhV9GtiIO4C/
-- [ ] YouTube: 70 to 72 approved, scheduled for Dec 25 08:05 UTC after the quota reset. Don't upload them from another chat before that.
+- [x] YouTube POSTED Dec 25 ~08:07 UTC (AI disclosure confirmed true, thumbnails, question comments, all processed):
+  - 70 https://youtube.com/shorts/W9SApaPhGFM
+  - 71 https://youtube.com/shorts/bE-k9PtYZPs
+  - 72 https://youtube.com/shorts/hJa1fcLYP6A
+- [ ] AD: pin the 3 YouTube question comments.
 - [ ] AD: pin the 3 Instagram question comments.
 - [ ] Compare views: posted in US daytime (AD's Dec 14 test), themes pixel, noir, neon.
 - YouTube quota was already used up on Dec 24 at 16:50 UTC. Uploads have to wait for the reset (08:00 UTC Dec 25).
