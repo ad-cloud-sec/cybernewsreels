@@ -45,6 +45,7 @@ function kitchen(S,o={}){S.add(new THREE.PlaneGeometry(24,18),toon('#ffffff',{ma
  for(const [x,y,w] of o.sh||[]){S.box(w,.12,.6,'#7a3f26',[x,y,-3.05]);seed(Math.round(30+x*5+y*3));for(let X=x-w/2+.25;X<x+w/2-.15;X+=.46){const k=rnd();if(k<.4)loaf(S,[X,y+.2,-3],.3,.85);else{const c=['#e8503a','#ffc23c','#2f9a92','#7a6ad0'][Math.floor(rnd()*4)];S.cyl(.15,.15,.38,c,[X,y+.25,-3]);S.cyl(.16,.16,.08,'#fff0d8',[X,y+.47,-3])}}}
  for(const [x,y] of o.la||[]){S.cyl(.02,.02,5,'#2a1c30',[x,y+2.8,-.8],[0,0,0],undefined,6);S.add(new THREE.ConeGeometry(.42,.36,22,1,true),'#e8503a',[x,y+.2,-.8]);S.add(new THREE.SphereGeometry(.16,14,12),flat('#ffe6a0'),[x,y,-.8]);S.glow('#ffb040',3.2,[x,y,-.6],.55)}}
 function key(S,p,sc,r,par){const g=new THREE.Group();g.position.set(...p);g.rotation.set(...r);g.scale.setScalar(sc);(par||S.s).add(g);S.add(new THREE.TorusGeometry(.24,.075,12,26),'#ffc23c',[0,.62,0],[0,0,0],1,g);S.cyl(.07,.07,1.05,'#ffc23c',[0,-.1,0],[0,0,0],g,14);S.box(.28,.13,.12,'#ffc23c',[.16,-.5,0],[0,0,0],g);S.box(.2,.13,.12,'#ffc23c',[.13,-.28,0],[0,0,0],g);return g}
+export {rr,brick,planks,cobble,text,pic,face,baker,crook,arm,book,cake,loaf,lamp,dusk,shop,roomShot,kitchen,key};
 export default {
  cover(){const S=dusk({cam:[[.1,2.6,12.9],[.1,2.6,12.9],[0,2.1,0],[0,2.1,0]]});shop(S,{sign:0});
   const b=baker(S,[.25,.02,1.7],{ry:-.05,sc:1.12});arm(b,0,-1.05,.42);arm(b,1,-1.05,-.42);book(S,[.25,1.02,2.32],.72,[-.08,-.05,-.04]);S.glow('#ffd060',3.4,[.25,1.1,1.9],.5);
