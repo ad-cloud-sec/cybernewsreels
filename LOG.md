@@ -66,7 +66,10 @@ Status: RENDERED, legal check PASS. AD approved Dec 25 ("Post it").
 - [ ] AD: pin the question comment.
 - Carousels: INSTAGRAM_CREATE_CAROUSEL_CONTAINER with child_image_urls and is_ai_generated works in one call, then INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH.
 - AD after posting: "I wanted reel buddy. Posts do not get any views at all." RULE: Cyber 101 goes out as REELS from now on, no carousels unless AD asks.
-- REEL VERSION: c101_09_cia_triad_bakery_heist (35 s IG, 35.6 s YT), reels/2026-12-25/. Theme: storybook. Shots: bakery_reel.js. Story: pipeline/film/stories_c101_09.py. Caption, fact-check and legal check: cyber101/2026-12-25-cia-triad/reel.md. Transcript checked, covers done, legal check PASS. WAITING for AD approval (Instagram, and YouTube Short). NOT posted.
+- REEL VERSION: c101_09_cia_triad_bakery_heist (35 s IG, 35.6 s YT), reels/2026-12-25/. Theme: storybook. Shots: bakery_reel.js. Story: pipeline/film/stories_c101_09.py. Caption, fact-check and legal check: cyber101/2026-12-25-cia-triad/reel.md. Transcript checked, covers done, legal check PASS. AD approved Dec 26 IST ("Post it") for Instagram.
+  - [x] Instagram POSTED Dec 25 19:01 UTC (AI label confirmed on, custom cover, question comment posted): https://www.instagram.com/reel/DhYexYDBaKc/
+  - [ ] YouTube Short: NOT posted, needs AD's approval and free quota.
+  - [ ] AD: pin the question comment on the reel.
 - Next is Cyber 101 #10 (reel).
 
 ## 2026-12-25 (chat) reels 74 and 75 (captions: captions/2026-12-25.md, code: pipeline/film/stories_dec25.py)
