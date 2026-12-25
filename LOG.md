@@ -33,6 +33,13 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-25 (chat) Cyber 101 #9: the CIA triad (5-slide carousel)
+
+AD: "Let's post some cyber security basic concepts with the perfect illustration as cyber 101. Start with first topic which beginners or even experts need." Cyber 101 #9 RESERVED.
+- Files: cyber101/2026-12-25-cia-triad/ (01 to 05.jpg, caption.md with fact-check and legal check). Theme: storybook. Scenes: pipeline/film/shots/bakery.js. Code: cyber101/render_09.py (`art` renders scenes and slides, `slides` only the text layer).
+- Engine: storybook now keeps in-scene lettering sharp (material alpha .5 marks it, see pic() in bakery.js).
+Status: RENDERED, legal check PASS, WAITING for AD approval. NOT posted.
+
 ## 2026-12-25 (chat) reels 74 and 75 (captions: captions/2026-12-25.md, code: pipeline/film/stories_dec25.py)
 
 AD: "Post next 2 reels". Numbers 74 and 75 RESERVED by this batch.
