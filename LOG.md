@@ -4,6 +4,17 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## Open items
 
+- [ ] **YOUTUBE CATCH-UP (AD, Dec 25: "Make sure we have everything on both sites").** Audit Dec 25 03:40 UTC: Instagram 89 posts, YouTube 60 (58 Shorts, 2 long). 28 Instagram videos were not on YouTube. The chat that did this audit (reels 74 and 75) runs the uploads daily after 08:00 UTC. Don't upload these from another chat. Quota allows about 5 uploads a day, and new reels use the same quota.
+  - Dec 25, already scheduled: 70, 71, 72 (other chat, 08:05 UTC), 74, 75 (this chat, 09:00 UTC)
+  - Dec 26: 68 (before its Jan 4 deadline), 73, 48, Cyber 101 #5, 45
+  - Dec 27: 43, 40, 38, 37, 36
+  - Dec 28: 39, 42, 44, 41, 47
+  - Dec 29: 12, 11
+  - ON HOLD, AD to decide (India-local under his Dec 22 scope rule, or out of date): 13, 34, 35, 46, 61, 63
+  - Recheck facts on each before upload, most are 1 to 2 weeks old. 47 (Apple 347 fixes) is superseded by the iOS 27.3.1 reel (66).
+  - 11, 12 and 13 have no YouTube thumbnail and were rendered before the Dec 11 header fix (check for the AD · CYBER NEWS header).
+  - Not video, so not on YouTube: 2 carousels from Dec 10 (passkeys, supply chain). Only on YouTube: the long post-quantum explainer.
+
 - [x] Dec 23: AD wants every reel at reel 64's quality with a DIFFERENT THEME each time. Rule in CLAUDE.md (Visual style) and pipeline/film/STYLE.md. 8 themes built: film, comic, blueprint, noir, riso, neon, pixel, woodblock. Last themes used: 61, 62, 63, Cyber 101 #8 and 64 all film, so the next 4 reels must each use a different non-film theme.
 - [ ] AD: say which of the 8 themes to drop, if any (sampler video sent Dec 23, chat).
 
