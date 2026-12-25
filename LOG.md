@@ -5,7 +5,7 @@ Newest first. Update after every render, approval and post, and push straight aw
 ## Open items
 
 - [ ] **YOUTUBE CATCH-UP (AD, Dec 25: "Make sure we have everything on both sites").** Audit Dec 25 03:40 UTC: Instagram 89 posts, YouTube 60 (58 Shorts, 2 long). 28 Instagram videos were not on YouTube. The chat that did this audit (reels 74 and 75) runs the uploads daily after 08:00 UTC. Don't upload these from another chat. Quota allows about 5 uploads a day, and new reels use the same quota.
-  - Dec 25, already scheduled: 70, 71, 72 (other chat, 08:05 UTC), 74, 75 (this chat, 09:00 UTC)
+  - Dec 25 DONE: 70, 71, 72, 74, 75
   - Dec 26: 68 (before its Jan 4 deadline), 73, 48, Cyber 101 #5, 45
   - Dec 27: 43, 40, 38, 37, 36
   - Dec 28: 39, 42, 44, 41, 47
@@ -67,7 +67,10 @@ Status: RENDERED (74: 36 s, 75: 36 s), transcripts checked, covers done, legal c
   - 74 https://www.instagram.com/reel/DhWprD7tIvo/
   - 75 https://www.instagram.com/reel/DhWpxtMSm0s/
 - [ ] AD: pin the 2 Instagram question comments.
-- [ ] YouTube: 74 and 75 APPROVED. This chat uploads them at 09:00 UTC Dec 25, after 70 to 72. Don't upload them from another chat. Quota is ~10,000 units, so 75 may have to wait for Dec 26 08:00 UTC.
+- [x] YouTube POSTED Dec 25 ~09:02 UTC, both with containsSyntheticMedia true, thumbnail and question comment:
+  - 74 https://youtube.com/shorts/fNLjHCfO0ng
+  - 75 https://youtube.com/shorts/tIw6hMntGC4
+- [ ] AD: pin the 2 YouTube question comments.
 - New helper file pipeline/film/kit3.js: cinema materials and lights, import it for any cinema reel instead of copying from ada.js.
 - Booking.com (reel 55) has NOT confirmed AU10TIX was its provider. Don't link them.
 
