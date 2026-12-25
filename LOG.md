@@ -38,7 +38,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD: "Let's post some cyber security basic concepts with the perfect illustration as cyber 101. Start with first topic which beginners or even experts need." Cyber 101 #9 RESERVED.
 - Files: cyber101/2026-12-25-cia-triad/ (01 to 05.jpg, caption.md with fact-check and legal check). Theme: storybook. Scenes: pipeline/film/shots/bakery.js. Code: cyber101/render_09.py (`art` renders scenes and slides, `slides` only the text layer).
 - Engine: storybook now keeps in-scene lettering sharp (material alpha .5 marks it, see pic() in bakery.js).
-Status: RENDERED, legal check PASS, WAITING for AD approval. NOT posted.
+Status: RENDERED, legal check PASS. AD approved Dec 25 ("Post it").
+- [x] Instagram POSTED Dec 25 03:39 UTC (AI label confirmed on, question comment posted, no music): https://www.instagram.com/p/DhW1MWEjRu5/
+- [ ] AD: pin the question comment.
+- Carousels: INSTAGRAM_CREATE_CAROUSEL_CONTAINER with child_image_urls and is_ai_generated works in one call, then INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH.
+- Next is Cyber 101 #10.
 
 ## 2026-12-25 (chat) reels 74 and 75 (captions: captions/2026-12-25.md, code: pipeline/film/stories_dec25.py)
 
