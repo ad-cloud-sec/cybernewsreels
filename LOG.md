@@ -2,6 +2,17 @@
 
 Newest first. Update after every render, approval and post, and push straight away. Both Claude Code and Claude chat read this file.
 
+## Performance analysis, Dec 25 2026 19:00 UTC (findings, not rules until AD agrees)
+
+- YouTube: 12 of the 16 Shorts since Dec 19 stopped at 877 to 1,100 views. Analytics (data to Dec 22): only 20% of views are engaged views (1,314 of 6,573), 88% come from the Shorts feed, and most viewers with a known country are in the US. A 900-view Short is about 160 people who stayed.
+- Retention on the 5 big Shorts checked: roughly half the audience is gone a third of the way in (about 10 s).
+- Instagram, 77 reels since Dec 8: skip rate tracks views (rank correlation -0.6). Under 45% skip: median 131 views, none under 60. 60% or more: median 43, 24 of 41 under 60.
+- Film engine reels (Dec 22 on): median skip 46% (was 69% on Dec 8 to 14), watch 8.4 s (was 5.4 s), 0 of 16 under 60 views.
+- Best reel: 71 (Microsoft read hackers' AI chats, noir): 1,208 views, 9 saves, 14.3 s watch, 37% skip. Also the top recent Short (1.1K).
+- Weakest link is follows: Dec 12 to 25 Instagram reached 5,432 accounts, 7 profile visits, still 24 followers. YouTube 6 subscribers.
+- US daytime posting: no clear effect in the data. Post time is mixed up with style and topic.
+- YouTube Analytics API (youtubeanalytics.googleapis.com/v2/reports, ids=channel==MINE) works through the Composio proxy even when the Data API quota is used up.
+
 ## Open items
 
 - [ ] **YOUTUBE CATCH-UP (AD, Dec 25: "Make sure we have everything on both sites").** Audit Dec 25 03:40 UTC: Instagram 89 posts, YouTube 60 (58 Shorts, 2 long). 28 Instagram videos were not on YouTube. The chat that did this audit (reels 74 and 75) runs the uploads daily after 08:00 UTC. Don't upload these from another chat. Quota allows about 5 uploads a day, and new reels use the same quota.
