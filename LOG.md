@@ -38,8 +38,8 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD: "Post next 2 reels". Numbers 74 and 75 RESERVED by this batch.
 - 74_fake_ai_apps_facebook: fake Muse AI apps in the App Store. Theme: comic. Shots: fakeapps.js
 - 75_id_checker_hacked_coinbase: AU10TIX breach, Coinbase customers notified. Theme: cinema. Shots: idcheck.js
-Status: RENDERED (74: 36 s, 75: 36 s), transcripts checked, covers done, legal check PASS on both. WAITING FOR AD'S APPROVAL of the finished videos, not posted.
-- YouTube: quota resets 08:00 UTC Dec 25. 70 to 72 upload first at 08:05, then 74 and 75 if approved.
+Status: RENDERED (74: 36 s, 75: 36 s), transcripts checked, covers done, legal check PASS on both. AD approved Dec 25 ("Post them"), POSTING to Instagram now from chat.
+- [ ] YouTube: 74 and 75 APPROVED. Upload after 70 to 72 (08:05 UTC Dec 25). Quota is ~10,000 units, so 75 may have to wait for Dec 26 08:00 UTC.
 - New helper file pipeline/film/kit3.js: cinema materials and lights, import it for any cinema reel instead of copying from ada.js.
 - Booking.com (reel 55) has NOT confirmed AU10TIX was its provider. Don't link them.
 
