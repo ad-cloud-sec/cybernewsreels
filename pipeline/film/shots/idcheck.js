@@ -2,6 +2,7 @@
 import {PI,rr,V,M,RB,gold,chrome,ivory,ink,em,mk,fin,floor,txt,plate,gear,sparks,spot,beam,city,human,person,outfit,THREE,Shot,sky,flat,tex,shaft,seed,rnd,cl,lerp,sg,io,out} from '../kit3.js';
 import {thief} from '../kit2.js';
 const lead={cloth:'#2fa39a',legs:'#2c3a66',style:'bun',hair:'#3a2018',skin:'#b87848',shoe:'#f6f2ea',scarf:'#ffb84a'};
+outfit(lead); // top level: renders are split in two processes, so never set this inside a shot
 const face=(bg,c,h,k)=>tex(400,480,(x,w,H)=>{const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,bg);g.addColorStop(1,'#ffffff');x.fillStyle=g;x.fillRect(0,0,w,H);x.fillStyle=h;x.beginPath();if(k)x.ellipse(200,215,112,150,0,0,7);else x.ellipse(200,165,98,96,0,0,7);x.fill();x.fillStyle=c;x.beginPath();x.ellipse(200,200,78,96,0,0,7);x.fill();x.fillRect(168,270,64,70);x.fillStyle=k?'#d8487a':'#2f6ac8';x.beginPath();x.ellipse(200,470,165,135,0,0,7);x.fill();x.fillStyle='#2a1a22';x.beginPath();x.arc(172,200,9,0,7);x.arc(228,200,9,0,7);x.fill();x.lineWidth=7;x.strokeStyle='#2a1a22';x.beginPath();x.arc(200,226,26,.4,2.7);x.stroke()});
 const P=[['#9ad8ff','#b87848','#3a2018',1],['#ffd8a0','#e0b088','#6a3a20',0],['#c8b0ff','#7a4a2c','#1c1418',0],['#a8f0c8','#f0c8a0','#c88a3a',1]];
 // a generic ID card
@@ -10,7 +11,7 @@ const wall=(S,c,z=-4)=>{S.box(24,16,.4,M(c,{roughness:.6}),[0,7,z]);for(let i=0;
 function drawers(S,x0,y0,z,nx,ny,w,h,skip=()=>0){const g=RB(w*.92,h*.88,.3,.04),n=nx*ny,a=S.inst(g,M('#2c4468',{metalness:.5,roughness:.3}),n),k=S.inst(RB(w*.34,.07,.1,.03),gold(),n),D=S.inst(RB(w*.5,h*.22,.03,.01),M('#f3ead6'),n);let i=0;for(let r=0;r<ny;r++)for(let c=0;c<nx;c++,i++){const p=[x0+c*w,y0+r*h,z],q=skip(c,r)?-60:0;a.put(i,[p[0],p[1]+q,p[2]]);k.put(i,[p[0],p[1]-h*.14+q,p[2]+.2]);D.put(i,[p[0],p[1]+h*.18+q,p[2]+.155])}[a,k,D].forEach(m=>m.instanceMatrix.needsUpdate=true)}
 function coins(S,p,n,par){const g=new THREE.CylinderGeometry(.27,.27,.085,32);for(let i=0;i<n;i++)S.add(g,gold(),[p[0]+Math.sin(i*2.3)*.03,p[1]+.045+i*.09,p[2]+Math.cos(i*1.7)*.03],[0,0,0],1,par)}
 export default {
- hook(){outfit(lead);const S=mk('museum',{sunI:1.7,envI:.85,cam:[[1.3,2.5,13],[.2,2.4,11],[0,1.95,0],[0,2.0,0]]});floor(S,'#232a4a');wall(S,'#35407a',-4);
+ hook(){const S=mk('museum',{sunI:1.7,envI:.85,cam:[[1.3,2.5,13],[.2,2.4,11],[0,1.95,0],[0,2.0,0]]});floor(S,'#232a4a');wall(S,'#35407a',-4);
   S.add(RB(3.3,3.5,1.5,.22),M('#2c3c6c',{metalness:.55,roughness:.28}),[.35,1.95,-1.6]);S.add(RB(3.5,.3,1.7,.08),gold(),[.35,.2,-1.6]);S.add(RB(3.5,.24,1.7,.08),gold(),[.35,3.75,-1.6]);S.add(RB(2.6,.22,.2,.06),ink(),[.35,1.32,-.82]);S.add(RB(2.7,.06,.22,.03),em('#5ae0ff',2.2),[.35,1.5,-.82]);
   const lens=S.grp([.35,2.65,-.8]);S.add(new THREE.TorusGeometry(.72,.13,18,60),gold(),[0,0,0],[0,0,0],1,lens);S.cyl(.66,.66,.12,ink(),[0,0,0],[PI/2,0,0],lens,50);const eye=em('#5ae0ff',2.4);S.add(new THREE.TorusGeometry(.4,.05,12,50),eye,[0,0,.1],[0,0,0],1,lens);S.add(new THREE.SphereGeometry(.2,24,18),eye,[0,0,.08],[0,0,0],[1,1,.6],lens);const gl=S.glow('#5ae0ff',4,[.35,2.65,-.5],.35),pl=S.pt('#5ae0ff',16,9,[.35,2.6,.8]);
   const G=[gear(S,.42,12,.07,gold(),[-1.6,3.0,-1.3]),gear(S,.3,10,.06,chrome(),[-1.6,2.12,-1.3]),gear(S,.36,11,.065,gold(),[2.32,2.9,-1.3])];
