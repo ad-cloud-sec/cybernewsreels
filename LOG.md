@@ -35,10 +35,13 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 ## 2026-12-25 (chat) reels 74 and 75 (captions: captions/2026-12-25.md, code: pipeline/film/stories_dec25.py)
 
-AD: "Post next 2 reels" (go-ahead to make them). Numbers 74 and 75 RESERVED by this batch.
-- 74: fake Muse AI apps in the App Store stealing Facebook accounts. Theme: comic.
-- 75: Coinbase vendor breach (KYC data), being verified.
-Status: IN PROGRESS.
+AD: "Post next 2 reels". Numbers 74 and 75 RESERVED by this batch.
+- 74_fake_ai_apps_facebook: fake Muse AI apps in the App Store. Theme: comic. Shots: fakeapps.js
+- 75_id_checker_hacked_coinbase: AU10TIX breach, Coinbase customers notified. Theme: cinema. Shots: idcheck.js
+Status: RENDERED (74: 36 s, 75: 36 s), transcripts checked, covers done, legal check PASS on both. WAITING FOR AD'S APPROVAL of the finished videos, not posted.
+- YouTube: quota resets 08:00 UTC Dec 25. 70 to 72 upload first at 08:05, then 74 and 75 if approved.
+- New helper file pipeline/film/kit3.js: cinema materials and lights, import it for any cinema reel instead of copying from ada.js.
+- Booking.com (reel 55) has NOT confirmed AU10TIX was its provider. Don't link them.
 
 ## 2026-12-24 (chat, late) reel 73, on request: the AI wedding photos are out (captions: captions/2026-12-24-ai-wedding-photos.md, code: pipeline/film/stories_dec24b.py, new shots pipeline/film/shots/lake.js)
 
