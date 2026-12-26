@@ -17,8 +17,13 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 - [ ] **YOUTUBE CATCH-UP (AD, Dec 25: "Make sure we have everything on both sites").** Audit Dec 25 03:40 UTC: Instagram 89 posts, YouTube 60 (58 Shorts, 2 long). 28 Instagram videos were not on YouTube. The chat that did this audit (reels 74 and 75) runs the uploads daily after 08:00 UTC. Don't upload these from another chat. Quota allows about 5 uploads a day, and new reels use the same quota.
   - Dec 25 DONE: 70, 71, 72, 74, 75
-  - Dec 26: 68 (before its Jan 4 deadline), 73, 48, Cyber 101 #5, 45
-  - Dec 27: 43, 40, 38, 37, 36
+  - Dec 26 DONE ~08:32 UTC (AI label, thumbnail, question comment on each, facts rechecked). AD: pin the comments.
+    - 68 https://youtube.com/shorts/X0gPNOrOC9Y
+    - 73 https://youtube.com/shorts/v8fhHoHzoqc
+    - 45 https://youtube.com/shorts/LR-GZgbP3yg
+    - Cyber 101 #5 https://youtube.com/shorts/oSThHHIY5dI
+    - 43 https://youtube.com/shorts/flwFcKZvUHg (description notes the gang's leak site was reported still online)
+  - Dec 27: 48, 40, 38, 37, 36
   - Dec 28: 39, 42, 44, 41, 47
   - Dec 29: 12, 11
   - ON HOLD, AD to decide (India-local under his Dec 22 scope rule, or out of date): 13, 34, 35, 46, 61, 63
