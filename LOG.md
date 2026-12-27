@@ -29,7 +29,7 @@ Newest first. Update after every render, approval and post, and push straight aw
     - 38 https://youtube.com/shorts/yGSXSecBu38 (note: Mailbird now says 4.39.2 or later, the Instagram caption still says 4.39.1)
     - 37 https://youtube.com/shorts/0k3nuEY5mek
     - 36 https://youtube.com/shorts/d6qztFtft_A
-  - Dec 28: 39, 42, 44, 41, 47
+  - Dec 28: new reels 76, 77, 78 go FIRST (AD approved, another chat, 08:05 UTC). Then 39, 42, 44, 41, 47 as far as the quota goes, rest to the next day.
   - Dec 29: 12, 11, 13, 35, 46
   - Dec 30: 34, 61, 63
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
@@ -73,9 +73,13 @@ AD: "Post today's reels" (go-ahead for today's batch, nothing was rendered yet, 
 - 76_coinbase_christmas_heist: deposit bug used to take Coinbase's own cash, Dec 25. Theme: pixel. Shots: vault.js
 - 77_linux_backdoor_one_year: anacron root backdoor, CVE-2026-159651. Theme: neon. Shots: backdoor.js
 - 78_nz_police_system_hacked: NZ Police vendor system, Christmas Eve. Theme: noir. Shots: police.js
-Status: RENDERED (76: 34 s, 77: 32 s, 78: 30 s), transcripts checked, covers done, legal check PASS on all 3. AD approved Dec 27 ("Post them"): Instagram now, YouTube Dec 28 ahead of the catch-up group. POSTING to Instagram now from this chat.
-- [ ] Instagram: post after AD approves (covers, AI label, question comments).
-- [ ] YouTube: needs AD's approval too. Today's quota went on the catch-up, so Dec 28 08:00 UTC at the earliest, sharing the quota with that day's catch-up group.
+Status: RENDERED (76: 34 s, 77: 32 s, 78: 30 s), transcripts checked, covers done, legal check PASS on all 3. AD approved Dec 27 ("Post them"): Instagram now, YouTube Dec 28 ahead of the catch-up group.
+- [x] Instagram POSTED Dec 27 17:47 UTC (covers, question comments, AI label confirmed on):
+  - 76 https://www.instagram.com/reel/DhdfyrJC-W4/
+  - 77 https://www.instagram.com/reel/Dhdf1D5hBp_/
+  - 78 https://www.instagram.com/reel/Dhdf1Fazp8A/
+- [ ] AD: pin the 3 Instagram question comments.
+- [ ] YouTube: APPROVED by AD Dec 27, BEFORE the catch-up group. This chat uploads 76, 77, 78 on Dec 28 at 08:05 UTC. Catch-up chat (08:30 UTC): use only the quota that is left after these three, and move the rest to the next day.
 - 78 is re-encoded at max 14 Mbps (noir grain, GitHub 100 MB limit).
 - Themes used: pixel, neon, noir. Next reels: avoid those three and storybook.
 - Sweep Dec 27, seen but skipped: Ivanti cloud ITSM offline (strong, spare for the next batch), PaperCut AI-built attacks (fix due Dec 28, better after it ships), Lowe's and PartyLine card skimmers (Lowe's scope unconfirmed, 10+ days old), Supre and Nexi card theft (smaller, regional), Rogers and Yonsei (not verified yet), EU agencies warning (NemesIIS already covered), Bank of Maharashtra and Central Bank fraud (India-local). Viral claims pass: no fresh qualifying claim found, no Fact Check today.
