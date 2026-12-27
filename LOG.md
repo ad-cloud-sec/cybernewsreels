@@ -67,6 +67,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-27 (chat) reels 76 to 78 (captions: captions/2026-12-27.md, code: pipeline/film/stories_dec27.py)
+
+AD: "Post today's reels" (go-ahead for today's batch, nothing was rendered yet, so AD sees the videos before anything is posted). Numbers 76 to 78 RESERVED by this batch.
+- 76_coinbase_christmas_heist: deposit bug used to take Coinbase's own cash, Dec 25. Theme: pixel. Shots: vault.js
+- 77_linux_backdoor_one_year: anacron root backdoor, CVE-2026-159651. Theme: neon. Shots: backdoor.js
+- 78_nz_police_system_hacked: NZ Police vendor system, Christmas Eve. Theme: noir. Shots: police.js
+Status: IN PROGRESS.
+- Sweep Dec 27, seen but skipped: Ivanti cloud ITSM offline (strong, spare for the next batch), PaperCut AI-built attacks (fix due Dec 28, better after it ships), Lowe's and PartyLine card skimmers (Lowe's scope unconfirmed, 10+ days old), Supre and Nexi card theft (smaller, regional), Rogers and Yonsei (not verified yet), EU agencies warning (NemesIIS already covered), Bank of Maharashtra and Central Bank fraud (India-local). Viral claims pass: no fresh qualifying claim found, no Fact Check today.
+
 ## 2026-12-25 (chat) Cyber 101 #9: the CIA triad (5-slide carousel)
 
 AD: "Let's post some cyber security basic concepts with the perfect illustration as cyber 101. Start with first topic which beginners or even experts need." Cyber 101 #9 RESERVED.
