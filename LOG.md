@@ -73,7 +73,9 @@ AD: "Post the next 1 reel, 1 cyber 101 basic topic, 1 fact check" (nothing was r
 - 79_vodafone_customer_breach: confirmed Dec 27. Theme: riso. Shots: phoneshop.js
 - 80_ai_pin_thumbs_fact_check: FACT CHECK #6, "AI can steal your PIN by watching your thumbs". Theme: comic. Shots: thumbs.js
 - c101_10_what_is_a_vpn: Cyber 101 #10. Theme: film. Shots: tunnel.js
-Status: IN PROGRESS.
+Status: RENDERED (79: 32 s, 80: 31 s, c101_10: 33 s), transcripts checked, covers done, legal check PASS on all 3. AD approved Dec 27 ("Post them", sent while the final checks were running). POSTING to Instagram now from this chat.
+- [ ] YouTube: NOT approved yet for these three. Dec 28 quota is already taken by 76 to 78 and the catch-up.
+- Themes used: riso, comic, film. Next fact check is #7, next Cyber 101 is #11.
 - Sweep Dec 27 18:10 UTC, seen but skipped: Rogers breach (same type of story as Vodafone, same week, smaller region), Ivanti cloud ITSM still offline (spare), WA Sync WhatsApp Web malware (strong spare, consumer and small business). Viral claims skipped: "banks shut down in 96 hours" (deadline passed Dec 21, same account as Fact Check #1), "saying hello clones your voice" (evergreen spare), peace sign fingerprints (old).
 
 ## 2026-12-27 (chat) reels 76 to 78 (captions: captions/2026-12-27.md, code: pipeline/film/stories_dec27.py)
