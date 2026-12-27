@@ -67,6 +67,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-27 (chat, second batch) reels 79, 80 + Cyber 101 #10 (captions: captions/2026-12-27-batch2.md, code: pipeline/film/stories_dec27b.py)
+
+AD: "Post the next 1 reel, 1 cyber 101 basic topic, 1 fact check" (nothing was rendered yet, so AD sees the videos before anything is posted). Numbers 79, 80 and Cyber 101 #10 RESERVED by this batch.
+- 79_vodafone_customer_breach: confirmed Dec 27. Theme: riso. Shots: phoneshop.js
+- 80_ai_pin_thumbs_fact_check: FACT CHECK #6, "AI can steal your PIN by watching your thumbs". Theme: comic. Shots: thumbs.js
+- c101_10_what_is_a_vpn: Cyber 101 #10. Theme: film. Shots: tunnel.js
+Status: IN PROGRESS.
+- Sweep Dec 27 18:10 UTC, seen but skipped: Rogers breach (same type of story as Vodafone, same week, smaller region), Ivanti cloud ITSM still offline (spare), WA Sync WhatsApp Web malware (strong spare, consumer and small business). Viral claims skipped: "banks shut down in 96 hours" (deadline passed Dec 21, same account as Fact Check #1), "saying hello clones your voice" (evergreen spare), peace sign fingerprints (old).
+
 ## 2026-12-27 (chat) reels 76 to 78 (captions: captions/2026-12-27.md, code: pipeline/film/stories_dec27.py)
 
 AD: "Post today's reels" (go-ahead for today's batch, nothing was rendered yet, so AD sees the videos before anything is posted). Numbers 76 to 78 RESERVED by this batch.
