@@ -73,7 +73,7 @@ AD: "Post today's reels" (go-ahead for today's batch, nothing was rendered yet, 
 - 76_coinbase_christmas_heist: deposit bug used to take Coinbase's own cash, Dec 25. Theme: pixel. Shots: vault.js
 - 77_linux_backdoor_one_year: anacron root backdoor, CVE-2026-159651. Theme: neon. Shots: backdoor.js
 - 78_nz_police_system_hacked: NZ Police vendor system, Christmas Eve. Theme: noir. Shots: police.js
-Status: RENDERED (76: 34 s, 77: 32 s, 78: 30 s), transcripts checked, covers done, legal check PASS on all 3. NOT POSTED, waiting for AD's approval in the Dec 27 chat.
+Status: RENDERED (76: 34 s, 77: 32 s, 78: 30 s), transcripts checked, covers done, legal check PASS on all 3. AD approved Dec 27 ("Post them"): Instagram now, YouTube Dec 28 ahead of the catch-up group. POSTING to Instagram now from this chat.
 - [ ] Instagram: post after AD approves (covers, AI label, question comments).
 - [ ] YouTube: needs AD's approval too. Today's quota went on the catch-up, so Dec 28 08:00 UTC at the earliest, sharing the quota with that day's catch-up group.
 - 78 is re-encoded at max 14 Mbps (noir grain, GitHub 100 MB limit).
