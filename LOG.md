@@ -23,7 +23,12 @@ Newest first. Update after every render, approval and post, and push straight aw
     - 45 https://youtube.com/shorts/LR-GZgbP3yg
     - Cyber 101 #5 https://youtube.com/shorts/oSThHHIY5dI
     - 43 https://youtube.com/shorts/flwFcKZvUHg (description notes the gang's leak site was reported still online)
-  - Dec 27: 48, 40, 38, 37, 36
+  - Dec 27 DONE ~08:35 UTC (AI label, thumbnail, question comment on each, facts rechecked, dated notes added to the descriptions). AD: pin the comments.
+    - 48 https://youtube.com/shorts/TAtTqvog_Uo (note: 0.18.2 on GitHub and Docker also carried the malware)
+    - 40 https://youtube.com/shorts/yS366AYGeHg
+    - 38 https://youtube.com/shorts/yGSXSecBu38 (note: Mailbird now says 4.39.2 or later, the Instagram caption still says 4.39.1)
+    - 37 https://youtube.com/shorts/0k3nuEY5mek
+    - 36 https://youtube.com/shorts/d6qztFtft_A
   - Dec 28: 39, 42, 44, 41, 47
   - Dec 29: 12, 11
   - ON HOLD, AD to decide (India-local under his Dec 22 scope rule, or out of date): 13, 34, 35, 46, 61, 63
