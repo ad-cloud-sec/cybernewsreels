@@ -29,7 +29,7 @@ Newest first. Update after every render, approval and post, and push straight aw
     - 38 https://youtube.com/shorts/yGSXSecBu38 (note: Mailbird now says 4.39.2 or later, the Instagram caption still says 4.39.1)
     - 37 https://youtube.com/shorts/0k3nuEY5mek
     - 36 https://youtube.com/shorts/d6qztFtft_A
-  - Dec 28: new reels 76, 77, 78 go FIRST (AD approved, another chat, 08:05 UTC). Then 39, 42, 44, 41, 47 as far as the quota goes, rest to the next day.
+  - Dec 28: new reels 76, 77, 78 DONE ~08:10 UTC (another chat, 3 uploads of the day's quota used). Next 39, 42, 44, 41, 47 as far as the quota goes, rest to the next day.
   - Dec 29: 12, 11, 13, 35, 46
   - Dec 30: 34, 61, 63
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
@@ -95,7 +95,11 @@ Status: RENDERED (76: 34 s, 77: 32 s, 78: 30 s), transcripts checked, covers don
   - 77 https://www.instagram.com/reel/Dhdf1D5hBp_/
   - 78 https://www.instagram.com/reel/Dhdf1Fazp8A/
 - [ ] AD: pin the 3 Instagram question comments.
-- [ ] YouTube: APPROVED by AD Dec 27, BEFORE the catch-up group. This chat uploads 76, 77, 78 on Dec 28 at 08:05 UTC. Catch-up chat (08:30 UTC): use only the quota that is left after these three, and move the rest to the next day.
+- [x] YouTube POSTED Dec 28 ~08:10 UTC (facts rechecked, dated notes in the descriptions, thumbnails, question comments, AI disclosure sent as true):
+  - 76 https://youtube.com/shorts/Wrt4y3O7lR8
+  - 77 https://youtube.com/shorts/NwZF6wuBu3o
+  - 78 https://youtube.com/shorts/RgX-nEHkV3c
+- [ ] AD: pin the 3 YouTube question comments.
 - 78 is re-encoded at max 14 Mbps (noir grain, GitHub 100 MB limit).
 - Themes used: pixel, neon, noir. Next reels: avoid those three and storybook.
 - Sweep Dec 27, seen but skipped: Ivanti cloud ITSM offline (strong, spare for the next batch), PaperCut AI-built attacks (fix due Dec 28, better after it ships), Lowe's and PartyLine card skimmers (Lowe's scope unconfirmed, 10+ days old), Supre and Nexi card theft (smaller, regional), Rogers and Yonsei (not verified yet), EU agencies warning (NemesIIS already covered), Bank of Maharashtra and Central Bank fraud (India-local). Viral claims pass: no fresh qualifying claim found, no Fact Check today.
