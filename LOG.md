@@ -29,9 +29,14 @@ Newest first. Update after every render, approval and post, and push straight aw
     - 38 https://youtube.com/shorts/yGSXSecBu38 (note: Mailbird now says 4.39.2 or later, the Instagram caption still says 4.39.1)
     - 37 https://youtube.com/shorts/0k3nuEY5mek
     - 36 https://youtube.com/shorts/d6qztFtft_A
-  - Dec 28: new reels 76, 77, 78 DONE ~08:10 UTC (another chat, 3 uploads of the day's quota used). Next 39, 42, 44, 41, 47 as far as the quota goes, rest to the next day.
-  - Dec 29: 12, 11, 13, 35, 46
-  - Dec 30: 34, 61, 63
+  - Dec 28 DONE: new reels 76, 77, 78 (another chat, ~08:10 UTC) plus 39 and 42 (~08:35 UTC). That is the 5 a day limit. 39 and 42 have the AI label, thumbnail and question comment, facts rechecked. AD: pin the comments.
+    - 39 https://youtube.com/shorts/R3RosJ699kw (note: Russia rejects the accusation)
+    - 42 https://youtube.com/shorts/8SSTwZthkdo (note: 12,000 is the ministry's Dec 14 estimate)
+  - Dec 29: 44, 41, 47, 12, 11
+  - Dec 30: 13, 35, 46, 34, 61
+  - Dec 31: 63
+  - Notes for the next upload: 41 needs a dated note (ANA member services partly resumed Dec 14, ANA said no personal data leaked in that incident, domestic cargo booking was still stopped on Dec 15, recheck if it is back. The Dec 24 ANA overseas tours breach, about 24,800 customers, is a separate incident). 44: recheck if SSA has reconnected the states. 47: iOS 27.3.1 (Dec 21) is newer.
+  - Any new reel approved for YouTube uses the same 5 slots, so the queue slips by that many.
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
   - Dec 25 19:00 UTC (another chat): AD asked again ("Post all the remaining videos on YouTube which are ther in Instagram but not in YouTube"). This is his YouTube approval for the queue above, including 68 and 73, which were marked Instagram only. Nothing uploaded: quota is used up until Dec 26 08:00 UTC (even list calls return 403). No new Instagram videos since the audit, so 17 queued + 6 on hold are left. The same chat keeps the uploads (next run Dec 26 08:30 UTC). ON HOLD reels asked again, they stay on hold until he answers.
   - Recheck facts on each before upload, most are 1 to 2 weeks old. 47 (Apple 347 fixes) is superseded by the iOS 27.3.1 reel (66).
