@@ -82,8 +82,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 AD saw the script on Dec 28 and said "Post it" on Dec 30. Nothing was rendered yet, so AD sees the video before anything is posted. Number 85 RESERVED.
 - 85_first_hack_1903_magician. Theme: film. Shots: marconi.js
-Status: RENDERED (39.0 s IG, 39.5 s YT), transcript checked, covers done, legal check PASS. WAITING for AD's approval of the finished video. NOT posted.
-- YouTube: ask AD. The Dec 30 slots are already planned for the catch-up queue (13, 35, 46, 34, 61).
+Status: RENDERED (39.0 s IG, 39.5 s YT), transcript checked, covers done, legal check PASS. AD approved the finished video Dec 30 ("Post it rn").
+- [x] Instagram POSTED Dec 30 03:30 UTC (cover, question comment, AI label confirmed on): https://www.instagram.com/reel/DhjsNJgoLUy/
+- [ ] AD: pin the Instagram question comment.
+- [ ] YouTube: NOT approved yet. File, thumbnail and title are ready. Would go after the catch-up queue unless AD says otherwise.
+- Theme used: film.
 - No cape on the magician, because of the no-cloak rule.
 
 ## 2026-12-30 (chat) reels 81 to 84 (captions: captions/2026-12-30.md, code: pipeline/film/stories_dec30.py)
