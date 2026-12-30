@@ -44,6 +44,7 @@ Newest first. Update after every render, approval and post, and push straight aw
     - Cyber 101 #9 https://youtube.com/shorts/XRNbuk7ZFcE
     - Cyber 101 #10 https://youtube.com/shorts/TlLk217VOT0
     - 13 https://youtube.com/shorts/d_Xeh6Fqkuk (note at the top: the Haryana fraud is a separate case, reports don't say it used AI. The Instagram caption doesn't say this)
+  - Jan 1: 85, approved by AD Dec 30 to go after this queue. The reel 85 chat uploads it, so leave it one slot. It does NOT jump ahead of the Dec 31 group.
   - Dec 31: 35, 46, 34, 61, 63 (last ones). If AD approves any of 81 to 86 for YouTube, those go first and these slip.
   - 13 still needs a YouTube thumbnail (pattern: pipeline/covers_dec10_yt.py). The AD · CYBER NEWS header is fine on 11 and 12.
   - Any new reel approved for YouTube uses the same 5 slots, so the queue slips by that many.
@@ -98,7 +99,7 @@ AD saw the script on Dec 28 and said "Post it" on Dec 30. Nothing was rendered y
 Status: RENDERED (39.0 s IG, 39.5 s YT), transcript checked, covers done, legal check PASS. AD approved the finished video Dec 30 ("Post it rn").
 - [x] Instagram POSTED Dec 30 03:30 UTC (cover, question comment, AI label confirmed on): https://www.instagram.com/reel/DhjsNJgoLUy/
 - [ ] AD: pin the Instagram question comment.
-- [ ] YouTube: NOT approved yet. File, thumbnail and title are ready. Would go after the catch-up queue unless AD says otherwise.
+- [ ] YouTube: APPROVED by AD Dec 30, to go AFTER the catch-up queue (not ahead of it). The reel 85 chat uploads it Jan 1, 09:00 UTC. Don't upload it from another chat.
 - Theme used: film.
 - No cape on the magician, because of the no-cloak rule.
 
