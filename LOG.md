@@ -89,11 +89,15 @@ Status: RENDERED (39.0 s IG, 39.5 s YT), transcript checked, covers done, legal 
 ## 2026-12-30 (chat) reels 81 to 84 (captions: captions/2026-12-30.md, code: pipeline/film/stories_dec30.py)
 
 AD: "Post today's reels. There are many big stories" (nothing was rendered yet, so AD sees the videos before anything is posted). Numbers 81 to 84 RESERVED by this batch.
-- 81_google_gemini_code_stolen: confirmed by Google and Alphabet's SEC filing, Dec 29. Theme: cinema
-- 82_wyoming_cyber_emergency: state of emergency, Dec 28. Theme: woodblock
-- 83_claude_hidden_device_check: Anthropic removed it and apologised, Dec 29. Theme: neon
-- 84_blackboard_global_outage: confirmed Dec 27. Theme: storybook
-Status: IN PROGRESS
+- 81_google_gemini_code_stolen: confirmed by Google and Alphabet's SEC filing, Dec 29. Theme: cinema. Shots: gemcore.js
+- 82_wyoming_cyber_emergency: state of emergency, Dec 28. Theme: woodblock. Shots: wyoming.js
+- 83_claude_hidden_device_check: Anthropic removed it and apologised, Dec 29. Theme: neon. Shots: fingerprint.js
+- 84_blackboard_global_outage: confirmed Dec 27. Theme: storybook. Shots: campus.js
+Status: RENDERED (81: 32 s, 82: 32 s, 83: 33 s, 84: 34 s), transcripts checked, covers done, legal check PASS on all 4. WAITING FOR AD'S APPROVAL, nothing posted.
+- 83 is about Anthropic and is made with Claude: disclosed in the caption, AD asked to read it himself.
+- YouTube: not approved yet. The Dec 30 slots belong to the catch-up queue (13, 35, 46, 34, 61), 5 uploads a day.
+- Themes used: cinema, woodblock, neon, storybook. Next fact check is #7, next Cyber 101 is #11.
+- Sweep (picked and skipped) is at the end of the captions file. Best spares: Singapore Pools, Quest Diagnostics, Mistral AI.
 
 ## 2026-12-27 (chat, second batch) reels 79, 80 + Cyber 101 #10 (captions: captions/2026-12-27-batch2.md, code: pipeline/film/stories_dec27b.py)
 
