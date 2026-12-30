@@ -44,7 +44,7 @@ Newest first. Update after every render, approval and post, and push straight aw
     - Cyber 101 #9 https://youtube.com/shorts/XRNbuk7ZFcE
     - Cyber 101 #10 https://youtube.com/shorts/TlLk217VOT0
     - 13 https://youtube.com/shorts/d_Xeh6Fqkuk (note at the top: the Haryana fraud is a separate case, reports don't say it used AI. The Instagram caption doesn't say this)
-  - Dec 31 (run at 08:30 UTC): 81, 82, 83, 84, 35. AD said yes on Dec 30 to 81 to 85 on YouTube ahead of the older ones. 85 stays on Jan 1, because he also told the reel 85 chat to post it after the queue, and that chat uploads it. This was YouTube only: 81 to 84 still need his yes for Instagram.
+  - Dec 31 (run at 08:30 UTC): 81, 82, 83, 84, 35. **CHANGED Dec 30 10:30 UTC: pull first, 82 has a corrected video (wrong state sign) and 83 is ON HOLD until its entry below says AD approved the new version.** AD said yes on Dec 30 to 81 to 85 on YouTube ahead of the older ones. 85 stays on Jan 1, because he also told the reel 85 chat to post it after the queue, and that chat uploads it. This was YouTube only: 81 to 84 still need his yes for Instagram.
     - Prechecked Dec 30 10:20 UTC: transcripts match, facts hold. Recheck 81, 82 and 84 for news before upload.
     - 83: caption now says the data is deleted "except where the law requires it to keep some" (The Decoder, The Next Web). The video only says it's deleting the data, so keep that line in the description.
     - 85: use the YouTube title "The first known public hack was in 1903, by a magician #Shorts" (adds "known", to match the video).
@@ -116,9 +116,13 @@ AD: "Post today's reels. There are many big stories" (nothing was rendered yet, 
 - 82_wyoming_cyber_emergency: state of emergency, Dec 28. Theme: woodblock. Shots: wyoming.js
 - 83_claude_hidden_device_check: Anthropic removed it and apologised, Dec 29. Theme: neon. Shots: fingerprint.js
 - 84_blackboard_global_outage: confirmed Dec 27. Theme: storybook. Shots: campus.js
-Status: RENDERED (81: 32 s, 82: 32 s, 83: 33 s, 84: 34 s), transcripts checked, covers done, legal check PASS on all 4. WAITING FOR AD'S APPROVAL, nothing posted.
+Status: AD approved all 4 on Dec 30 ("Yes": Instagram now, YouTube tomorrow).
+- [x] 81 Instagram POSTED Dec 30 10:21 UTC (cover, question comment, AI label on): https://www.instagram.com/reel/DhkbNj3NAjb/
+- [x] 84 Instagram POSTED Dec 30 10:22 UTC (cover, question comment, AI label on): https://www.instagram.com/reel/DhkbUe_iz0B/
+- [ ] 82 CORRECTION in progress: the sign said RHODE ISLAND. ABC's first line listed it, but only its courts were hit. The states before Wyoming are Maryland, Missouri, Kansas. Re-rendering, then posting under AD's approval.
+- [ ] 83 HELD: on Dec 30 a developer said the updated app still has two other device checks (Sift, Glistening Summit), no answer from Anthropic yet. New ending drafted, needs AD's OK because the script changed.
+- [ ] YouTube: approved, uploaded Dec 31 08:30 UTC by the catch-up chat, not this one. Use the NEW 82 file. Do NOT upload 83 until AD approves its new version here.
 - 83 is about Anthropic and is made with Claude: disclosed in the caption, AD asked to read it himself.
-- YouTube: approved Dec 30 (81 to 84), set for Dec 31. Instagram: still waiting for AD.
 - Themes used: cinema, woodblock, neon, storybook. Next fact check is #7, next Cyber 101 is #11.
 - Sweep (picked and skipped) is at the end of the captions file. Best spares: Singapore Pools, Quest Diagnostics, Mistral AI.
 

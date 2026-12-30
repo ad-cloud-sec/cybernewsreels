@@ -22,16 +22,17 @@ STORIES = {
    S("Several state websites went dark. And the National Guard was called in to help.", beat="dark+guard", impact=.25),
    S("It's now the fourth state to declare an emergency over attacks like these.", beat="states", impact=.45),
    S("Live there? Check that a link ends in why-oh dot gov, before you click.", "Live there? Check that a link ends in wyo.gov, before you click.", "link", impact=.45)]),
- "claude": dict(slug="83_claude_hidden_device_check", set="fingerprint", theme="neon", mood="dark", pill=["CONFIRMED BY ANTHROPIC", Y],
-  source="SOURCES: ANTHROPIC HELP CENTER · CYBERSCOOP · BLEEPINGCOMPUTER · ENGADGET · MACRUMORS (DEC 29, 2026) · ILLUSTRATION",
-  keywords=r"Claude|hidden|checking|computers|serial|security|VPN|130|Anthropic|fake|ten|10%|chats|further|sorry|deleting|update", segments=[
+ "claude": dict(slug="83_claude_hidden_device_check", set="fingerprint", theme="neon", mood="dark", pill=["AS OF DEC 30", Y],
+  source="SOURCES: ANTHROPIC HELP CENTER · CYBERSCOOP · BLEEPINGCOMPUTER · ENGADGET · PANEWS (DEC 28 TO 30, 2026) · ILLUSTRATION",
+  keywords=r"Claude|hidden|checking|computers|serial|security|VPN|130|Anthropic|fake|ten|10%|chats|further|sorry|deleting|two|yet|update", segments=[
    S("The Claude app was quietly checking some people's computers. Then users found the hidden code.", beat="hook", ov=[H(["CLAUDE'S APP HAD A", W, 100], ["HIDDEN CHECK", Y, 150], y=245, at=.0)], impact=.6),
    S("It collected things like serial numbers, security settings, and whether you use a V.P.N.", "It collected things like serial numbers, security settings, and whether you use a VPN.", "scan"),
    S("Researchers counted more than a hundred and thirty data points it could gather.", "Researchers counted more than 130 data points it could gather.", "count", impact=.45),
    S("Anthropic, which makes Claude, says it was a test to catch fake accounts, on fewer than ten percent of personal desktop users.", "Anthropic, which makes Claude, says it was a test to catch fake accounts, on fewer than 10% of personal desktop users.", "fakes"),
    S("It says no chats were read. But it admits the code could have reached further than it needed to.", beat="reach", impact=.55),
-   S("Now it has said sorry, ended the test, and says it's deleting the data.", beat="shred"),
-   S("Got the desktop app? Update it, to remove the leftover code.", beat="update", impact=.4)]),
+   S("It has said sorry, ended the test, and says it's deleting the data.", beat="shred"),
+   S("But a developer now says the updated app still has two other device checks. Anthropic hasn't answered that yet.", beat="more", impact=.35),
+   S("For now, update the app, and check what it's allowed to see.", beat="update", impact=.4)]),
  "blackboard": dict(slug="84_blackboard_global_outage", set="campus", theme="storybook", mood="sea", pill=["CONFIRMED BY BLACKBOARD", Y],
   source="SOURCES: BLACKBOARD STATEMENT TO CUSTOMERS · TECHRADAR · ITDAILY · BLEEPINGCOMPUTER (DEC 27 TO 29, 2026) · ILLUSTRATION",
   keywords=r"locked|Blackboard|break-in|lessons|grades|exams|26|intruders|offline|everywhere|one|login|35|January|back|data|fake|emails", segments=[
