@@ -44,12 +44,11 @@ Newest first. Update after every render, approval and post, and push straight aw
     - Cyber 101 #9 https://youtube.com/shorts/XRNbuk7ZFcE
     - Cyber 101 #10 https://youtube.com/shorts/TlLk217VOT0
     - 13 https://youtube.com/shorts/d_Xeh6Fqkuk (note at the top: the Haryana fraud is a separate case, reports don't say it used AI. The Instagram caption doesn't say this)
-  - Jan 1: 85, approved by AD Dec 30 to go after this queue. The reel 85 chat uploads it, so leave it one slot. It does NOT jump ahead of the Dec 31 group.
-  - Dec 31 (run at 08:30 UTC): 81, 82, 83, 84, 85. AD said yes to YouTube for all five on Dec 30, ahead of the older ones. This was YouTube only: 81 to 84 still need his yes for Instagram.
+  - Dec 31 (run at 08:30 UTC): 81, 82, 83, 84, 35. AD said yes on Dec 30 to 81 to 85 on YouTube ahead of the older ones. 85 stays on Jan 1, because he also told the reel 85 chat to post it after the queue, and that chat uploads it. This was YouTube only: 81 to 84 still need his yes for Instagram.
     - Prechecked Dec 30 10:20 UTC: transcripts match, facts hold. Recheck 81, 82 and 84 for news before upload.
     - 83: caption now says the data is deleted "except where the law requires it to keep some" (The Decoder, The Next Web). The video only says it's deleting the data, so keep that line in the description.
     - 85: use the YouTube title "The first known public hack was in 1903, by a magician #Shorts" (adds "known", to match the video).
-  - Jan 1: 35, 46, 34, 61, 63 (last ones). 86 is not approved for YouTube.
+  - Jan 1: 46, 34, 61, 63 at 08:30 UTC (last ones), then 85 at 09:00 UTC by the reel 85 chat. That is all 5 slots. 86 is not approved for YouTube.
   - 13 still needs a YouTube thumbnail (pattern: pipeline/covers_dec10_yt.py). The AD · CYBER NEWS header is fine on 11 and 12.
   - Any new reel approved for YouTube uses the same 5 slots, so the queue slips by that many.
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
