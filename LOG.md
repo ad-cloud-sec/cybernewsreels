@@ -45,7 +45,11 @@ Newest first. Update after every render, approval and post, and push straight aw
     - Cyber 101 #10 https://youtube.com/shorts/TlLk217VOT0
     - 13 https://youtube.com/shorts/d_Xeh6Fqkuk (note at the top: the Haryana fraud is a separate case, reports don't say it used AI. The Instagram caption doesn't say this)
   - Jan 1: 85, approved by AD Dec 30 to go after this queue. The reel 85 chat uploads it, so leave it one slot. It does NOT jump ahead of the Dec 31 group.
-  - Dec 31: 35, 46, 34, 61, 63 (last ones). If AD approves any of 81 to 86 for YouTube, those go first and these slip.
+  - Dec 31 (run at 08:30 UTC): 81, 82, 83, 84, 85. AD said yes to YouTube for all five on Dec 30, ahead of the older ones. This was YouTube only: 81 to 84 still need his yes for Instagram.
+    - Prechecked Dec 30 10:20 UTC: transcripts match, facts hold. Recheck 81, 82 and 84 for news before upload.
+    - 83: caption now says the data is deleted "except where the law requires it to keep some" (The Decoder, The Next Web). The video only says it's deleting the data, so keep that line in the description.
+    - 85: use the YouTube title "The first known public hack was in 1903, by a magician #Shorts" (adds "known", to match the video).
+  - Jan 1: 35, 46, 34, 61, 63 (last ones). 86 is not approved for YouTube.
   - 13 still needs a YouTube thumbnail (pattern: pipeline/covers_dec10_yt.py). The AD · CYBER NEWS header is fine on 11 and 12.
   - Any new reel approved for YouTube uses the same 5 slots, so the queue slips by that many.
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
@@ -112,7 +116,7 @@ AD: "Post today's reels. There are many big stories" (nothing was rendered yet, 
 - 84_blackboard_global_outage: confirmed Dec 27. Theme: storybook. Shots: campus.js
 Status: RENDERED (81: 32 s, 82: 32 s, 83: 33 s, 84: 34 s), transcripts checked, covers done, legal check PASS on all 4. WAITING FOR AD'S APPROVAL, nothing posted.
 - 83 is about Anthropic and is made with Claude: disclosed in the caption, AD asked to read it himself.
-- YouTube: not approved yet. The Dec 30 slots belong to the catch-up queue (13, 35, 46, 34, 61), 5 uploads a day.
+- YouTube: approved Dec 30 (81 to 84), set for Dec 31. Instagram: still waiting for AD.
 - Themes used: cinema, woodblock, neon, storybook. Next fact check is #7, next Cyber 101 is #11.
 - Sweep (picked and skipped) is at the end of the captions file. Best spares: Singapore Pools, Quest Diagnostics, Mistral AI.
 
