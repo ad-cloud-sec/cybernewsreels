@@ -90,9 +90,12 @@ Newest first. Update after every render, approval and post, and push straight aw
 
 AD saw the script on Dec 28 and said "Post it" on Dec 30. Nothing was rendered yet, so AD sees the video before anything is posted. Number 86 RESERVED (first built as 81, renumbered after the other chat took 81 to 85).
 - 86_hacked_in_1834: the 1834 French telegraph hack. Theme: storybook. Shots: semaphore.js
-Status: RENDERED (34.4 s IG, 35 s YT), transcript checked, covers done, legal check PASS. WAITING FOR AD'S FINAL YES, not posted.
-- Overlaps with reel 85 (1903 hack, posted today), so the caption is written as its prequel. Suggested gap: 2 to 3 days.
-- Same theme as reel 84 (storybook, not posted yet). Don't post the two back to back.
+Status: RENDERED (34.4 s IG, 35 s YT), transcript checked, covers done, legal check PASS. AD approved the finished video Dec 30 ("Yes", taken as post now).
+- [x] Instagram POSTED Dec 30 10:20 UTC (cover, question comment, AI label confirmed on): https://www.instagram.com/reel/DhkbGTCBKgN/
+- [ ] AD: pin the Instagram question comment.
+- Caption is written as the prequel to reel 85 (1903 hack).
+- Theme used: storybook.
+- Same theme as reel 84 (storybook). If 84 isn't posted yet, put another reel between them.
 - YouTube: not approved yet.
 
 ## 2026-12-30 (chat) reel 85, on request: the 1903 Marconi hack (captions: captions/2026-12-30-marconi.md, code: pipeline/film/stories_dec30b.py, new shots pipeline/film/shots/marconi.js)
