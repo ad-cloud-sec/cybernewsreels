@@ -119,7 +119,8 @@ AD: "Post today's reels. There are many big stories" (nothing was rendered yet, 
 Status: AD approved all 4 on Dec 30 ("Yes": Instagram now, YouTube tomorrow).
 - [x] 81 Instagram POSTED Dec 30 10:21 UTC (cover, question comment, AI label on): https://www.instagram.com/reel/DhkbNj3NAjb/
 - [x] 84 Instagram POSTED Dec 30 10:22 UTC (cover, question comment, AI label on): https://www.instagram.com/reel/DhkbUe_iz0B/
-- [ ] 82 CORRECTION in progress: the sign said RHODE ISLAND. ABC's first line listed it, but only its courts were hit. The states before Wyoming are Maryland, Missouri, Kansas. Re-rendering, then posting under AD's approval.
+- [x] 82 Instagram POSTED Dec 30 10:30 UTC (corrected signs: Maryland, Missouri, Kansas, Wyoming; cover, question comment, AI label on): https://www.instagram.com/reel/DhkcSh8BAxQ/. The first version said Rhode Island and was never posted.
+- [ ] AD: pin the question comments on 81, 82 and 84.
 - [ ] 83 HELD: on Dec 30 a developer said the updated app still has two other device checks (Sift, Glistening Summit), no answer from Anthropic yet. New ending drafted, needs AD's OK because the script changed.
 - [ ] YouTube: approved, uploaded Dec 31 08:30 UTC by the catch-up chat, not this one. Use the NEW 82 file. Do NOT upload 83 until AD approves its new version here.
 - 83 is about Anthropic and is made with Claude: disclosed in the caption, AD asked to read it himself.
