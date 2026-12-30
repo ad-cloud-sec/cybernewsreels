@@ -78,6 +78,12 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-30 (chat) reel 85, on request: the 1903 Marconi hack (captions: captions/2026-12-30-marconi.md, code: pipeline/film/stories_dec30b.py, new shots pipeline/film/shots/marconi.js)
+
+AD saw the script on Dec 28 and said "Post it" on Dec 30. Nothing was rendered yet, so AD sees the video before anything is posted. Number 85 RESERVED.
+- 85_first_hack_1903_magician. Theme: film. Shots: marconi.js
+Status: IN PROGRESS
+
 ## 2026-12-30 (chat) reels 81 to 84 (captions: captions/2026-12-30.md, code: pipeline/film/stories_dec30.py)
 
 AD: "Post today's reels. There are many big stories" (nothing was rendered yet, so AD sees the videos before anything is posted). Numbers 81 to 84 RESERVED by this batch.
