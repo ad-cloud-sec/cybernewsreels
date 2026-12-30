@@ -77,6 +77,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2026-12-30 (chat) reels 81 to 84 (captions: captions/2026-12-30.md, code: pipeline/film/stories_dec30.py)
+
+AD: "Post today's reels. There are many big stories" (nothing was rendered yet, so AD sees the videos before anything is posted). Numbers 81 to 84 RESERVED by this batch.
+- 81_google_gemini_code_stolen: confirmed by Google and Alphabet's SEC filing, Dec 29. Theme: cinema
+- 82_wyoming_cyber_emergency: state of emergency, Dec 28. Theme: woodblock
+- 83_claude_hidden_device_check: Anthropic removed it and apologised, Dec 29. Theme: neon
+- 84_blackboard_global_outage: confirmed Dec 27. Theme: storybook
+Status: IN PROGRESS
+
 ## 2026-12-27 (chat, second batch) reels 79, 80 + Cyber 101 #10 (captions: captions/2026-12-27-batch2.md, code: pipeline/film/stories_dec27b.py)
 
 AD: "Post the next 1 reel, 1 cyber 101 basic topic, 1 fact check" (nothing was rendered yet, so AD sees the videos before anything is posted). Numbers 79, 80 and Cyber 101 #10 RESERVED by this batch.
