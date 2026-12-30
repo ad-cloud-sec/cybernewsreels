@@ -16,3 +16,5 @@ def go(slug, t, box, lines, kicker):
     os.remove(os.path.join(OUT, slug + ".jpg"))
 go("11_hashicorp_terraform_breach", 1, (0,420,1080,1028), [("TERRAFORM", WHITE, True), ("CLOUD BREACHED", RED, True)], "HASHICORP CONFIRMED · DEC 9")
 go("12_nemesiis_patched_tuesday_hacked_wednesday", 1, (0,330,1080,938), [("PATCHED TUESDAY", WHITE, True), ("HACKED WEDNESDAY", RED, True)], "WINDOWS WEB SERVERS")
+if len(sys.argv) > 1 and sys.argv[1] == "13":
+    go("13_india_ai_agent_bank_fraud_warning", 1, (0,480,1080,1088), [("INDIA WARNS BANKS", WHITE, True), ("AI AGENT ATTACKS", RED, True)], "HOME MINISTRY ALERT · DEC 2026")
