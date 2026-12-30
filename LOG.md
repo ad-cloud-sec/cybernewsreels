@@ -38,8 +38,9 @@ Newest first. Update after every render, approval and post, and push straight aw
     - 47 https://youtube.com/shorts/x4tpdtKhHYY (note: iOS 27.3.1 is newer)
     - 12 https://youtube.com/shorts/tPifrBT1gXc (note: a second IIS fix, CVE-2026-105519, came Dec 10. The Instagram caption doesn't mention it)
     - 11 https://youtube.com/shorts/JSjUmZfF8Lg (title says Dec 9, note: HCP Terraform restored Dec 15)
-  - Dec 30: 13, 35, 46, 34, 61
-  - Dec 31: 63
+  - Dec 30 (run at 08:30 UTC): 79, 80, Cyber 101 #9 reel, Cyber 101 #10, 13. AD said yes on Dec 30 to putting 79, 80, Cyber 101 #9 and #10 on YouTube ahead of the older ones. That fills all 5 slots. If he approves 81 to 84 for YouTube today, tell him the slots are full and ask which go first.
+    - Prechecked Dec 30 03:10 UTC: transcripts match, facts still hold. 79 note: Vodafone itself has now confirmed fewer than 25,000 customers (BleepingComputer, ISPreview).
+  - Dec 31: 35, 46, 34, 61, 63
   - 13 still needs a YouTube thumbnail (pattern: pipeline/covers_dec10_yt.py). The AD · CYBER NEWS header is fine on 11 and 12.
   - Any new reel approved for YouTube uses the same 5 slots, so the queue slips by that many.
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
