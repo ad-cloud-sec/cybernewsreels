@@ -44,12 +44,15 @@ Newest first. Update after every render, approval and post, and push straight aw
     - Cyber 101 #9 https://youtube.com/shorts/XRNbuk7ZFcE
     - Cyber 101 #10 https://youtube.com/shorts/TlLk217VOT0
     - 13 https://youtube.com/shorts/d_Xeh6Fqkuk (note at the top: the Haryana fraud is a separate case, reports don't say it used AI. The Instagram caption doesn't say this)
-  - Dec 31 (run at 08:30 UTC): 81, 82, 83, 84, 35. **CHANGED Dec 30 10:30 UTC: pull first, 82 has a corrected video (wrong state sign) and 83 is ON HOLD until its entry below says AD approved the new version.** AD said yes on Dec 30 to 81 to 85 on YouTube ahead of the older ones. 85 stays on Jan 1, because he also told the reel 85 chat to post it after the queue, and that chat uploads it. This was YouTube only: 81 to 84 still need his yes for Instagram.
-    - Prechecked Dec 30 10:20 UTC: transcripts match, facts hold. Recheck 81, 82 and 84 for news before upload.
-    - 83: caption now says the data is deleted "except where the law requires it to keep some" (The Decoder, The Next Web). The video only says it's deleting the data, so keep that line in the description.
+  - Dec 31 DONE ~08:35 UTC (AI label, thumbnail, question comment on each, facts rechecked). All 5 slots used. AD: pin the comments.
+    - 81 https://youtube.com/shorts/x-R2MJDsMKI
+    - 82 https://youtube.com/shorts/77N2Bz3sz0M (corrected version)
+    - 84 https://youtube.com/shorts/9FyGioh0e_Y
+    - 35 https://youtube.com/shorts/HTnidSzDBj4
+    - 46 https://youtube.com/shorts/GscYo7R5W4U (took the slot of 83, which is on hold)
+  - Jan 1: 34, 61, 63 at 08:30 UTC (last of the queue), then 85 at 09:00 UTC by the reel 85 chat. One slot is free for 83 if AD approves the new version. 86 is not approved for YouTube.
     - 85: use the YouTube title "The first known public hack was in 1903, by a magician #Shorts" (adds "known", to match the video).
-  - Jan 1: 46, 34, 61, 63 at 08:30 UTC (last ones), then 85 at 09:00 UTC by the reel 85 chat. That is all 5 slots. 86 is not approved for YouTube.
-  - 13 still needs a YouTube thumbnail (pattern: pipeline/covers_dec10_yt.py). The AD · CYBER NEWS header is fine on 11 and 12.
+    - 83: a lawsuit over the device check was reported on Dec 31 (adigitalboom, citing OfficeChai). Recheck and update the caption before posting it anywhere.
   - Any new reel approved for YouTube uses the same 5 slots, so the queue slips by that many.
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
   - Dec 25 19:00 UTC (another chat): AD asked again ("Post all the remaining videos on YouTube which are ther in Instagram but not in YouTube"). This is his YouTube approval for the queue above, including 68 and 73, which were marked Instagram only. Nothing uploaded: quota is used up until Dec 26 08:00 UTC (even list calls return 403). No new Instagram videos since the audit, so 17 queued + 6 on hold are left. The same chat keeps the uploads (next run Dec 26 08:30 UTC). ON HOLD reels asked again, they stay on hold until he answers.
@@ -122,7 +125,7 @@ Status: AD approved all 4 on Dec 30 ("Yes": Instagram now, YouTube tomorrow).
 - [x] 82 Instagram POSTED Dec 30 10:30 UTC (corrected signs: Maryland, Missouri, Kansas, Wyoming; cover, question comment, AI label on): https://www.instagram.com/reel/DhkcSh8BAxQ/. The first version said Rhode Island and was never posted.
 - [ ] AD: pin the question comments on 81, 82 and 84.
 - [ ] 83 NEW VERSION RENDERED (38 s), waiting for AD's yes for Instagram and YouTube. On Dec 30 a developer said the updated app still has two other device checks (Sift, Glistening Summit), with no answer from Anthropic found. Added as a new scene, pill changed to AS OF DEC 30. Recheck for an Anthropic reply before posting.
-- [ ] YouTube: approved, uploaded Dec 31 08:30 UTC by the catch-up chat, not this one. Use the NEW 82 file. Do NOT upload 83 until AD approves its new version here.
+- [x] YouTube POSTED Dec 31 08:35 UTC: 81, 82 (new file) and 84, links in the catch-up item. 83 not uploaded: waiting for AD's yes to its new version.
 - 83 is about Anthropic and is made with Claude: disclosed in the caption, AD asked to read it himself.
 - Themes used: cinema, woodblock, neon, storybook. Next fact check is #7, next Cyber 101 is #11.
 - Sweep (picked and skipped) is at the end of the captions file. Best spares: Singapore Pools, Quest Diagnostics, Mistral AI.
