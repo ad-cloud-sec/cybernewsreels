@@ -95,7 +95,10 @@ AD: "Let's post 2 reel make it viral. Add a story as well". Numbers 87 and 88 RE
 - 87_iphone_password_thief: iVerify report on the P7 iPhone stealer, Dec 29. Theme: noir. Shots: p7thief.js
 - 88_woolworths_billion_dollar_hack: ASX update Dec 31, follow-up to reel 19. Theme: comic. Shots: supermarket.js
 - Story: short iPhone update check, made from reel 87.
-Status: IN PROGRESS, nothing posted.
+Status: RENDERED (87 is 35.3 s, 88 is 38.3 s, Story 9.5 s), transcripts checked, covers done, legal check PASS. WAITING FOR AD'S YES. Nothing posted.
+- [ ] Instagram: 87, 88, Story (reels/2027-01-01/, post the Story after 87 because it says "new reel").
+- [ ] YouTube: not approved yet.
+- Themes used: noir, comic. Noir grain makes 160 MB files at crf 17: re-encode with -crf 20 -maxrate 11M before committing (GitHub limit 100 MB).
 - Sweep Dec 31 18:45 UTC, seen but skipped: Crypto.com and ScyllaDB (may have been exposed, thin), Zoho customer data (spare), Hong Kong Adventist Hospital 1.6M records (spare), Slovakia government office (spare), CISA KEV Trellix and vCenter (admins only), Xchanging Italy (regional), Google Gemini follow-ups (covered in 81).
 
 ## 2026-12-30 (chat) reel 86, on request: hacked in 1834 (captions: captions/2026-12-30-telegraph.md, code: pipeline/film/stories_dec30c.py, new shots pipeline/film/shots/semaphore.js)
