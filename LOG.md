@@ -89,6 +89,15 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2027-01-01 (chat) reels 87 and 88 + an Instagram Story (captions: captions/2027-01-01.md, code: pipeline/film/stories_jan01.py)
+
+AD: "Let's post 2 reel make it viral. Add a story as well". Numbers 87 and 88 RESERVED by this batch.
+- 87_iphone_password_thief: iVerify report on the P7 iPhone stealer, Dec 29. Theme: noir. Shots: p7thief.js
+- 88_woolworths_billion_dollar_hack: ASX update Dec 31, follow-up to reel 19. Theme: comic. Shots: supermarket.js
+- Story: short iPhone update check, made from reel 87.
+Status: IN PROGRESS, nothing posted.
+- Sweep Dec 31 18:45 UTC, seen but skipped: Crypto.com and ScyllaDB (may have been exposed, thin), Zoho customer data (spare), Hong Kong Adventist Hospital 1.6M records (spare), Slovakia government office (spare), CISA KEV Trellix and vCenter (admins only), Xchanging Italy (regional), Google Gemini follow-ups (covered in 81).
+
 ## 2026-12-30 (chat) reel 86, on request: hacked in 1834 (captions: captions/2026-12-30-telegraph.md, code: pipeline/film/stories_dec30c.py, new shots pipeline/film/shots/semaphore.js)
 
 AD saw the script on Dec 28 and said "Post it" on Dec 30. Nothing was rendered yet, so AD sees the video before anything is posted. Number 86 RESERVED (first built as 81, renumbered after the other chat took 81 to 85).
