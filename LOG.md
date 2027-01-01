@@ -54,7 +54,7 @@ Newest first. Update after every render, approval and post, and push straight aw
     - 34 https://youtube.com/shorts/V7s5kuR43N0 (date in title, note: 287 cancellations, outage over, Microsoft's review blames its own security scan and a hidden bug)
     - 63 https://youtube.com/shorts/zprUqAhNOx8
     - **61 HELD, not uploaded.** The video says police see no sign personal savings were touched. Pune's additional commissioner for crime said money also went from some private account holders (Tribune, Indian Express via mymaharashtra), small sums, and another officer said ordinary customers weren't hit. Also out of date: 10 arrested (PTI, Dec 30), not six detained. AD to decide: skip it on YouTube (suggested) or fix the narration. The Instagram reel 61 caption has the same line and needs a correction.
-  - Slots today: 34, 63, then 85 at 09:00 UTC by the reel 85 chat. Two are left for 83 v3, 87 or 88 if AD approves them for YouTube.
+  - Slots today: 34, 63 and 85 used (85 DONE: https://youtube.com/shorts/b_8Jvbu4G7k). Two are left for 83 v3, 87 or 88 if AD approves them for YouTube.
     - 85: use the YouTube title "The first known public hack was in 1903, by a magician #Shorts" (adds "known", to match the video).
   - Any new reel approved for YouTube uses the same 5 slots, so the queue slips by that many.
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
@@ -123,7 +123,8 @@ AD saw the script on Dec 28 and said "Post it" on Dec 30. Nothing was rendered y
 Status: RENDERED (39.0 s IG, 39.5 s YT), transcript checked, covers done, legal check PASS. AD approved the finished video Dec 30 ("Post it rn").
 - [x] Instagram POSTED Dec 30 03:30 UTC (cover, question comment, AI label confirmed on): https://www.instagram.com/reel/DhjsNJgoLUy/
 - [ ] AD: pin the Instagram question comment.
-- [ ] YouTube: APPROVED by AD Dec 30, to go AFTER the catch-up queue (not ahead of it). The reel 85 chat uploads it Jan 1, 09:00 UTC. Don't upload it from another chat.
+- [x] YouTube POSTED Jan 1 ~09:02 UTC (AI label set, confirmed in the PUT response, thumbnail, question comment): https://youtube.com/shorts/b_8Jvbu4G7k
+- [ ] AD: pin the YouTube question comment.
 - Theme used: film.
 - No cape on the magician, because of the no-cloak rule.
 
