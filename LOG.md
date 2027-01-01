@@ -50,9 +50,12 @@ Newest first. Update after every render, approval and post, and push straight aw
     - 84 https://youtube.com/shorts/9FyGioh0e_Y
     - 35 https://youtube.com/shorts/HTnidSzDBj4
     - 46 https://youtube.com/shorts/GscYo7R5W4U (took the slot of 83, which is on hold)
-  - Jan 1: 34, 61, 63 at 08:30 UTC (last of the queue), then 85 at 09:00 UTC by the reel 85 chat. One slot is free for 83 if AD approves the new version. 86 is not approved for YouTube.
+  - Jan 1 DONE ~08:35 UTC (AI label, thumbnail, question comment on each, facts rechecked). AD: pin the comments. The queue is finished except 61.
+    - 34 https://youtube.com/shorts/V7s5kuR43N0 (date in title, note: 287 cancellations, outage over, Microsoft's review blames its own security scan and a hidden bug)
+    - 63 https://youtube.com/shorts/zprUqAhNOx8
+    - **61 HELD, not uploaded.** The video says police see no sign personal savings were touched. Pune's additional commissioner for crime said money also went from some private account holders (Tribune, Indian Express via mymaharashtra), small sums, and another officer said ordinary customers weren't hit. Also out of date: 10 arrested (PTI, Dec 30), not six detained. AD to decide: skip it on YouTube (suggested) or fix the narration. The Instagram reel 61 caption has the same line and needs a correction.
+  - Slots today: 34, 63, then 85 at 09:00 UTC by the reel 85 chat. Two are left for 83 v3, 87 or 88 if AD approves them for YouTube.
     - 85: use the YouTube title "The first known public hack was in 1903, by a magician #Shorts" (adds "known", to match the video).
-    - 83: a lawsuit over the device check was reported on Dec 31 (adigitalboom, citing OfficeChai). Recheck and update the caption before posting it anywhere.
   - Any new reel approved for YouTube uses the same 5 slots, so the queue slips by that many.
   - Dec 27 09:30 UTC: AD said "Post them" when asked about the last 7 and the six on hold (13, 34, 35, 46, 61, 63). Taken as yes to all 13. The six go last so he can still stop them. The Dec 22 scope rule still applies to NEW reels. 34 (IndiGo) is out of date: put the date in its title and description.
   - Dec 25 19:00 UTC (another chat): AD asked again ("Post all the remaining videos on YouTube which are ther in Instagram but not in YouTube"). This is his YouTube approval for the queue above, including 68 and 73, which were marked Instagram only. Nothing uploaded: quota is used up until Dec 26 08:00 UTC (even list calls return 403). No new Instagram videos since the audit, so 17 queued + 6 on hold are left. The same chat keeps the uploads (next run Dec 26 08:30 UTC). ON HOLD reels asked again, they stay on hold until he answers.
