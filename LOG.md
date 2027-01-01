@@ -136,7 +136,7 @@ Status: AD approved all 4 on Dec 30 ("Yes": Instagram now, YouTube tomorrow).
 - [x] 84 Instagram POSTED Dec 30 10:22 UTC (cover, question comment, AI label on): https://www.instagram.com/reel/DhkbUe_iz0B/
 - [x] 82 Instagram POSTED Dec 30 10:30 UTC (corrected signs: Maryland, Missouri, Kansas, Wyoming; cover, question comment, AI label on): https://www.instagram.com/reel/DhkcSh8BAxQ/. The first version said Rhode Island and was never posted.
 - [ ] AD: pin the question comments on 81, 82 and 84.
-- [ ] 83 NEW VERSION RENDERED (38 s), waiting for AD's yes for Instagram and YouTube. On Dec 30 a developer said the updated app still has two other device checks (Sift, Glistening Summit), with no answer from Anthropic found. Added as a new scene, pill changed to AS OF DEC 30. Recheck for an Anthropic reply before posting.
+- [ ] 83 VERSION 3 IN PROGRESS, Jan 1 (chat): adds the chat-title claim (Sift) and the Dec 30 lawsuit. Don't post the older file. Captions: captions/2027-01-01-claude.md, code: stories_jan01b.py. Older note: version 2 was rendered (38 s), waiting for AD's yes for Instagram and YouTube. On Dec 30 a developer said the updated app still has two other device checks (Sift, Glistening Summit), with no answer from Anthropic found. Added as a new scene, pill changed to AS OF DEC 30. Recheck for an Anthropic reply before posting.
 - [x] YouTube POSTED Dec 31 08:35 UTC: 81, 82 (new file) and 84, links in the catch-up item. 83 not uploaded: waiting for AD's yes to its new version.
 - 83 is about Anthropic and is made with Claude: disclosed in the caption, AD asked to read it himself.
 - Themes used: cinema, woodblock, neon, storybook. Next fact check is #7, next Cyber 101 is #11.
