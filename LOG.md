@@ -92,6 +92,18 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2027-01-02 (chat) reel 90, on request: family secret word vs AI voice clones (captions: captions/2027-01-02-family-word.md, code: pipeline/film/stories_jan02b.py)
+
+AD: "Generate a insta video that can give me 40 million views right now". Evergreen and global, built to be sent to family. Number 90 RESERVED.
+- 90_family_secret_word. Theme: cinema. Shots: momcall.js
+- Different angle from reel 23 (Ludhiana voice clone case): this one is the fix, no case or victim.
+Status: RENDERED (28.2 s IG, 28.7 s YT), transcript checked, cover done, legal check PASS. WAITING FOR AD'S YES. Nothing posted.
+- [ ] Instagram: 90 (reels/2027-01-02/).
+- [ ] YouTube: not approved yet.
+- Theme used: cinema. Clash: reel 89 and Cyber 101 #11 are cinema too, so space the three out with 87 (noir) and 88 (comic).
+- Compare shares per view and 3 s skip rate against reel 71.
+- No news sweep was done for this one.
+
 ## 2027-01-02 (chat) reel 89, Fact Check #7 (captions: captions/2027-01-02.md, code: pipeline/film/stories_jan02.py)
 
 AD: "Post a new fact check video". Nothing was rendered yet, so AD sees the finished video before anything is posted. Number 89 and FACT CHECK #7 RESERVED.
