@@ -92,6 +92,12 @@ Newest first. Update after every render, approval and post, and push straight aw
 - [ ] After the YouTube quota resets (1:30 PM IST Dec 9): read and draft a reply to the new comment on the long PQC video (youtu.be/OB8UO1Pi2UQ). Reply only with AD's approval
 - [ ] Retry after the YouTube API quota resets (hit Dec 8, 16:04 UTC): set publicStatsViewable true on aHxk52zpyuY, V-gfO9GaLhQ, X6WDzPHL7qI (full status body as in CLAUDE.md step 3). Only extended stats are hidden, view counts stay visible. CLAUDE.md step 3 is fixed
 
+## 2027-01-02 (chat) reel 89, Fact Check #7 (captions: captions/2027-01-02.md, code: pipeline/film/stories_jan02.py)
+
+AD: "Post a new fact check video". Nothing was rendered yet, so AD sees the finished video before anything is posted. Number 89 and FACT CHECK #7 RESERVED.
+- 89_whatsapp_old_phones_fact_check: "WhatsApp stops working on these phones on January 1". Verdict MISLEADING. Global claim, not the India forwards AD ruled out.
+Status: IN PROGRESS.
+
 ## 2027-01-01 (chat) reels 87 and 88 + an Instagram Story (captions: captions/2027-01-01.md, code: pipeline/film/stories_jan01.py)
 
 AD: "Let's post 2 reel make it viral. Add a story as well". Numbers 87 and 88 RESERVED by this batch.
