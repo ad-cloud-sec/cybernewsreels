@@ -97,8 +97,9 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD: "Generate a insta video that can give me 40 million views right now". Evergreen and global, built to be sent to family. Number 90 RESERVED.
 - 90_family_secret_word. Theme: cinema. Shots: momcall.js
 - Different angle from reel 23 (Ludhiana voice clone case): this one is the fix, no case or victim.
-Status: RENDERED (28.2 s IG, 28.7 s YT), transcript checked, cover done, legal check PASS. WAITING FOR AD'S YES. Nothing posted.
-- [ ] Instagram: 90 (reels/2027-01-02/).
+Status: RENDERED (28.2 s IG, 28.7 s YT), transcript checked, cover done, legal check PASS. AD approved Instagram Jan 2 ("Post it").
+- [x] Instagram POSTED Jan 2 16:00 UTC (cover, question comment, AI label confirmed on): https://www.instagram.com/reel/DhswPkUPt0b/
+- [ ] AD: pin the Instagram question comment.
 - [ ] YouTube: not approved yet.
 - Theme used: cinema. Clash: reel 89 and Cyber 101 #11 are cinema too, so space the three out with 87 (noir) and 88 (comic).
 - Compare shares per view and 3 s skip rate against reel 71.
