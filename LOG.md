@@ -108,7 +108,10 @@ Status: RENDERED (31.7 s IG, 32.2 s YT), verdict on screen at 1.5 s, transcripts
 
 AD: "create a 3d video of quantum cryptography and post on insta YouTube as next cyber 101". Cyber 101 #11 RESERVED.
 - c101_11_quantum_cryptography. Theme: cinema (3D, as AD asked). Shots: lighthouse.js
-Status: IN PROGRESS. Nothing posted.
+Status: RENDERED (41.4 s IG, 42 s YT), reels/2027-01-02/, transcript checked, covers done, legal check PASS. WAITING FOR AD'S YES on the finished video and caption. Nothing posted.
+- [ ] Instagram
+- [ ] YouTube (after 08:00 UTC reset, uses 1 of the 5 daily slots)
+- Next Cyber 101 is #12.
 
 ## 2027-01-01 (chat) reels 87 and 88 + an Instagram Story (captions: captions/2027-01-01.md, code: pipeline/film/stories_jan01.py)
 

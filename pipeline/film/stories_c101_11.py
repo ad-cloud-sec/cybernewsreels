@@ -11,6 +11,6 @@ STORIES = {
    S("So both sides compare a small sample. Too many errors? They throw the key away.", beat="compare+toss", impact=.55),
    S("Very few? They clean it up, and that key locks the real message.", beat="lock", impact=.6),
    S("The catch? It needs special equipment. And on its own, it can't prove who's on the other end.", beat="gear+who", impact=.6),
-   S("So for most of us, U.S. and U.K. agencies back something else. Post-quantum encryption. New maths, that runs on normal devices.", "So for most of us, US and UK agencies back something else. Post-quantum encryption. New maths, that runs on normal devices.", "maths"),
+   S("So for most of us, U.S. and U.K. agencies back something else. Post-quantum encryption. New maths, that runs on normal devices.", "So for most of us, US and UK agencies back something else. Post-quantum encryption. New maths, that runs on normal devices.", "pick+maths"),
    S("It's already arriving in browsers and chat apps. So keep yours updated.", beat="update", impact=.6)]),
 }
