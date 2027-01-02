@@ -97,6 +97,11 @@ Newest first. Update after every render, approval and post, and push straight aw
 AD: "Post a new fact check video". Nothing was rendered yet, so AD sees the finished video before anything is posted. Number 89 and FACT CHECK #7 RESERVED.
 - 89_whatsapp_old_phones_fact_check: "WhatsApp stops working on these phones on January 1". Verdict MISLEADING. Global claim, not the India forwards AD ruled out.
 Status: IN PROGRESS.
+## 2027-01-02 (chat) Cyber 101 #11: quantum cryptography (caption: captions/2027-01-02-c101-11.md, code: pipeline/film/stories_c101_11.py, new shots pipeline/film/shots/lighthouse.js)
+
+AD: "create a 3d video of quantum cryptography and post on insta YouTube as next cyber 101". Cyber 101 #11 RESERVED.
+- c101_11_quantum_cryptography. Theme: cinema (3D, as AD asked). Shots: lighthouse.js
+Status: IN PROGRESS. Nothing posted.
 
 ## 2027-01-01 (chat) reels 87 and 88 + an Instagram Story (captions: captions/2027-01-01.md, code: pipeline/film/stories_jan01.py)
 
