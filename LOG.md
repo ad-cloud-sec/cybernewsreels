@@ -110,13 +110,15 @@ Status: RENDERED (28.2 s IG, 28.7 s YT), transcript checked, cover done, legal c
 AD: "Post a new fact check video". Nothing was rendered yet, so AD sees the finished video before anything is posted. Number 89 and FACT CHECK #7 RESERVED.
 - 89_whatsapp_old_phones_fact_check: "WhatsApp stops working on these phones on January 1". Verdict MISLEADING. Global claim, not the India forwards AD ruled out.
 Status: RENDERED (31.7 s IG, 32.2 s YT), verdict on screen at 1.5 s, transcripts checked, covers done, legal check PASS. AD approved Jan 2 ("Post it", both platforms).
-- [x] Instagram POSTED Jan 2 16:00 UTC (cover, question comment, AI label on): https://www.instagram.com/reel/DhswVEANpdh/
+- [x] Instagram POSTED Jan 2 16:00 UTC (cover, question comment, AI label on): https://www.instagram.com/reel/DhswV_0gko_/
 - [ ] AD: pin the Instagram question comment.
-- [ ] YouTube: 89 APPROVED. Daily quota was exhausted Jan 2. Scheduled for Jan 3 08:10 UTC (1:40 PM IST) by the chat that made it, other chats please don't upload it. Uses 1 of the 5 slots.
+- [ ] YouTube: 89 APPROVED. Daily quota was exhausted Jan 2. Scheduled for Jan 3 08:40 UTC (2:10 PM IST, after the Cyber 101 #11 upload) by the chat that made it, other chats please don't upload it. Uses 1 of the 5 slots.
 - Theme used: cinema. Shots: partydoor.js. Next fact check is #8.
 - Engine: stamp overlays now take a colour (c="#ffc94a" for MISLEADING and PARTLY TRUE).
 - Sweep picked/skipped at the end of the captions file. News spare: d0wnp0ur iPhone attack kit (Dec 31, wide coverage), close to unposted reel 87.
 - Theme clash: Cyber 101 #11 is also cinema. Post another reel between them if possible.
+- Mix-up Jan 2: the 89 question comment was first posted on the Cyber 101 #11 reel by mistake (comment 18040800296669888). Added to 89 afterwards. Removing the stray one waits for AD's OK.
+- Lesson: the Composio workbench shares its Python variables between chats. Put posting code inside a function and use literal post IDs, never globals such as mid or cap.
 
 ## 2027-01-02 (chat) Cyber 101 #11: quantum cryptography (caption: captions/2027-01-02-c101-11.md, code: pipeline/film/stories_c101_11.py, new shots pipeline/film/shots/lighthouse.js)
 
